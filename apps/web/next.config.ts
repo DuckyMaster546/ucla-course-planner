@@ -1,7 +1,22 @@
 import type { NextConfig } from "next";
+import path from "node:path";
 
 const nextConfig: NextConfig = {
   transpilePackages: ["@ucla-course-planner/core"],
+  webpack: (config) => {
+    // packages/mcp-server uses NodeNext-style "./x.js" specifiers for .ts files.
+    config.resolve.extensionAlias = {
+      ...(config.resolve.extensionAlias ?? {}),
+      ".js": [".ts", ".tsx", ".js"],
+    };
+    return config;
+  },
+  // Monorepo: trace files from the repo root so the MCP route's catalog JSON
+  // (read from data/ucla at runtime) ships with the serverless function.
+  outputFileTracingRoot: path.join(__dirname, "../.."),
+  outputFileTracingIncludes: {
+    "/mcp": ["../../data/ucla/**/*.json"],
+  },
   async headers() {
     return [
       {

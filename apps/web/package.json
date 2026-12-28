@@ -9,6 +9,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@ucla-course-planner/core": "*",
     "next": "^15.1.0",
     "react": "^19.0.0",
