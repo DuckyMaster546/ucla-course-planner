@@ -6,11 +6,16 @@ developers can install). Nothing publishes on ordinary pushes.
 
 ## Cut a release in 3 steps
 
-1. **Update `CHANGELOG.md`** — move items from `[Unreleased]` into a new
-   `## [X.Y.Z] - YYYY-MM-DD` section. The release workflow uses that section
-   as the GitHub Release notes. Also bump the aligned `version` in root +
-   `packages/*/package.json` + `apps/web/package.json` to X.Y.Z (single
-   version scheme for the whole repo; see CONTRIBUTING.md).
+1. **Bump the version** — run `npm run bump -- <version>` (e.g.
+   `npm run bump -- 2.0.1`; add `--dry-run` to preview). It moves items from
+   `[Unreleased]` in `CHANGELOG.md` into a new `## [X.Y.Z] - YYYY-MM-DD`
+   section (the release workflow uses that section as the GitHub Release
+   notes), leaves a fresh `[Unreleased]` heading, updates the compare links,
+   and bumps the aligned `version` in root + `packages/*/package.json` +
+   `apps/web/package.json`, the workspace entries in `package-lock.json`,
+   and the MCP `serverInfo.version` (single version scheme for the whole
+   repo; see CONTRIBUTING.md). Add any missing changelog notes before
+   committing.
 2. **Push to `main`** and wait for CI (`.github/workflows/ci.yml`) to go green.
 3. **Run the Release workflow** — GitHub → Actions → *Release* → *Run
    workflow* → enter the version (e.g. `1.2.0`). (Pushing a `v1.2.0` tag

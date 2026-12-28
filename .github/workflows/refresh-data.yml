@@ -1,0 +1,171 @@
+name: Refresh UCLA data
+
+# Quarterly (Jan/Apr/Jul/Oct 15, 09:00 UTC) or manual run. Refreshes course
+# data from PUBLIC UCLA catalog / tentative-schedule pages using the
+# contributor scripts, then opens (or updates) a PR for review. Nothing is
+# merged automatically. The scripts are throttled, cache-first, and stop on
+# HTTP 429 - if that happens this workflow stops too, applies nothing, and
+# does not retry.
+
+on:
+  schedule:
+    - cron: "0 9 15 1,4,7,10 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-ucla-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: chore/refresh-ucla-data
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Refresh catalog data (titles, units, prerequisites)
+        id: catalog
+        run: |
+          set +e
+          # --apply writes data files; --all also re-checks already-verified courses.
+          python3 scripts/refresh-catalog-data.py --apply --all 2>&1 | tee refresh-catalog.log
+          code=${PIPESTATUS[0]}
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "stopped=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::Catalog refresh stopped (HTTP 429 or source problem). Discarding partial changes; will retry next quarter."
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+
+      - name: Refresh offered seasons
+        id: seasons
+        if: steps.catalog.outputs.stopped != 'true'
+        run: |
+          set +e
+          python3 scripts/refresh-seasons.py --apply 2>&1 | tee refresh-seasons.log
+          code=${PIPESTATUS[0]}
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "stopped=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::Seasons refresh stopped (HTTP 429/529 or source problem). Discarding changes; will retry next quarter."
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+
+      - name: Stop cleanly if a refresh was rate-limited
+        id: guard
+        run: |
+          if [ "${{ steps.catalog.outputs.stopped }}" = "true" ] || [ "${{ steps.seasons.outputs.stopped }}" = "true" ]; then
+            git checkout -- data/
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+            echo "Refresh stopped early; no PR opened."
+          else
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate refreshed data
+        id: validate
+        if: steps.guard.outputs.proceed == 'true'
+        run: |
+          set +e
+          npm run validate-data 2>&1 | tee validate.log
+          v=${PIPESTATUS[0]}
+          npm test 2>&1 | tee test.log
+          t=${PIPESTATUS[0]}
+          set -e
+          if [ "$v" -ne 0 ] || [ "$t" -ne 0 ]; then
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::validate-data or tests failed on refreshed data; PR will be opened as a draft for inspection."
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check for data changes
+        id: changes
+        if: steps.guard.outputs.proceed == 'true'
+        run: |
+          git status --porcelain data/
+          if [ -n "$(git status --porcelain data/)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git add -N data/
+            git diff --stat data/ > diff-stat.txt
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes; nothing to propose."
+          fi
+
+      - name: Open or update pull request
+        if: steps.guard.outputs.proceed == 'true' && steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Snapshot the refreshed data, then build the commit on top of the
+          # existing refresh branch (if any) so the push is a fast-forward.
+          rm -rf /tmp/refreshed-data && cp -r data /tmp/refreshed-data
+          git checkout -- data/
+          git fetch origin "$BRANCH" || true
+          if git rev-parse --verify --quiet "origin/$BRANCH" >/dev/null; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main || { echo "::error::Refresh branch conflicts with main; resolve manually."; exit 1; }
+          else
+            git checkout -B "$BRANCH"
+          fi
+          rm -rf data && cp -r /tmp/refreshed-data data
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Refresh branch already contains these data changes; no new commit."
+          else
+            git commit -m "chore(data): quarterly UCLA catalog/seasons refresh ($(date -u +%Y-%m-%d))"
+          fi
+          git push origin "HEAD:$BRANCH"
+
+          {
+            echo "Automated quarterly refresh of UCLA course data from public sources."
+            echo
+            echo "Please review before merging. This is an unofficial tool; verify changes against the UCLA General Catalog. Students follow their entry catalog year."
+            echo
+            if [ "${{ steps.validate.outputs.ok }}" = "true" ]; then
+              echo "**Checks:** validate-data + tests passed on the refreshed data."
+            else
+              echo "**Checks:** validate-data or tests FAILED on the refreshed data - see the workflow logs."
+            fi
+            echo
+            echo "### Diff summary"
+            echo '```'
+            git diff --stat origin/main -- data/
+            echo '```'
+            echo
+            echo "Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } > pr-body.md
+
+          existing=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" --body-file pr-body.md
+            echo "Updated PR #$existing"
+          else
+            draft=""
+            [ "${{ steps.validate.outputs.ok }}" = "true" ] || draft="--draft"
+            gh pr create --base main --head "$BRANCH" $draft \
+              --title "chore(data): quarterly UCLA catalog/seasons refresh" \
+              --body-file pr-body.md
+          fi

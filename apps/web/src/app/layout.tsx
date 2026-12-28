@@ -11,6 +11,21 @@ export const metadata: Metadata = {
     icon: [{ url: "/icons/icon.svg", type: "image/svg+xml" }],
     apple: [{ url: "/icons/icon.svg", type: "image/svg+xml" }],
   },
+  metadataBase: new URL("https://ucla-course-planner.vercel.app"),
+  openGraph: {
+    title: "UCLA Course Planner — Samueli Engineering",
+    description:
+      "Free, open-source, interactive degree planner for UCLA Samueli School of Engineering students. Unofficial — always verify with DARS and your adviser.",
+    url: "/",
+    siteName: "UCLA Course Planner",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "UCLA Course Planner — Samueli Engineering",
+    description:
+      "Free, open-source, interactive degree planner for UCLA Samueli School of Engineering students. Unofficial — always verify with DARS and your adviser.",
+  },
   appleWebApp: {
     capable: true,
     title: "UCLA Planner",
