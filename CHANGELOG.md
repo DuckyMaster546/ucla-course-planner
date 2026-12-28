@@ -7,6 +7,8 @@ updates are patch releases, new majors/features are minor).
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-27
+
 ### Added
 - AI-agent skill (`skills/ucla-course-planner/`, Claude Code format) that
   drives the CLI/MCP tools conversationally with anti-invention guardrails.
@@ -57,6 +59,7 @@ updates are patch releases, new majors/features are minor).
   quarter, fail/retake, major switch); placeholders for undecided slots.
 - Apache-2.0 license.
 
-[Unreleased]: https://github.com/DuckyMaster546/ucla-course-planner/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/DuckyMaster546/ucla-course-planner/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/DuckyMaster546/ucla-course-planner/releases/tag/v2.0.0
 [1.1.0]: https://github.com/DuckyMaster546/ucla-course-planner/releases/tag/v1.1.0
 [1.0.0]: https://github.com/DuckyMaster546/ucla-course-planner/releases/tag/v1.0.0

@@ -171,12 +171,12 @@ npm run build          # production web build
 
 ## Roadmap
 
-- **v1 + v1.1 (this release):** all 10 Samueli majors, web + CLI, transfer
+- **v1 + v1.1:** all 10 Samueli majors, web + CLI, transfer
   students, study abroad, data import (DARS paste, course list, CSV/JSON, AP
   picker, transfer mapper, checklist), scenarios/what-ifs, Samueli minors +
   starter campus minors as data, all 16 Technical Breadth areas, AP chart,
   demo plans per major, mobile/accessibility pass. Apache-2.0.
-- **v2 depth (shipped, unreleased):** MCP server (stdio + Streamable HTTP) so
+- **v2 depth (shipped in v2.0.0, this release):** MCP server (stdio + Streamable HTTP) so
   Claude/ChatGPT/Gemini/Grok/Muse can connect — see
   [docs/connect-your-ai.md](docs/connect-your-ai.md) — plus the Claude Code
   skill in `skills/`; offered-seasons data with confidence flags
