@@ -33,7 +33,9 @@ import { parseShareLink, planShareHash } from "@/lib/share";
 import BruinwalkLink from "./BruinwalkLink";
 import CompareView from "./CompareView";
 import EnrollmentPanel from "./EnrollmentPanel";
+import ConnectAiModal from "./ConnectAiModal";
 import ImportPanel from "./ImportPanel";
+import OnboardingTour, { TOUR_SEEN_KEY } from "./OnboardingTour";
 
 const STORAGE_KEY = "ucla-course-planner-plan-v1";
 const CURRENT_YEAR = 2026;
@@ -55,6 +57,9 @@ export default function PlannerApp() {
   const [showCompare, setShowCompare] = useState(false);
   const [comparePair, setComparePair] = useState<[string, string] | null>(null);
   const [showEnrollment, setShowEnrollment] = useState(false);
+  const [showTour, setShowTour] = useState(false);
+  const [showConnectAi, setShowConnectAi] = useState(false);
+  const tourCheckedRef = useRef(false);
   const [search, setSearch] = useState("");
   const [targetTermId, setTargetTermId] = useState<string | null>(null);
   const [selected, setSelected] = useState<{ termId: string; uid: string } | null>(null);
@@ -90,6 +95,26 @@ export default function PlannerApp() {
   useEffect(() => {
     if (plan) window.localStorage.setItem(STORAGE_KEY, JSON.stringify(plan));
   }, [plan]);
+
+  // ---- first-visit quick-start tour (localStorage only)
+  useEffect(() => {
+    if (!plan || showOnboarding || tourCheckedRef.current) return;
+    tourCheckedRef.current = true;
+    try {
+      if (window.localStorage.getItem(TOUR_SEEN_KEY) !== "1") setShowTour(true);
+    } catch {
+      /* storage unavailable: skip auto tour */
+    }
+  }, [plan, showOnboarding]);
+
+  const closeTour = useCallback(() => {
+    setShowTour(false);
+    try {
+      window.localStorage.setItem(TOUR_SEEN_KEY, "1");
+    } catch {
+      /* ignore */
+    }
+  }, []);
 
   const major: Major = useMemo(
     () => (plan ? majorById(plan.majorId) : MAJORS[0]),
@@ -368,6 +393,22 @@ export default function PlannerApp() {
             </button>
             <button onClick={() => window.print()} className="rounded-lg bg-white/15 px-3 py-2 font-medium hover:bg-white/25">
               Print
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowConnectAi(true)}
+              aria-haspopup="dialog"
+              className="rounded-lg bg-white/15 px-3 py-2 font-medium hover:bg-white/25"
+            >
+              🔌 Connect AI
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowTour(true)}
+              aria-label="Open quick-start tour"
+              className="rounded-lg bg-white/15 px-3 py-2 font-medium hover:bg-white/25"
+            >
+              ? Tour
             </button>
             <input
               ref={fileInputRef}
@@ -817,8 +858,13 @@ export default function PlannerApp() {
             setShowImport(true);
           }}
           onClose={() => setShowOnboarding(false)}
+          onSample={(majorId, entryType) => startFresh(majorId, entryType, CURRENT_YEAR, 0, [])}
         />
       )}
+      {showTour && !showOnboarding && (
+        <OnboardingTour onClose={closeTour} onConnectAi={() => setShowConnectAi(true)} escapeDisabled={showConnectAi} />
+      )}
+      {showConnectAi && <ConnectAiModal onClose={() => setShowConnectAi(false)} />}
     </main>
   );
 }
@@ -1409,6 +1455,7 @@ function Onboarding({
   onDone,
   onImport,
   onClose,
+  onSample,
 }: {
   onDone: (
     majorId: string,
@@ -1419,6 +1466,7 @@ function Onboarding({
   ) => void;
   onImport: () => void;
   onClose: () => void;
+  onSample: (majorId: string, entryType: "freshman" | "transfer") => void;
 }) {
   const [step, setStep] = useState(1);
   const [majorId, setMajorId] = useState("computer-science-and-engineering");
@@ -1505,6 +1553,29 @@ function Onboarding({
             <button onClick={() => setStep(2)} className="w-full rounded-lg bg-[#2774ae] py-2.5 font-semibold text-white">
               Continue
             </button>
+            <div className="rounded-xl border border-dashed border-gray-300 bg-gray-50 p-3">
+              <p id="sample-plans-label" className="mb-2 text-sm font-medium text-gray-700">
+                Just exploring? Jump into a sample plan:
+              </p>
+              <div role="group" aria-labelledby="sample-plans-label" className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                <button
+                  type="button"
+                  onClick={() => onSample("computer-science-and-engineering", "freshman")}
+                  className="rounded-lg border-2 border-gray-200 bg-white px-3 py-2 text-left text-sm hover:border-[#2774ae]"
+                >
+                  <strong className="block text-[#003b5c]">CSE Freshman (4-yr)</strong>
+                  <span className="text-xs text-gray-600">Sample 4-year Computer Science &amp; Engineering sequence.</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onSample("electrical-engineering", "transfer")}
+                  className="rounded-lg border-2 border-gray-200 bg-white px-3 py-2 text-left text-sm hover:border-[#2774ae]"
+                >
+                  <strong className="block text-[#003b5c]">EE Transfer (2-yr)</strong>
+                  <span className="text-xs text-gray-600">Sample Electrical Engineering transfer plan.</span>
+                </button>
+              </div>
+            </div>
           </div>
         )}
 
