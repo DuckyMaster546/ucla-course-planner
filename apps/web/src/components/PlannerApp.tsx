@@ -19,6 +19,7 @@ import {
   transferWarnings,
   uid,
   validateScenario,
+  type AbroadTermInfo,
   type CreditType,
   type DetectedCourse,
   type EntryStatus,
@@ -35,7 +36,10 @@ import CompareView from "./CompareView";
 import EnrollmentPanel from "./EnrollmentPanel";
 import ConnectAiModal from "./ConnectAiModal";
 import ImportPanel from "./ImportPanel";
+import GpaPlannerPanel from "./GpaPlannerPanel";
 import OnboardingTour, { TOUR_SEEN_KEY } from "./OnboardingTour";
+import PresetBrowserModal, { type PresetTab } from "./PresetBrowserModal";
+import StudyAbroadPicker from "./StudyAbroadPicker";
 
 const STORAGE_KEY = "ucla-course-planner-plan-v1";
 const CURRENT_YEAR = 2026;
@@ -59,6 +63,9 @@ export default function PlannerApp() {
   const [showEnrollment, setShowEnrollment] = useState(false);
   const [showTour, setShowTour] = useState(false);
   const [showConnectAi, setShowConnectAi] = useState(false);
+  const [showAbroadPicker, setShowAbroadPicker] = useState(false);
+  const [presetTab, setPresetTab] = useState<PresetTab | null>(null);
+  const [showGpa, setShowGpa] = useState(false);
   const tourCheckedRef = useRef(false);
   const [search, setSearch] = useState("");
   const [targetTermId, setTargetTermId] = useState<string | null>(null);
@@ -95,6 +102,13 @@ export default function PlannerApp() {
   useEffect(() => {
     if (plan) window.localStorage.setItem(STORAGE_KEY, JSON.stringify(plan));
   }, [plan]);
+
+  // Auto-dismiss confirmation notices after 4.5s
+  useEffect(() => {
+    if (!notice) return;
+    const t = window.setTimeout(() => setNotice(null), 4500);
+    return () => window.clearTimeout(t);
+  }, [notice]);
 
   // ---- first-visit quick-start tour (localStorage only)
   useEffect(() => {
@@ -191,16 +205,76 @@ export default function PlannerApp() {
       if (entry) Object.assign(entry, patch);
     });
 
-  const addToTerm = (entry: PlanEntry) => {
+  const addToTerm = (entry: PlanEntry, overrideTermId?: string | null) => {
     if (!scenario) return;
-    const termId =
-      targetTermId ??
-      scenario.terms.find((t) => t.season !== "Summer" && termUnits(t) < 17)?.id ??
-      scenario.terms[0].id;
+    const chosenId = overrideTermId !== undefined ? overrideTermId : targetTermId;
+    const dest =
+      (chosenId ? scenario.terms.find((t) => t.id === chosenId) : null) ??
+      scenario.terms.find((t) => t.season !== "Summer" && t.note !== "prior-credit" && termUnits(t) < 17) ??
+      scenario.terms[0];
+    if (!dest) return;
     update((draft) => {
-      activeScenario(draft).terms.find((t) => t.id === termId)?.entries.push(entry);
+      activeScenario(draft).terms.find((t) => t.id === dest.id)?.entries.push(entry);
     });
-    setNotice(`Added ${entry.courseId ?? entry.placeholderLabel} — drag it to any quarter.`);
+    const destLabel = dest.note === "prior-credit" ? "Prior credit" : termLabel(dest);
+    setNotice(`Added ${entry.courseId ?? entry.placeholderLabel} to ${destLabel}.`);
+  };
+
+  const applyAbroadProgram = (args: {
+    termId: string;
+    abroad: AbroadTermInfo;
+    slots: PlanEntry[];
+    programName: string;
+  }) => {
+    if (!scenario) return;
+    const target = scenario.terms.find((t) => t.id === args.termId);
+    update((draft) => {
+      const t = activeScenario(draft).terms.find((x) => x.id === args.termId);
+      if (!t) return;
+      t.abroad = args.abroad;
+      t.entries.push(...args.slots);
+    });
+    setNotice(
+      `Added ${args.programName} to ${target ? termLabel(target) : "your plan"} with ${args.slots.length} pre-filled abroad course slots.`,
+    );
+  };
+
+  const addMinorPreset = (minorName: string, courses: { id: string; units: number }[]) => {
+    if (!scenario) return;
+    if (courses.length === 0) {
+      update((draft) => {
+        draft.minorName = minorName;
+      });
+      setNotice(`Selected ${minorName} minor — its required courses are already in your plan.`);
+      return;
+    }
+    let placed = 0;
+    let skipped = 0;
+    update((draft) => {
+      draft.minorName = minorName;
+      const sc = activeScenario(draft);
+      const m = majorById(draft.majorId);
+      const eligible = sc.terms.filter((t) => t.season !== "Summer" && t.note !== "prior-credit");
+      for (const c of courses) {
+        // Prefer quarters <= 17u, fall back to any quarter staying <= 21u cap
+        const dest =
+          eligible.find((t) => termUnits(t) + c.units <= 17) ??
+          eligible.find((t) => termUnits(t) + c.units <= 21);
+        if (!dest) {
+          skipped += 1;
+          continue;
+        }
+        const entry = entryForCourse(m, c.id, "minor");
+        entry.units = c.units;
+        dest.entries.push(entry);
+        placed += 1;
+      }
+    });
+    setNotice(
+      skipped > 0
+        ? `Added ${placed} ${minorName} minor course(s) under the 21-unit cap (${skipped} didn't fit — add another quarter or adjust loads).`
+        : `Added ${placed} ${minorName} minor course(s) into open quarters (all within the 21-unit cap).`,
+    );
   };
 
   const applyImported = (detected: DetectedCourse[]) => {
@@ -424,13 +498,6 @@ export default function PlannerApp() {
         </div>
       </header>
 
-      {notice && (
-        <div className="no-print mb-3 flex items-center justify-between rounded-lg bg-blue-50 px-4 py-2 text-sm text-[#003b5c]">
-          <span>{notice}</span>
-          <button onClick={() => setNotice(null)} aria-label="Dismiss" className="px-1">✕</button>
-        </div>
-      )}
-
       {/* Controls */}
       <section className="no-print mb-4 flex flex-wrap items-center gap-3 rounded-2xl bg-white p-4 shadow-sm">
         <label className="text-sm font-medium">
@@ -549,11 +616,38 @@ export default function PlannerApp() {
           {showCompare ? "Hide comparison" : "Compare scenarios"}
         </button>
         <button
+          type="button"
           onClick={() => setShowEnrollment(!showEnrollment)}
           aria-expanded={showEnrollment}
           className="rounded-full bg-white px-3 py-1.5 text-sm font-medium shadow-sm hover:bg-gray-50"
         >
           {showEnrollment ? "Hide enrollment planning" : "🗓 Enrollment planning"}
+        </button>
+        <button
+          type="button"
+          onClick={() => setShowGpa(!showGpa)}
+          aria-expanded={showGpa}
+          className={`rounded-full px-3 py-1.5 text-sm font-medium shadow-sm ${
+            showGpa ? "bg-[#003b5c] text-white" : "bg-white text-gray-800 hover:bg-gray-50"
+          }`}
+        >
+          {showGpa ? "Hide GPA planner" : "📊 GPA planner"}
+        </button>
+        <button
+          type="button"
+          onClick={() => setPresetTab("technical-breadth")}
+          aria-haspopup="dialog"
+          className="rounded-full bg-blue-50 px-3 py-1.5 text-sm font-semibold text-[#003b5c] shadow-sm ring-1 ring-blue-200 hover:bg-blue-100"
+        >
+          📚 Browse presets
+        </button>
+        <button
+          type="button"
+          onClick={() => setShowAbroadPicker(true)}
+          aria-haspopup="dialog"
+          className="rounded-full bg-sky-50 px-3 py-1.5 text-sm font-semibold text-sky-900 shadow-sm ring-1 ring-sky-200 hover:bg-sky-100"
+        >
+          ✈ Study abroad picker
         </button>
         <span className="mx-1 hidden h-5 w-px bg-gray-300 sm:block" />
         <WhatIfButtons
@@ -577,6 +671,10 @@ export default function PlannerApp() {
 
       {showEnrollment && (
         <EnrollmentPanel scenario={scenario} onAddBackup={addBackup} onRemoveBackup={removeEntry} />
+      )}
+
+      {showGpa && (
+        <GpaPlannerPanel plan={plan} scenario={scenario} onClose={() => setShowGpa(false)} />
       )}
 
       <div className="grid gap-4 lg:grid-cols-[320px_1fr]">
@@ -605,25 +703,71 @@ export default function PlannerApp() {
               placeholder="Search CS 111, thermodynamics…"
               className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm"
             />
-            <ul className="mt-2 max-h-64 space-y-1 overflow-y-auto">
-              {searchCourses(major.courses, search).map((c) => (
-                <li key={c.id} className="flex items-start gap-1">
-                  <button
-                    onClick={() => addToTerm(entryForCourse(major, c.id))}
-                    aria-label={`Add ${c.id} to your plan`}
-                    className="min-w-0 flex-1 rounded-lg px-2 py-1.5 text-left text-sm hover:bg-blue-50"
-                  >
-                    <strong>{c.id}</strong> · {c.units}u
-                    <span className="block truncate text-xs text-gray-500">
-                      {c.title}
-                      {c.offered ? ` · ${c.offered.join("/")}` : ""}
-                      {c.unverified ? " · unverified data" : ""}
-                    </span>
-                  </button>
-                  <BruinwalkLink courseId={c.id} className="mt-1.5" />
-                </li>
+            <div className="mt-2 flex flex-wrap gap-1">
+              {(
+                [
+                  ["Tech Breadth", "technical-breadth"],
+                  ["GE", "ge"],
+                  ["Minors", "minors"],
+                  ["Electives", "electives"],
+                ] as const
+              ).map(([label, t]) => (
+                <button
+                  key={t}
+                  type="button"
+                  onClick={() => setPresetTab(t)}
+                  className="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-medium text-[#003b5c] hover:bg-blue-100"
+                >
+                  {label} ↗
+                </button>
               ))}
-            </ul>
+              <button
+                type="button"
+                onClick={() => setShowAbroadPicker(true)}
+                className="rounded-full bg-sky-50 px-2.5 py-1 text-xs font-medium text-sky-900 hover:bg-sky-100"
+              >
+                ✈ Abroad ↗
+              </button>
+            </div>
+            {(() => {
+              const matches = searchCourses(major.courses, search);
+              if (matches.length === 0) {
+                return (
+                  <div className="mt-2 rounded-lg border border-dashed border-gray-200 p-3 text-center text-xs text-gray-500">
+                    No matching courses in {major.name}.
+                    <button
+                      type="button"
+                      onClick={() => setPresetTab("technical-breadth")}
+                      className="mt-1.5 block w-full font-semibold text-[#2774ae] underline"
+                    >
+                      Browse Tech Breadth, GE &amp; Minors instead
+                    </button>
+                  </div>
+                );
+              }
+              return (
+                <ul className="mt-2 max-h-64 space-y-1 overflow-y-auto">
+                  {matches.map((c) => (
+                    <li key={c.id} className="flex items-start gap-1">
+                      <button
+                        type="button"
+                        onClick={() => addToTerm(entryForCourse(major, c.id))}
+                        aria-label={`Add ${c.id} to your plan`}
+                        className="min-w-0 flex-1 rounded-lg px-2 py-1.5 text-left text-sm hover:bg-blue-50"
+                      >
+                        <strong>{c.id}</strong> · {c.units}u
+                        <span className="block truncate text-xs text-gray-500">
+                          {c.title}
+                          {c.offered ? ` · ${c.offered.join("/")}` : ""}
+                          {c.unverified ? " · unverified data" : ""}
+                        </span>
+                      </button>
+                      <BruinwalkLink courseId={c.id} className="mt-1.5" />
+                    </li>
+                  ))}
+                </ul>
+              );
+            })()}
             <h3 className="mb-1 mt-3 text-xs font-semibold uppercase tracking-wide text-gray-500">
               Placeholder slots
             </h3>
@@ -862,9 +1006,49 @@ export default function PlannerApp() {
         />
       )}
       {showTour && !showOnboarding && (
-        <OnboardingTour onClose={closeTour} onConnectAi={() => setShowConnectAi(true)} escapeDisabled={showConnectAi} />
+        <OnboardingTour
+          onClose={closeTour}
+          onConnectAi={() => setShowConnectAi(true)}
+          escapeDisabled={showConnectAi || showAbroadPicker || presetTab !== null}
+        />
       )}
       {showConnectAi && <ConnectAiModal onClose={() => setShowConnectAi(false)} />}
+      {showAbroadPicker && (
+        <StudyAbroadPicker
+          scenario={scenario}
+          major={major}
+          onApplyProgram={applyAbroadProgram}
+          onClose={() => setShowAbroadPicker(false)}
+        />
+      )}
+      {presetTab && (
+        <PresetBrowserModal
+          initialTab={presetTab}
+          major={major}
+          scenario={scenario}
+          defaultTargetTermId={targetTermId}
+          onAddEntry={addToTerm}
+          onAddMinorPreset={addMinorPreset}
+          onClose={() => setPresetTab(null)}
+        />
+      )}
+      {notice && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="no-print fixed bottom-4 right-4 z-40 flex max-w-sm items-center gap-3 rounded-xl bg-[#003b5c] px-4 py-3 text-sm text-white shadow-lg"
+        >
+          <span className="min-w-0 flex-1">{notice}</span>
+          <button
+            type="button"
+            onClick={() => setNotice(null)}
+            aria-label="Dismiss notification"
+            className="shrink-0 rounded px-1 text-blue-100 hover:bg-white/15"
+          >
+            ✕
+          </button>
+        </div>
+      )}
     </main>
   );
 }
