@@ -38,6 +38,7 @@ uploaded, and we never ask for your UCLA login):
 | Paste DARS audit | MyUCLA → Academics → Degree Progress/Audit Report → run audit → Open All Sections → select all, copy, paste (delete name/UID lines first). You review detected courses before anything applies. |
 | Paste course list | Lines like `CS 31 A`, `MATH 32B`, `PHYSICS 1A (in progress)` |
 | File upload / drag-drop | Plan JSON from this tool, or CSV with header `course,units,status,creditType` |
+| Unofficial transcript (PDF / text) | MyUCLA → Academics → Academic Profile → Transcript - Unofficial → Print / Save as PDF, then upload or drag the PDF (or a .txt / pasted text) onto the page. Parsed 100% in your browser with pdf.js; name/UID/birth-date lines are ignored and the raw text is never saved. Registrar abbreviations are normalized (`COM SCI` → `CS`, `EC ENGR` → `ECE`), retakes keep the best attempt, W/NP/F are flagged as no credit, and you review every detected course before applying. |
 | AP credit picker | Checklist mapped from UCLA's published AP credit chart (unverified mappings flagged) |
 | Transfer mapper | Enter sending school + course → UCLA equivalent, with ASSIST/Transferology guidance and articulation status |
 | Checklist wizard | Grouped requirement checklist — the zero-data fallback |

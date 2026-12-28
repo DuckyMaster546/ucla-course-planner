@@ -12,3 +12,4 @@ coverage/
 .catalog-cache/
 __pycache__/
 *.pyc
+apps/web/public/pdf.worker.min.mjs

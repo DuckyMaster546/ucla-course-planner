@@ -7,6 +7,14 @@ updates are patch releases, new majors/features are minor).
 
 ## [Unreleased]
 
+### Added
+- 100% client-side unofficial UCLA transcript import: upload or drag a
+  transcript PDF (parsed in the browser with pdf.js) or .txt, or paste the
+  text. Personal-info lines are ignored, retakes keep the best attempt,
+  W/NP/U/F are flagged as no credit, cumulative GPA is shown for reference,
+  and a review table lets students include/exclude courses before applying.
+  New core export `parseUnofficialTranscript`.
+
 ## [2.0.0] - 2026-12-27
 
 ### Added

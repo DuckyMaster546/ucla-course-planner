@@ -35,7 +35,7 @@ import BruinwalkLink from "./BruinwalkLink";
 import CompareView from "./CompareView";
 import EnrollmentPanel from "./EnrollmentPanel";
 import ConnectAiModal from "./ConnectAiModal";
-import ImportPanel from "./ImportPanel";
+import ImportPanel, { looksLikeTranscript, type PendingImportFile } from "./ImportPanel";
 import GpaPlannerPanel from "./GpaPlannerPanel";
 import OnboardingTour, { TOUR_SEEN_KEY } from "./OnboardingTour";
 import PresetBrowserModal, { type PresetTab } from "./PresetBrowserModal";
@@ -58,6 +58,7 @@ export default function PlannerApp() {
   const [plan, setPlan] = useState<Plan | null>(null);
   const [showOnboarding, setShowOnboarding] = useState(false);
   const [showImport, setShowImport] = useState(false);
+  const [pendingImportFile, setPendingImportFile] = useState<PendingImportFile | null>(null);
   const [showCompare, setShowCompare] = useState(false);
   const [comparePair, setComparePair] = useState<[string, string] | null>(null);
   const [showEnrollment, setShowEnrollment] = useState(false);
@@ -294,8 +295,13 @@ export default function PlannerApp() {
         };
         sc.terms.unshift(bucket);
       }
+      // Only credit already recorded as completed/in-progress counts as
+      // "already imported"; planned copies (e.g. from a sample plan or
+      // template) are replaced by the imported record below.
       const existing = new Set(
-        sc.terms.flatMap((t) => t.entries.map((e) => e.courseId)),
+        sc.terms.flatMap((t) =>
+          t.entries.filter((e) => e.status !== "planned").map((e) => e.courseId),
+        ),
       );
       for (const d of detected) {
         if (d.status === "planned") continue; // remaining-requirement mentions
@@ -391,6 +397,14 @@ export default function PlannerApp() {
   };
 
   const importFile = async (file: File) => {
+    const isPdf = file.type === "application/pdf" || /\.pdf$/i.test(file.name);
+    if (isPdf) {
+      // Transcript PDFs are parsed in the browser inside the Import panel,
+      // which always shows a review table before anything is applied.
+      setPendingImportFile({ file, nonce: Date.now() });
+      setShowImport(true);
+      return;
+    }
     const content = await file.text();
     if (file.name.endsWith(".json")) {
       try {
@@ -403,6 +417,11 @@ export default function PlannerApp() {
       } catch {
         /* fall through to course-list parse */
       }
+    }
+    if (/\.txt$/i.test(file.name) && looksLikeTranscript(content)) {
+      setPendingImportFile({ file, nonce: Date.now() });
+      setShowImport(true);
+      return;
     }
     const detected = parseCourseList(content, new Set(major.courses.map((c) => c.id)));
     if (detected.courses.length > 0) applyImported(detected.courses);
@@ -487,7 +506,7 @@ export default function PlannerApp() {
             <input
               ref={fileInputRef}
               type="file"
-              accept=".json,.csv,.txt"
+              accept=".json,.csv,.txt,.pdf"
               className="hidden"
               onChange={(e) => {
                 const f = e.target.files?.[0];
@@ -992,7 +1011,15 @@ export default function PlannerApp() {
       </footer>
 
       {showImport && (
-        <ImportPanel major={major} onApply={applyImported} onClose={() => setShowImport(false)} />
+        <ImportPanel
+          major={major}
+          pendingFile={pendingImportFile}
+          onApply={applyImported}
+          onClose={() => {
+            setShowImport(false);
+            setPendingImportFile(null);
+          }}
+        />
       )}
       {showOnboarding && (
         <Onboarding
