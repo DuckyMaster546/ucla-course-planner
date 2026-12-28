@@ -1,0 +1,25 @@
+DEGREE AUDIT REPORT - SYNTHETIC SAMPLE (invented student, for parser tests)
+Program: Computer Science and Engineering BS
+Catalog Year: 2026-2027
+
+TOTAL UNITS EARNED: 97.0 units
+
+TRANSFER CREDIT
+MATH 31A  Calculus I  4.0  A  Transfer
+MATH 31B  Calculus II  4.0  B+  Transfer
+PHYSICS 1A  Physics for Scientists  5.0  A  AP Credit
+
+COMPLETED COURSES
+CS 1  Computer Science Seminar  1.0  P
+CS 31  Intro to Computer Science I  4.0  A-
+CS 32  Intro to Computer Science II  4.0  B
+MATH 32A  Calculus of Several Variables  4.0  A
+ENGR 96  Engineering Seminar  1.0  P
+
+IN-PROGRESS COURSES
+CS 33  Computer Organization  4.0  IP
+MATH 61  Discrete Structures  4.0  IP
+PHYSICS 1B  Oscillations and Waves  5.0  IP
+
+REQUIREMENTS REMAINING
+Upper division CS core: CS 111, CS 118, CS 131, CS 180

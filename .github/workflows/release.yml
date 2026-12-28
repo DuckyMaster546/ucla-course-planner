@@ -1,0 +1,93 @@
+name: Release
+
+# Releases are manual and deliberate: run this workflow with a version, or
+# push a v* tag. Ordinary pushes never publish anything.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (semver, no v prefix), e.g. 1.2.0"
+        required: true
+        type: string
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write # create tag + GitHub Release
+  packages: write # publish to GitHub Packages
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: "@duckymaster546"
+
+      - name: Resolve version
+        id: version
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            VERSION="${{ inputs.version }}"
+          else
+            VERSION="${GITHUB_REF_NAME#v}"
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Releasing v$VERSION"
+
+      - run: npm ci
+      - run: npm run validate-data
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run build
+
+      - name: Stage publishable packages (scope rename + compiled JS + bundled data)
+        run: node scripts/stage-packages.mjs "${{ steps.version.outputs.version }}" .release-stage
+
+      - name: Build release assets
+        run: |
+          mkdir -p release-assets
+          (cd .release-stage/cli && npm pack --pack-destination ../../release-assets)
+          (cd .release-stage/mcp-server && npm pack --pack-destination ../../release-assets)
+          (cd .release-stage/core && npm pack --pack-destination ../../release-assets)
+          zip -r "release-assets/ucla-course-planner-data-v${{ steps.version.outputs.version }}.zip" data examples
+          ls -la release-assets
+
+      - name: Extract release notes from CHANGELOG
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          awk -v ver="$VERSION" '
+            $0 ~ "^## \\[" ver "\\]" {flag=1; next}
+            /^## \[/ {flag=0}
+            flag {print}
+          ' CHANGELOG.md > release-notes.md
+          if [ ! -s release-notes.md ]; then
+            awk '/^## \[Unreleased\]/{flag=1; next} /^## \[/{flag=0} flag{print}' CHANGELOG.md > release-notes.md
+          fi
+          cat release-notes.md
+
+      - name: Create tag + GitHub Release with assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          gh release create "v$VERSION" release-assets/* \
+            --title "v$VERSION" \
+            --notes-file release-notes.md \
+            --target "$GITHUB_SHA"
+
+      - name: Publish packages to GitHub Packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for pkg in core cli mcp-server; do
+            echo "Publishing .release-stage/$pkg"
+            (cd ".release-stage/$pkg" && npm publish)
+          done

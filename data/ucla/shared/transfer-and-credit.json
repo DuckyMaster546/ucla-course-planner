@@ -1,0 +1,604 @@
+{
+  "catalogYear": "2026-2027",
+  "lastVerified": "2026-12-27",
+  "sources": [
+    {
+      "label": "UCLA Samueli OASA - Summer Session and Transfer Course Equivalence",
+      "url": "https://www.seasoasa.ucla.edu/summer-session-and-transfer-course-equivalence/"
+    },
+    {
+      "label": "UCLA Samueli OASA - Academic Policies",
+      "url": "https://www.seasoasa.ucla.edu/academic-policies"
+    },
+    {
+      "label": "UCLA Samueli OASA - Undergraduate Admissions (junior transfer)",
+      "url": "https://www.seasoasa.ucla.edu/undergraduate-admissions/"
+    },
+    {
+      "label": "UCLA Undergraduate Admission - Advanced Placement Credit, School of Engineering",
+      "url": "https://admission.ucla.edu/admitted-students/ap-credit-engineering"
+    },
+    {
+      "label": "UCLA Undergraduate Admission - Transfer Applicants",
+      "url": "https://admission.ucla.edu/apply/transfer"
+    },
+    {
+      "label": "UCLA Samueli OASA - 2024-2025 Requirements for BS Degrees",
+      "url": "https://www.seasoasa.ucla.edu/curric-24-25/14-ugprg-degs-24.html"
+    },
+    {
+      "label": "UCLA General Catalog 2026-27 - Samueli School Requirements (JS-rendered; verified via indexed text)",
+      "url": "https://catalog.registrar.ucla.edu/browse/College and Schools/HenrySamueliSchoolofEngineeringandAppliedScience/School-Requirements"
+    },
+    {
+      "label": "UCLA General Catalog 2026-27 - Samueli GE Requirements incl. IGETC/Cal-GETC (JS-rendered; verified via indexed text)",
+      "url": "https://catalog.registrar.ucla.edu/browse/College%20and%20Schools/HenrySamueliSchoolofEngineeringandAppliedScience/School-Requirements/General-Education-Requirements"
+    },
+    {
+      "label": "UCLA Samueli OASA - DARS",
+      "url": "https://www.seasoasa.ucla.edu/dars/"
+    },
+    {
+      "label": "UCLA Samueli OASA - Degree Candidate Information (DARS PDF instructions)",
+      "url": "https://www.seasoasa.ucla.edu/degree-candidate-information/"
+    },
+    {
+      "label": "UCLA HHMI Pathways - First-Year Course Planning FAQs (DARS navigation)",
+      "url": "https://www.hhmipathways.ucla.edu/counseling-faqs"
+    },
+    {
+      "label": "UCLA Samueli OASA - Bioinformatics Minor",
+      "url": "https://www.seasoasa.ucla.edu/bioinf/"
+    },
+    {
+      "label": "UCLA Samueli OASA - Data Science Engineering Minor",
+      "url": "https://www.seasoasa.ucla.edu/datasci"
+    },
+    {
+      "label": "UCLA Samueli OASA - Environmental Engineering Minor",
+      "url": "https://www.seasoasa.ucla.edu/environmental-engineering/"
+    },
+    {
+      "label": "UCLA Samueli OASA - 2024-2025 Computer Science Undergraduate Study (Bioinformatics + Data Science Engineering minors)",
+      "url": "https://www.seasoasa.ucla.edu/curric-24-25/44-compsci-ugstd-24.html"
+    }
+  ],
+  "transferRules": [
+    {
+      "id": "lower-division-105-unit-cap",
+      "title": "105 lower-division quarter-unit cap (Fall 2017 admits and later)",
+      "detail": "After completing 105 lower-division quarter units toward the degree in all institutions attended, no further UNIT credit for courses completed at a community college or for lower-division courses at any institution outside UC. Subject credit may still be granted to satisfy a lower-division requirement if the course is evaluated as equivalent (e.g. MATH 33A requirement met, 0 units posted). AP/IB/A-Level units and units earned at any UC campus (extension, summer, cross-campus, UCEAP, Intercampus Visitor, regular year) are NOT included in the 105 limitation. Semester units x1.5 = quarter units."
+    },
+    {
+      "id": "total-units-180-213",
+      "title": "Total units to graduate: minimum 180, maximum 213",
+      "detail": "Samueli BS requires minimum 180 units (2026-27 catalog indexed text: minimum 180-185 depending on program); maximum allowed 213 units, after which enrollment may not normally continue without associate dean permission (Departmental Scholars exempt). AP credit may exceed the 213 maximum by the amount of that credit and does not count against the unit maximum. Students over the 105 cap taking a non-UC course for subject credit must still reach 180 posted units."
+    },
+    {
+      "id": "residency-36-of-last-48",
+      "title": "Academic residence: 36 of last 48 units in Samueli at UCLA",
+      "detail": "Of the last 48 units completed for the BS, 36 must be earned in residence in UCLA Samueli on this campus; no more than 16 of those 36 may be completed in UCLA Summer Sessions."
+    },
+    {
+      "id": "upper-division-minimum",
+      "title": "Upper-division minimum units",
+      "detail": "No standalone Samueli-wide upper-division unit minimum (e.g. 60) was found in the Samueli school requirements opened; the seven school requirements are unit, scholarship, academic residence, writing, technical breadth, ethics, and GE. Upper-division load is set by each major's curriculum. Do not apply the College/Public Health 60-upper-division-unit rule to Samueli without verification.",
+      "unverified": true
+    },
+    {
+      "id": "ge-igetc-calgetc",
+      "title": "GE for transfers: full IGETC / Cal-GETC only; partial not accepted by Samueli",
+      "detail": "Full IGETC (began CCC before Fall 2025) or full Cal-GETC (began CCC Fall 2025 or later), completed entirely before enrolling at UCLA, fulfills all UCLA lower-division GE requirements. Samueli does not accept partial IGETC or partial Cal-GETC; otherwise students must fulfill Samueli GE (5 courses, 24 units minimum). Completion is not required and not recommended/encouraged for Engineering applicants, who should focus on lower-division major preparation; OASA recommends 2-3 GE electives beyond the two English composition courses and requires at least one Social/Behavioral Science or Arts/Humanities course for admission eligibility. Note: UCLA Admission's general transfer page says partial IGETC is accepted (not missing Areas 1-2) and partial Cal-GETC is not accepted campus-wide, but Samueli/catalog text is stricter for Engineering (no partial). Individual courses taken toward an unfinished IGETC may still be evaluated individually for GE/course equivalence."
+    },
+    {
+      "id": "ge-csu-ge-breadth",
+      "title": "CSU GE Breadth",
+      "detail": "No official UCLA Samueli source opened states that CSU GE Breadth certification satisfies Samueli GE. Only full IGETC/Cal-GETC is stated to fulfill UCLA GE. Treat CSU GE courses as individually evaluated transfer courses until verified.",
+      "unverified": true
+    },
+    {
+      "id": "assist-articulation",
+      "title": "ASSIST articulation (California community colleges)",
+      "detail": "Articulation agreements between California community colleges and UCLA Samueli, including college-specific course numbers for preparation-for-the-major requirements, are on ASSIST (assist.org). UCLA Admission: ASSIST provides UC Transfer Course Agreements, selected Major Preparation Articulation Agreements for all CCCs, and IGETC/Cal-GETC course lists. Completion of required preparation-for-the-major courses is critical for transfer admission."
+    },
+    {
+      "id": "transferology-articulation",
+      "title": "Transferology articulation (advisory only)",
+      "detail": "Transferology shows established articulations for lower-division and some upper-division engineering courses from California community colleges (and other schools) to UCLA; UCLA students log in with UCLA logon. For GE, UC-H = Humanities, UC-B = Social Science, UC-S = Physical/Life Science codes; exact UCLA course equivalence is not required for GE. For lower-division Math/Physics/Chemistry/Life Science/Programming/Statistics, use Agreements between two campuses > UCLA > By Major; a combination of CCC courses may be required for one UCLA course; check date ranges and double-check with department/counselor. UCLA Admission warns Transferology is advisory only and does not guarantee transferability. Samueli does not accept Logic or Critical Thinking courses as GE."
+    },
+    {
+      "id": "course-evaluation-process",
+      "title": "Samueli course evaluation request process and timing",
+      "detail": "Submit the Course Evaluation Request Form (via MyUCLA Workflow / Message Center) BEFORE taking the course to determine equivalence. Timing: GE evaluation about 1 week; engineering course evaluation at least 4 weeks (some pages say allow 3-4 weeks), may be tentative pending materials after completion; maximum 4 courses submitted for evaluation at a time due to volume; results emailed (DoNotReply alias). Courses not on Transferology or at a 4-year school: submit course outline/syllabus with topics and textbooks to the relevant department undergraduate counseling office (Math, Physics, Chemistry, Life Science, Statistics, English Composition listed by OASA); if deemed equivalent, get written verification and submit it with name/student ID via Message Center. No public list of previously evaluated courses exists. Writing (English 3/4W) credit is determined by Undergraduate Admission. For credit to apply, submit transcripts and evaluation materials no later than the end of the first term at UCLA after completing the work; official electronic transcript to UCLA Admissions via Parchment, then contact engineering credit evaluators via Message Center once credit posts to DPR/DARS."
+    },
+    {
+      "id": "concurrent-enrollment-summer-only",
+      "title": "Concurrent enrollment prohibited except summer (and UC Online)",
+      "detail": "Samueli prohibits concurrent enrollment: courses taken at other schools during a term also enrolled at UCLA (Fall/Winter/Spring) receive no credit. Students may concurrently enroll only during Summer Sessions at other institutions. Sole regular-term exception: UC Online / UC Cross-Campus Enrollment System. Catalog: concurrent enrollment at a non-UC institution including UCLA Extension is not permitted except in extraordinary circumstances with prior petition approval; special UC intersegmental programs exist. UCLA Extension courses cannot be taken for degree credit."
+    },
+    {
+      "id": "repeat-failed-courses",
+      "title": "Repeat rules for failed / low-grade courses",
+      "detail": "A UCLA course needing repeat (C- or lower, or NP) must be repeated at UCLA, not at another school. A course may not be repeated more than once without Associate Dean approval via OASA petition. For undergraduates repeating a total of 16 units or less, only the most recent letter grades/grade points count in GPA (all grades remain on transcript); after 16 repeated units, GPA is based on all letter grades and total units attempted. Courses originally letter-graded may not be repeated P/NP."
+    },
+    {
+      "id": "transfer-admission-prep",
+      "title": "Transfer admission preparation expectations (Samueli)",
+      "detail": "Junior-level transfer only: minimum 60 transferable semester units (90 quarter units) and two transferable English courses before enrolling; Samueli applicants need at least 3.4 GPA in college work; excellent grades especially in major prep expected; all courses applied to the major (core or electives) must be letter-graded (GE may be P/NP if home institution allows). CCC students are expected to remain at CCC to complete lower-division chemistry, computer programming, English composition, mathematics, physics, and recommended engineering courses before transferring; lower-division requirements should be completed by end of spring prior to enrollment. Transfer applicants to non-Engineering majors cannot change into Samueli after decisions; admitted Engineering transfers rarely may change major and cannot change into CS, CSE, Aerospace, or Mechanical Engineering. Fall admission only; UC application Oct 1-Nov 30."
+    },
+    {
+      "id": "grades-gpa-transfer",
+      "title": "Transfer grades and GPA",
+      "detail": "Only courses taken at another UC campus or via EAP/UCEAP count toward UCLA GPA; non-UC 4-year courses grant units (subject to caps) but not GPA. Required courses/major electives taken elsewhere are expected letter-graded, not P/NP. Students must check UC-transferability themselves. Transfer/AP credit cannot be 'untransferred'."
+    },
+    {
+      "id": "catalog-rights-ccc",
+      "title": "Catalog rights for CCC transfers",
+      "detail": "Students normally follow the curriculum in effect when they enter Samueli; California community college transfer students may instead select the UCLA General Catalog curriculum in effect when they began CCC work in an engineering program, provided attendance has been continuous since then."
+    }
+  ],
+  "apCredit": [
+    {
+      "exam": "Calculus AB",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "MATH Calculus title credit; 8-unit max for both calculus exams"
+        },
+        {
+          "minScore": 5,
+          "creditCourseIds": [
+            "MATH 31A"
+          ],
+          "units": 4,
+          "notes": "MT: may elect MATH 31A (4 units) in place of title credit; OASA: score 5 may satisfy Math 31A"
+        }
+      ]
+    },
+    {
+      "exam": "Calculus BC",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "MATH Calculus title credit; 8-unit max for both calculus exams"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "MATH 31A"
+          ],
+          "units": 8,
+          "notes": "MT: may elect MATH 31A (4 units) in addition to 4 units title credit"
+        },
+        {
+          "minScore": 5,
+          "creditCourseIds": [
+            "MATH 31A",
+            "MATH 31B"
+          ],
+          "units": 8,
+          "notes": "MT: may elect MATH 31B (4 units) in addition to MATH 31A credit (4 units); table lists MATH 31A/Calculus"
+        }
+      ]
+    },
+    {
+      "exam": "Calculus BC: AB Subscore",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "MATH Unassigned; counts toward 8-unit calculus max"
+        }
+      ]
+    },
+    {
+      "exam": "Physics 1",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "PHYSICS General title credit; 8-unit max for all physics exams; no PHYSICS 1A equivalence"
+        }
+      ]
+    },
+    {
+      "exam": "Physics 2",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "PHYSICS General title credit; 8-unit max for all physics exams"
+        }
+      ]
+    },
+    {
+      "exam": "Physics C: Mechanics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "PHYSICS General C title credit; 8-unit max for all physics exams"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "PHYSICS 1A"
+          ],
+          "units": 4,
+          "notes": "PT: score 4 or 5 may elect PHYSICS 1A (4 units) in place of title credit"
+        }
+      ]
+    },
+    {
+      "exam": "Physics C: Electricity and Magnetism",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "PHYSICS General C title credit; no PHYSICS 1B/1C equivalence listed; 8-unit physics max"
+        }
+      ]
+    },
+    {
+      "exam": "Chemistry",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "CHEM Introductory title credit"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "CHEM 20A"
+          ],
+          "units": 8,
+          "notes": "CHEM General; CT: score 4 or 5 may elect CHEM 20A (4 units) in addition to 4 units title credit"
+        }
+      ]
+    },
+    {
+      "exam": "Computer Science A",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "COM SCI Unassigned; units offered may vary; 8-unit max for CS A and AB; no CS 31 equivalence"
+        }
+      ]
+    },
+    {
+      "exam": "Computer Science Principles",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "COM SCI Computer Science Principles title credit"
+        }
+      ]
+    },
+    {
+      "exam": "English Language and Composition",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "ENGL Unassigned; satisfies Entry Level Writing (EW); 8-unit max for both English exams"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "ENG COMP 3"
+          ],
+          "units": 8,
+          "notes": "Satisfies EW and Writing I (W1)"
+        }
+      ]
+    },
+    {
+      "exam": "English Literature and Composition",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "ENGL Unassigned; satisfies EW; 8-unit max for both English exams"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "ENG COMP 3"
+          ],
+          "units": 8,
+          "notes": "Satisfies EW and Writing I (W1)"
+        }
+      ]
+    },
+    {
+      "exam": "Biology",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "LIFE SCI Unassigned; no GE application (AP credit does not satisfy GE)"
+        }
+      ]
+    },
+    {
+      "exam": "Statistics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "STATS Unassigned; no STATS 10/100A equivalence"
+        }
+      ]
+    },
+    {
+      "exam": "Environmental Science",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "GEOG Environmental Science title credit"
+        }
+      ]
+    },
+    {
+      "exam": "Microeconomics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "ECON Unassigned (May 2021 or after: scores 3-4 unassigned)"
+        },
+        {
+          "minScore": 5,
+          "creditCourseIds": [
+            "ECON 1"
+          ],
+          "units": 4,
+          "notes": "May 2021 or after; pre-May 2021 score 4-5 earned ECON 1"
+        }
+      ]
+    },
+    {
+      "exam": "Macroeconomics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "ECON Unassigned (May 2021 or after: scores 3-4 unassigned)"
+        },
+        {
+          "minScore": 5,
+          "creditCourseIds": [
+            "ECON 2"
+          ],
+          "units": 4,
+          "notes": "May 2021 or after; pre-May 2021 score 4-5 earned ECON 2"
+        }
+      ]
+    },
+    {
+      "exam": "Psychology",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "PSYCH Unassigned"
+        },
+        {
+          "minScore": 4,
+          "creditCourseIds": [
+            "PSYCH 10"
+          ],
+          "units": 4,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "exam": "US History",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "HIST United States title credit; satisfies American History and Institutions (AH)"
+        }
+      ]
+    },
+    {
+      "exam": "US Government and Politics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "POL SCI United States title credit; satisfies AH"
+        }
+      ]
+    },
+    {
+      "exam": "Comparative Government and Politics",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "POL SCI Comparative title credit"
+        }
+      ]
+    },
+    {
+      "exam": "European History",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "HIST European title credit"
+        }
+      ]
+    },
+    {
+      "exam": "World History",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "HIST World title credit"
+        }
+      ]
+    },
+    {
+      "exam": "Human Geography",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 4,
+          "notes": "GEOG Human Geography title credit"
+        }
+      ]
+    },
+    {
+      "exam": "Art History",
+      "scores": [
+        {
+          "minScore": 3,
+          "creditCourseIds": [],
+          "units": 8,
+          "notes": "ART HIS Art History title credit"
+        }
+      ]
+    }
+  ],
+  "darsAccess": {
+    "steps": [
+      "Declare Technical Breadth Area (and major option/track or CS Sci-Tech option if applicable) on MyEngineering (my.engineering.ucla.edu: My Profile > About Me > Technical Breadth Area) before running DARS, or credit may not apply accurately; allow at least 24 hours for DARS to update.",
+      "Sign in to MyUCLA (my.ucla.edu) with UCLA logon.",
+      "Open the Academics tab/menu and select Degree Progress/Audit Report under Academic Profile.",
+      "Run a new DARS report via the Degree Audit System (Run Current Program / Run Audit).",
+      "Select OPEN ALL SECTIONS under the pie chart to view the full report.",
+      "Review every section, including GE Foundations/category near the bottom and the Available Courses section for courses not applied to a requirement."
+    ],
+    "exportOptions": [
+      "Printer-friendly view: toggle PRINTER friendly near the top right after OPEN ALL SECTIONS, then browser Print > Save as PDF (official OASA instructions for attaching DARS to the Statement of Degree Candidacy).",
+      "No official CSV/JSON/data export was found in official sources opened; paste-in or PDF-upload parsing only. Do not collect student credentials or scrape MyUCLA/DARS."
+    ],
+    "notes": [
+      "DARS (Degree Audit Reporting System) shows credit received and requirements left to complete; it is a tentative audit only - the degree check is the official record. DPR (Degree Progress Report) is designed for Letters and Science and shows Admission's transfer evaluation, NOT Samueli's major-applied evaluation.",
+      "Parser structure (from official descriptions): header/status (e.g. top reads 'All Degree Requirements met and In-Progress' when satisfied), pie-chart summary, expandable sections per requirement area (major prep, major, GE Foundations/categories toward the bottom, Technical Breadth, writing/ethics, units), requirement status with bold indicating requirements still to complete, completed/in-progress courses applied per section, and an Available Courses section listing credit not applied to any requirement. Exact field labels/column layout of the printer-friendly text were not verified from a sample audit.",
+      "Official Degree Audit (separate from student-run DARS) is sent by OASA Degree Audit Team to degree candidates via MyUCLA Notice / MyEngineering > My Notices > Degree Audit, one quarter before degree expected term process.",
+      "Import design: let the student paste the printer-friendly DARS text or upload the print-to-PDF they generated themselves; never ask for UCLA logon credentials."
+    ]
+  },
+  "samueliMinors": [
+    {
+      "id": "bioinformatics",
+      "name": "Bioinformatics",
+      "units": 35,
+      "courseIds": [
+        "CS 32",
+        "COMPTNG 10C",
+        "LIFESCI 7A",
+        "MATH 33A",
+        "MATH 61",
+        "CS 180",
+        "MATH 182",
+        "CS M184",
+        "CS C121",
+        "CS C122",
+        "CS C124"
+      ],
+      "notes": "2024-2025 catalog: lower-division 17 units min (CS 32 or COMPTNG 10C, LIFESCI 7A, MATH 33A, MATH 61) + upper-division 18 units min (CS 180 or MATH 182; CS M184; two of CS C121/C122/C124; one elective from CHEM C100, CHEM 153B, C&EE 110, CS C121/C122/C124/170A/CM186/CM187, EE BIOL C135, EC ENGR 102/131A/141, HUM GEN C144, MATH 170A/170E, MIMG 132, MCD BIO 144/187AL, PHYSCI 125, STATS 100A/100B). units=35 is the sum of stated minima (17+18), not a single published total. Gates: good standing 2.0+, at least two lower-division requirements completed with C or better, at least one regular UCLA quarter before applying, application once per quarter (Fall 2024+ process). 20 units must be unique to minor; letter grade, min C- each, 2.0 minor GPA. Up to 8 units BIOINF/CS 194/199 elective by petition. Course IDs normalized COM SCI->CS, EC ENGR kept as in source."
+    },
+    {
+      "id": "data-science-engineering",
+      "name": "Data Science Engineering",
+      "units": 28,
+      "courseIds": [
+        "CS 32",
+        "MATH 33A",
+        "C&EE 110",
+        "EC ENGR 131A",
+        "MATH 170A",
+        "MATH 170E",
+        "STATS 100A",
+        "CS M148",
+        "EC ENGR M148",
+        "CS 145",
+        "CS M146",
+        "EC ENGR M146"
+      ],
+      "notes": "2024-2025 catalog: lower-division 8 units (CS 32, MATH 33A) + required upper-division 12 units min (one probability: C&EE 110/EC ENGR 131A/MATH 170A/170E/STATS 100A; CS M148 or EC ENGR M148; CS 145 or CS/EC ENGR M146) + elective upper-division 8 units min (two from CS M119/C121/C122/C124/143/145/M146/161/180/M182, EC ENGR 102/113/114/M119/133A/M146/C147/183DA+183DB both, MECH&AE C137/185, STATS 100B/115/170/C180). units=28 sum of minima. Gates: 3.0 cumulative UCLA GPA, both lower-division courses B- or better on first attempt (effective Winter 2024, repeats not considered), at least one regular UCLA quarter, once-per-quarter application; last-year applicants with 4+ courses left in final two quarters may be denied. 20 units unique to minor; letter grade, min C each, 2.0 minor GPA. Newer worksheet (revised 01/26/2026) exists - elective list may have changed, verify."
+    },
+    {
+      "id": "environmental-engineering",
+      "name": "Environmental Engineering",
+      "units": 28,
+      "courseIds": [
+        "MATH 32A",
+        "MATH 3C",
+        "C&EE 153",
+        "C&EE 110",
+        "C&EE 150",
+        "C&EE 151",
+        "C&EE 152",
+        "C&EE 154",
+        "C&EE 155",
+        "C&EE 156A",
+        "C&EE 156B",
+        "C&EE 157A",
+        "C&EE 157B",
+        "C&EE 157C",
+        "C&EE 157L",
+        "C&EE C159",
+        "C&EE 163",
+        "C&EE 164",
+        "C&EE M165",
+        "C&EE M166",
+        "CH ENGR 102A",
+        "MECH&AE 103",
+        "C&EE 107",
+        "MECH&AE 105A"
+      ],
+      "notes": "OASA minor page: lower-division 4 units (MATH 3C or 32A) + upper-division 24 units min (C&EE 153 plus five courses from C&EE 110/150/151/152/154/155/156A/156B/157A/157B/157C/157L/C159/163/164/M165/M166, CH ENGR 102A, MECH&AE 103 or C&EE 107 by petition, MECH&AE 105A). No credit for both MECH&AE 103 and C&EE 107, nor both MECH&AE 105A and CH ENGR 102A. units=28 sum of minima. Gates: good standing 2.0+, once-per-quarter application (Fall 2024+). Minimum 20 upper-division units beyond major/another minor, at least 16 units in residence at UCLA, transfer credit subject to departmental approval; letter grade, min C each, 2.0 GPA."
+    }
+  ],
+  "todos": [
+    "Verify whether Samueli has any standalone upper-division unit minimum in the 2026-27 catalog (JS-rendered pages returned no body text; school-requirements list found has no such rule).",
+    "Verify CSU GE Breadth treatment for Samueli transfers with OASA/Admission - no official statement found; only full IGETC/Cal-GETC stated to fulfill GE.",
+    "Reconcile partial-IGETC wording: UCLA Admission general page (partial accepted if Areas 1-2 complete) vs Samueli/catalog (school does not accept partial IGETC/Cal-GETC) - planner should use Samueli rule for Samueli majors and surface the conflict.",
+    "Confirm 2026-27 minor requirements: Bioinformatics/Data Science Engineering lists verified from 2024-2025 announcement + current OASA minor pages; Data Science Engineering worksheet revised 01/26/2026 may update electives/petition-only courses.",
+    "Confirm AP chart catalog year: admission.ucla.edu engineering AP page is undated and states credit is subject to change without notice; re-verify each fall. AP Precalculus, AP Seminar/Research, and language exams beyond those listed were not captured for Samueli relevance - check full chart before adding.",
+    "Obtain a redacted/sample printer-friendly DARS text layout (with student consent, no credentials) to confirm exact section headings, status markers, and course-row columns for the paste-in parser; current structure notes are from official descriptions only.",
+    "Decide planner semantics for AP 'may elect' credit (MATH 31A/31B, CHEM 20A, PHYSICS 1A): model as electable subject credit, not automatic, and enforce group unit caps (calculus 8, physics 8, English 8, CS A/AB 8).",
+    "Verify transfer prep course lists per major on ASSIST (major-specific) - this file covers school-level rules only."
+  ],
+  "notes": [
+    "AP chart spot-verified 2026-12-27 against UCLA Undergraduate Admission \"Advanced Placement Credit - School of Engineering\" (undated, subject to change without notice; re-verify each fall): all 25 encoded exams match, including electable subject credit (MT/CT/PT), 8-unit group maxima (calculus, physics, English, CS), AP credit not satisfying GE, and AP units not counting against the degree unit maximum. Admission prints ENGCOMP 3; encoded here as ENG COMP 3 to match catalog course ids."
+  ]
+}

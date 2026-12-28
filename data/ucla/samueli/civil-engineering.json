@@ -1,0 +1,2036 @@
+{
+  "id": "civil-engineering",
+  "name": "Civil Engineering",
+  "degree": "B.S.",
+  "department": "Civil and Environmental Engineering",
+  "catalogYear": "2025-2026",
+  "totalUnits": 181,
+  "sources": [
+    {
+      "label": "SEAS OASA 2025-2026 Civil and Environmental Engineering Undergraduate Study",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/37-civenvi-ugstd-25.html"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (PDF)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "SEAS OASA General Education and Writing Requirement",
+      "url": "https://www.seasoasa.ucla.edu/ge-home/"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (curriculum tables pp.176-191; school/minor requirements)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "UCLA General Catalog 2025-26 course pages",
+      "url": "https://catalog.registrar.ucla.edu/"
+    },
+    {
+      "label": "SEAS OASA Civil and Environmental Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/civil-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Chemical Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/course-term-offerings/"
+    },
+    {
+      "label": "UCLA Chemistry tentative course offerings 2026-2027",
+      "url": "https://www.chemistry.ucla.edu/undergraduate/student-resources/tentative-course-offerings/"
+    },
+    {
+      "label": "SEAS OASA Computer Science tentative course offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/cs-tentative-offerings/"
+    },
+    {
+      "label": "SEAS OASA Materials Science and Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/materials-science-and-engineering-course-offerings/"
+    },
+    {
+      "label": "UCLA Mathematics undergraduate tentative schedule 2026-2027",
+      "url": "https://www.math.ucla.edu/ugrad/courses"
+    },
+    {
+      "label": "SEAS OASA Mechanical and Aerospace Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/mae-course-term-offerings/"
+    },
+    {
+      "label": "UCLA Schedule of Classes (public, recent terms; historical pattern only)",
+      "url": "https://sa.ucla.edu/ro/Public/SOC"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "notes": [
+    "Course IDs use UCLA General Catalog subject abbreviations as printed on the official requirement pages (e.g. COM SCI, C&EE, CH ENGR, MECH&AE, MAT SCI).",
+    "Placeholder groups (ethics/writing, Writing I, Technical Breadth, GE) reference shared school-wide data; see data/ucla/shared/.",
+    "unverified:true on a course means at least one of units/prerequisites/offered is a placeholder or unknown - see its notes. Prerequisites null means unknown, not none, except where verified.",
+    "Preparation: 16 courses. The major: 23 courses = 12 required (7 fixed + 1 from each of 5 option pairs), 3 technical breadth, at least 8 field electives (32 units).",
+    "Field electives must include at least 2 design courses (1 must be capstone design) and 2 laboratory courses from two distinct areas (both C&EE 120L and 129L may satisfy the two-laboratory rule). Courses used for required requirements may not also count as field electives. Sub-constraints are in group notes; schema v1 cannot enforce them.",
+    "Curriculum-table total (2025-2026 Samueli Announcement p.184): 181 or 182 units; totalUnits records the low end where the table gives a range (actual total depends on choices). School minimum is 180 units, maximum 213.",
+    "Requirements verified against the 2025-2026 OASA undergraduate-study page on 2026-12-27 (diff vs 2024-2025 checked): only changes are C&EE C184 added to Transportation field electives and the ethics/writing recommendation now naming C&EE 109W (2025-2026 Announcement school requirements still list C&EE 109EW as the Civil ethics alternative \u2014 verify which number is current with OASA).",
+    "Offered seasons (checked 2026-12-27): 72/88 courses known \u2014 63 from 2026-2027 department tentative schedules, 9 historical-pattern (Schedule of Classes 25F-27W or a prior year; a pattern, not a guarantee), 16 unknown (offered=null, no seasonal warning). Tentative schedules change; verify in the department tentative schedule / Schedule of Classes. Refresh with scripts/refresh-seasons.py."
+  ],
+  "todos": [
+    "Encode suggestedPlan from the official curriculum table (2025-2026 Samueli Announcement pp.176-191, totals already extracted): tables contain or-choices and placeholder slots (GE/TBA/electives) that need mapping to courseIds/groups; engine-seeded demo plans are used until then.",
+    "Encode field-elective sub-constraints (design/lab/capstone/area rules) once schema supports nested constraints.",
+    "Offered seasons: 16 courses still unknown (offered=null) \u2014 verify from department tentative schedules; re-run scripts/refresh-seasons.py each academic year."
+  ],
+  "courses": [
+    {
+      "id": "CHEM 20A",
+      "title": "Chemical Structure",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "MATH 31A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): high school chemistry or equivalent background and three and one half years of high school mathematics. Preparation (not enforced): high school physics. diagnostic test / placement requirement. Catalog requisites: preparation: high school chemistry or equivalent background and three and one half years of high school mathematics; preparation: high school physics; prereq: completion of Chemistry Diagnostic Test; coreq: Mathematics 31A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20B",
+      "title": "Chemical Energetics and Change",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CHEM 14A",
+              "CHEM 14AE",
+              "CHEM 20A",
+              "CHEM 20AH"
+            ]
+          },
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 14A or 14AE or 20A or 20AH, and Mathematics 31A, with grades of C\u2013 or better; coreq: Mathematics 31B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20L",
+      "title": "General Chemistry Laboratory",
+      "units": 3,
+      "prerequisites": {
+        "any": [
+          "CHEM 14A",
+          "CHEM 20A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Corequisite (one of): course 14B or 20B. Catalog requisites: prereq: course 14A or 20A with grade of C\u2013 or better; coreq: course 14B or 20B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 1",
+      "title": "Civil Engineering and Infrastructure",
+      "units": 2,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31A",
+      "title": "Differential and Integral Calculus",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry). grade of C\u2013 or better required. diagnostic test / placement requirement. Catalog requisites: preparation: at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry); prereq: successful completion of Mathematics Diagnostic Test or course 1 with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31B",
+      "title": "Integration and Infinite Series",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32A",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32B",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: courses 31B and 32A, with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33A",
+      "title": "Linear Algebra and Applications",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "MATH 3B",
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 3B or 31B or 32A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1A",
+      "title": "Physics for Scientists and Engineers: Mechanics",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1B",
+      "title": "Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [
+        "MATH 32A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1C",
+      "title": "Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [
+        "MATH 32B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 4AL",
+      "title": "Physics Laboratory for Scientists and Engineers: Mechanics",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "PHYSICS 1A",
+          "PHYSICS 1AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Corequisite (one of): course 1B or 1BH. Catalog requisites: prereq: course 1A or 1AH; coreq: course 1B or 1BH. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE M20",
+      "title": "Introduction to Computer Programming with MATLAB",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CS 31",
+      "title": "Introduction to Computer Science I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33B",
+      "title": "Differential Equations",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Preparation (not enforced): course 33A. Catalog requisites: prereq: course 31B with grade of C\u2013 or better; preparation: course 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE 82",
+      "title": "Mathematics of Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A",
+          "MECH&AE M20"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A; prereq: course M20. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 58XP",
+      "title": "Climate Change, Water Quality, and Ecosystem Functioning",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "EPS SCI 3",
+      "title": "Astrobiology",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "EPS SCI 15",
+      "title": "Blue Planet: Introduction to Oceanography",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "EPS SCI 16",
+      "title": "Major Events in History of Life",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "EPS SCI 17",
+      "title": "Dinosaurs and Their Relatives",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "EPS SCI 20",
+      "title": "Natural History of Southern California",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENVIRON 12",
+      "title": "Sustainability and Environment",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "LIFESCI 7A",
+      "title": "Cell and Molecular Biology",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MIMG 5",
+      "title": "Science of Memory and Learning",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MIMG 6",
+      "title": "Microbiology for Nonmajors",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "NEUROSC 10",
+      "title": "Brain Made Simple: Neuroscience for 21st Century",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Preparation (not enforced): high school background in either biology or chemistry. Catalog requisites: preparation: high school background in either biology or chemistry. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 103",
+      "title": "Applied Numerical Computing and Modeling in Civil and Environmental Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE M20",
+              "CS 31"
+            ]
+          },
+          {
+            "any": [
+              "MATH 33B",
+              "MECH&AE 82"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "may be taken concurrently. Catalog requisites: prereq: course M20 (or Computer Science 31), Mathematics 33B or Mechanical and Aerospace Engineering 82 (either may be taken concurrently). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 108",
+      "title": "Introduction to Mechanics of Deformable Solids",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 91",
+              "MECH&AE 101"
+            ]
+          },
+          "MATH 32B",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 91 or Mechanical and Aerospace Engineering 101, Mathematics 32B, Physics 1A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 120",
+      "title": "Principles of Soil Mechanics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 108"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 135A",
+      "title": "Elementary Structural Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE M20",
+              "CS 31"
+            ]
+          },
+          "C&EE 108"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses M20 (or Computer Science 31), 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 150",
+      "title": "Introduction to Hydrology",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE M20",
+              "CS 31"
+            ]
+          },
+          {
+            "any": [
+              "C&EE 107",
+              "MECH&AE 103"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses M20 (or Computer Science 31), 107 (or Mechanical and Aerospace Engineering 103). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 153",
+      "title": "Introduction to Environmental Engineering Science",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "C&EE 107",
+          "MECH&AE 103"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 107 (or Mechanical and Aerospace Engineering 103). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 190",
+      "title": "Professional Practice",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "C&EE 121",
+          "C&EE 141",
+          "C&EE 142",
+          "C&EE 151",
+          "C&EE 155"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "may be taken concurrently. Catalog requisites: prereq: one course from 121, 141, 142, 151, 155 (may be taken concurrently). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 102A",
+      "title": "Thermodynamics I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE 105A",
+      "title": "Introduction to Engineering Thermodynamics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20B",
+          "MATH 32B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20B, Mathematics 32B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 91",
+      "title": "Statics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A",
+          "MATH 31B",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 31A, 31B, Physics 1A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE 101",
+      "title": "Statics and Strength of Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A",
+          "MATH 31B",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 31A, 31B, Physics 1A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C104",
+      "title": "Structure, Processing, and Properties of Civil Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 91",
+              "MECH&AE 101"
+            ]
+          },
+          "CHEM 20A",
+          "CHEM 20B",
+          "MATH 31A",
+          "MATH 31B",
+          "MATH 32B",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [
+        "C&EE 108"
+      ],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 91 or Mechanical and Aerospace Engineering 101, Chemistry 20A, 20B, Mathematics 31A, 31B, 32B, Physics 1A, 1B, 1C; coreq: course 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 104",
+      "title": "Science of Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [
+        "PHYSICS 1B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 20L, Physics 1A; coreq: Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 107",
+      "title": "Environmental Fluid Mechanics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): Some knowledge of MATLAB or Python. Catalog requisites: prereq: Mathematics 32B, 33A; preparation: Some knowledge of MATLAB or Python. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE 103",
+      "title": "Elementary Fluid Mechanics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "MATH 33A",
+          "PHYSICS 1B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 32B, 33A, Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 110",
+      "title": "Introduction to Probability and Statistics for Engineers",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32A",
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): course M20. Catalog requisites: prereq: Mathematics 32A, 33A; preparation: course M20. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C111",
+      "title": "Machine Learning and Artificial Intelligence for Civil Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE M20",
+          "CHEM 20A",
+          "CHEM 20B",
+          "MATH 31A",
+          "MATH 31B",
+          "MATH 32B",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course M20, Chemistry 20A, 20B, Mathematics 31A, 31B, 32B, Physics 1A, 1B, 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C105",
+      "title": "Structure and Properties of Amorphous Civil Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 91",
+              "MECH&AE 101"
+            ]
+          },
+          "CHEM 20A",
+          "CHEM 20B",
+          "MATH 31A",
+          "MATH 31B",
+          "MATH 32B",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [
+        "C&EE 108"
+      ],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 91 or Mechanical and Aerospace Engineering 101, Chemistry 20A, 20B, Mathematics 31A, 31B, 32B, Physics 1A, 1B, 1C; coreq: course 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C106",
+      "title": "Modeling and Simulation of Civil Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "MATH 31A",
+          "MATH 31B",
+          "MATH 32B",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry and Biochemistry 20A, 20B, Mathematics 31A, 31B, 32B, Physics 1A, 1B, 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C182",
+      "title": "Rigid and Flexible Pavements: Design, Materials, and Serviceability",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE C104",
+          "C&EE 108",
+          "C&EE 120",
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses C104, 108, 120, Materials Science 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "C&EE 108L",
+      "title": "Experimental Structural Mechanics",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "C&EE 108"
+      ],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Requisite or corequisite (encoded as corequisite): course 108. Catalog requisites: either: course 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 116XP",
+      "title": "Engineering and Environmental Justice",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 154",
+      "title": "Chemical Fate and Transport in Aquatic Environments",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 153"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 153. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 155",
+      "title": "Unit Operations and Processes for Water and Wastewater Treatment",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 153"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 153. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C159",
+      "title": "Green Infrastructure",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 150",
+          "C&EE 153"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 150, 153. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C164",
+      "title": "Sustainable Waste Management",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 153"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 153. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE M165",
+      "title": "Environmental Nanotechnology: Implications and Applications",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ENGR M101"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Engineering M101. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "C&EE M166",
+      "title": "Environmental Microbiology",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 153"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 153. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 156A",
+      "title": "Environmental Chemistry Laboratory",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 153",
+          "CHEM 20A",
+          "CHEM 20B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "may be taken concurrently. Catalog requisites: prereq: course 153 (may be taken concurrently), Chemistry 20A, 20B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 156B",
+      "title": "Environmental Engineering Unit Operations and Processes Laboratory",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 157B",
+      "title": "Design of Water Treatment Plants",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 155",
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 155, 190. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 157C",
+      "title": "Design of Wastewater Treatment Plants",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 155",
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 155, 190. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 125",
+      "title": "Fundamentals of Earthquake Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 120L",
+      "title": "Soil Mechanics Laboratory",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "C&EE 120"
+      ],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Requisite or corequisite (encoded as corequisite): course 120. Catalog requisites: either: course 120. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 129L",
+      "title": "Engineering Geomatics",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 121",
+      "title": "Design of Foundations and Earth Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 120"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 120. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 123",
+      "title": "Advanced Geotechnical Design",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 121",
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [
+        "C&EE 132"
+      ],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 121, 190; coreq: course 132. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 157A",
+      "title": "Hydrologic Modeling",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "C&EE 150",
+          "C&EE 151"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 150 or 151. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C158",
+      "title": "Coastal Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 107",
+              "MECH&AE 103"
+            ]
+          },
+          "C&EE 151"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 107 or Mechanical and Aerospace Engineering 103, 151. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 157L",
+      "title": "Hydrologic Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 150"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 150. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 151",
+      "title": "Introduction to Water Resources Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 107",
+              "MECH&AE 103"
+            ]
+          },
+          "C&EE 150"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): courses 103, 110. Catalog requisites: prereq: courses 107 (or Mechanical and Aerospace Engineering 103), 150; preparation: courses 103, 110. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 152",
+      "title": "Hydraulic and Hydrologic Design",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 150",
+          "C&EE 151",
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 150, 151, 190. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 130",
+      "title": "Elementary Structural Mechanics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 108"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 108. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 132",
+      "title": "Dynamics of Rigid and Flexible Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 91",
+          "PHYSICS 1B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 91, Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 135B",
+      "title": "Intermediate Structural Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE M135C",
+      "title": "Introduction to Finite Element Methods",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "C&EE 130",
+          "MECH&AE 156A",
+          "MECH&AE 166A"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 130 or Mechanical and Aerospace Engineering 156A or 166A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "C&EE 142",
+      "title": "Design of Reinforced Concrete Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 135L",
+      "title": "Structural Design and Testing Laboratory",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE M20",
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses M20, 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 140L",
+      "title": "Structural Components and Systems Testing Laboratory",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 142"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 142. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 141",
+      "title": "Steel Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 143",
+      "title": "Design of Prestressed Concrete Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135A",
+          "C&EE 142"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 135A, 142. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 148",
+      "title": "Wood and Timber Design",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 108",
+          "C&EE 135A"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 108, 135A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 144",
+      "title": "Structural Systems Design",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE 141",
+              "C&EE 142"
+            ]
+          },
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [
+        "C&EE 132"
+      ],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 141 or 142, and 190; coreq: course 132. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 147",
+      "title": "Design and Construction of Tall Buildings",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 135B",
+          "C&EE 141",
+          "C&EE 190"
+        ]
+      },
+      "corequisites": [
+        "C&EE 132"
+      ],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 135B, 141, 190; coreq: course 132. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE 180",
+      "title": "Introduction to Transportation Engineering",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C181",
+      "title": "Traffic Engineering Systems: Operations and Control",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 180"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 180. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C183",
+      "title": "Transportation Sustainability",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C185",
+      "title": "Transportation Systems Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 180"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 180. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C186",
+      "title": "Intelligent Transportation Systems",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "C&EE 180"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 180. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE C184",
+      "title": "Transportation System and Policy Outcomes",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    }
+  ],
+  "requirementGroups": [
+    {
+      "id": "lower-division",
+      "name": "Lower-Division Preparation for the Major",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CHEM 20A",
+        "CHEM 20B",
+        "CHEM 20L",
+        "C&EE 1",
+        "MATH 31A",
+        "MATH 31B",
+        "MATH 32A",
+        "MATH 32B",
+        "MATH 33A",
+        "PHYSICS 1A",
+        "PHYSICS 1B",
+        "PHYSICS 1C",
+        "PHYSICS 4AL"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "13 of the 16 preparation courses; programming, differential-equations, and natural-science choices are the other 3."
+    },
+    {
+      "id": "lower-division-programming",
+      "name": "Computer Programming (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE M20",
+        "CS 31"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "C&EE M20 or CS 31."
+    },
+    {
+      "id": "lower-division-differential-equations",
+      "name": "Differential Equations (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "MATH 33B",
+        "MECH&AE 82"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "MATH 33B or MECH&AE 82."
+    },
+    {
+      "id": "lower-division-natural-science",
+      "name": "Natural Science (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 58XP",
+        "EPS SCI 3",
+        "EPS SCI 15",
+        "EPS SCI 16",
+        "EPS SCI 17",
+        "EPS SCI 20",
+        "ENVIRON 12",
+        "LIFESCI 7A",
+        "MIMG 5",
+        "MIMG 6",
+        "NEUROSC 10"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "Also satisfies GE Life Sciences for Civil Engineering majors."
+    },
+    {
+      "id": "upper-division-required",
+      "name": "Upper-Division Required Courses",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 103",
+        "C&EE 108",
+        "C&EE 120",
+        "C&EE 135A",
+        "C&EE 150",
+        "C&EE 153",
+        "C&EE 190"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-thermodynamics",
+      "name": "Thermodynamics (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 102A",
+        "MECH&AE 105A"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-statics",
+      "name": "Statics (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 91",
+        "MECH&AE 101"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-materials",
+      "name": "Civil Engineering Materials (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE C104",
+        "MAT SCI 104"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-fluid-mechanics",
+      "name": "Fluid Mechanics (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 107",
+        "MECH&AE 103"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-probability-ml",
+      "name": "Probability/Statistics or ML/AI (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 110",
+        "C&EE C111"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "major-field-electives",
+      "name": "Major Field Electives (choose at least 8, 32 units)",
+      "kind": "choose",
+      "chooseCount": 8,
+      "chooseUnits": 32,
+      "courseIds": [
+        "C&EE 108L",
+        "C&EE 116XP",
+        "C&EE 120L",
+        "C&EE 121",
+        "C&EE 123",
+        "C&EE 125",
+        "C&EE 129L",
+        "C&EE 130",
+        "C&EE 132",
+        "C&EE 135B",
+        "C&EE 135L",
+        "C&EE 140L",
+        "C&EE 141",
+        "C&EE 142",
+        "C&EE 143",
+        "C&EE 144",
+        "C&EE 147",
+        "C&EE 148",
+        "C&EE 151",
+        "C&EE 152",
+        "C&EE 154",
+        "C&EE 155",
+        "C&EE 156A",
+        "C&EE 156B",
+        "C&EE 157A",
+        "C&EE 157B",
+        "C&EE 157C",
+        "C&EE 157L",
+        "C&EE 180",
+        "C&EE C104",
+        "C&EE C105",
+        "C&EE C106",
+        "C&EE C111",
+        "C&EE C158",
+        "C&EE C159",
+        "C&EE C164",
+        "C&EE C181",
+        "C&EE C182",
+        "C&EE C183",
+        "C&EE C184",
+        "C&EE C185",
+        "C&EE C186",
+        "C&EE M135C",
+        "C&EE M165",
+        "C&EE M166"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "At least 8 courses/32 units with at least 2 design (1 capstone design) and 2 laboratory courses from distinct areas. Areas - Civil Engineering Materials: C&EE C104, C&EE C105, C&EE C106, C&EE C111, C&EE C182, C&EE 108L (laboratory). Environmental Engineering: C&EE 116XP, C&EE 154, C&EE 155, C&EE C159, C&EE C164, C&EE M165, C&EE M166, C&EE 156A (laboratory), C&EE 156B (laboratory), C&EE 157B (capstone design), C&EE 157C (capstone design). Geotechnical Engineering: C&EE 125, C&EE 120L (laboratory), C&EE 129L (laboratory), C&EE 121 (design), C&EE 123 (capstone design). Hydrology and Water Resources Engineering: C&EE 157A, C&EE C158, C&EE 129L (laboratory), C&EE 157L (laboratory), C&EE 151 (design), C&EE 152 (capstone design). Structural Engineering and Mechanics: C&EE 125, C&EE 130, C&EE 132, C&EE 135B, C&EE M135C, C&EE 142, C&EE 108L (laboratory), C&EE 135L (laboratory), C&EE 140L (laboratory), C&EE 141 (design), C&EE 143 (design), C&EE 148 (design), C&EE 144 (capstone design), C&EE 147 (capstone design). Transportation Engineering: C&EE 180, C&EE C181, C&EE C182, C&EE C183, C&EE C185, C&EE C186."
+    },
+    {
+      "id": "capstone-design",
+      "name": "Capstone Design (subset of field electives, choose at least 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 157B",
+        "C&EE 157C",
+        "C&EE 123",
+        "C&EE 152",
+        "C&EE 144",
+        "C&EE 147"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "SUBSET of major field electives, not additional: at least one capstone design course among the field electives, within at least two design courses total."
+    },
+    {
+      "id": "ethics-writing",
+      "name": "Ethics + Engineering Writing / Writing II",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Ethics + Engineering Writing/Writing II (EW/W) course",
+      "unverified": false,
+      "notes": "2025-2026 Samueli Announcement: ethics satisfied by one of Engineering 182EW, 183EW, 184, 185EW, 186, 186W, 188EW; W/EW-suffix courses may also satisfy Engineering Writing/Writing II (one approved EW or Writing II W course, C or better). Titles/units of these courses unverified here, hence placeholder. Civil Engineers may alternately take C&EE 109EW (recommended on 2024-2025 Civil undergraduate study page)."
+    },
+    {
+      "id": "writing-i",
+      "name": "Writing I",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Writing I course",
+      "unverified": false,
+      "notes": "English Composition 3, 3D, 3DX, or 3E (2025-2026 Samueli Announcement), C or better, by end of second year; AP/IB/equivalent alternatives exist."
+    },
+    {
+      "id": "technical-breadth",
+      "name": "Technical Breadth",
+      "kind": "choose",
+      "chooseCount": null,
+      "chooseUnits": 12,
+      "courseIds": [],
+      "placeholderLabel": "Technical Breadth (3 courses, one area)",
+      "unverified": false,
+      "notes": "Three courses (12 units) from approved list (shared data: data/ucla/shared/technical-breadth.json); may not double-count toward other major requirements."
+    },
+    {
+      "id": "general-education",
+      "name": "General Education",
+      "kind": "choose",
+      "chooseCount": 5,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "GE course",
+      "unverified": false,
+      "notes": "Five GE courses (24 units minimum): 2 Arts/Humanities, 2 Society/Culture, 1 Scientific Inquiry (Life Sciences). See shared GE data. Life Sciences GE auto-satisfied for Bioengineering/Chemical Engineering; satisfied for Civil by natural-science requirement (2025-2026 Announcement)."
+    }
+  ]
+}

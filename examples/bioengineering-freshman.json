@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "majorId": "bioengineering",
+  "startFallYear": 2026,
+  "minorName": null,
+  "scenarios": [
+    {
+      "id": "my6iq0vd-123-1i05kk",
+      "name": "Freshman demo",
+      "terms": [
+        {
+          "id": "my6iq0vb-62-4fmchb",
+          "season": "Fall",
+          "year": 2026,
+          "entries": [
+            {
+              "uid": "my6iq0vc-82-l1yq92",
+              "courseId": "BIOENGR 10",
+              "placeholderLabel": null,
+              "units": 2,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-83-27ipqh",
+              "courseId": "CHEM 20A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-84-h81kpl",
+              "courseId": "LIFESCI 7A",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-85-vymgf0",
+              "courseId": "MATH 31A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-63-9yxr43",
+          "season": "Winter",
+          "year": 2027,
+          "entries": [
+            {
+              "uid": "my6iq0vc-86-udygbh",
+              "courseId": "CHEM 20B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-87-5vwp60",
+              "courseId": "CHEM 20L",
+              "placeholderLabel": null,
+              "units": 3,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-88-ycec2z",
+              "courseId": "MATH 31B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-89-w1r94l",
+              "courseId": "MATH 32A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-64-cijmkq",
+          "season": "Spring",
+          "year": 2027,
+          "entries": [
+            {
+              "uid": "my6iq0vc-90-qj74kn",
+              "courseId": "PHYSICS 1A",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-91-mmaagp",
+              "courseId": "LIFESCI 7B",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-92-csnxf6",
+              "courseId": "CHEM 30A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-65-pfi5sp",
+          "season": "Summer",
+          "year": 2027,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-66-hipvbw",
+          "season": "Fall",
+          "year": 2027,
+          "entries": [
+            {
+              "uid": "my6iq0vc-93-1wyxt5",
+              "courseId": "LIFESCI 7C",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-94-rbeb6c",
+              "courseId": "MATH 32B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vc-95-oce7xf",
+              "courseId": "MATH 33A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-96-9svyuy",
+              "courseId": "MATH 33B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-67-pl1qmc",
+          "season": "Winter",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0vd-97-69dd6n",
+              "courseId": "PHYSICS 1B",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-98-gjkt71",
+              "courseId": "PHYSICS 1C",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-99-f11ypr",
+              "courseId": "PHYSICS 4AL",
+              "placeholderLabel": null,
+              "units": 2,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-100-751fyi",
+              "courseId": "BIOENGR 100",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-68-yjltv1",
+          "season": "Spring",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0vd-101-8cv3gi",
+              "courseId": "BIOENGR 167L",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-102-m1yev4",
+              "courseId": "CHEM 30AL",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-103-daevi6",
+              "courseId": "CHEM 30B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-104-a46nn6",
+              "courseId": "BIOENGR 110",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-69-wn06vb",
+          "season": "Summer",
+          "year": 2028,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-70-n46fd3",
+          "season": "Fall",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0vd-105-q0ewib",
+              "courseId": "BIOENGR 120",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-106-esjqrb",
+              "courseId": "BIOENGR 122",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-107-zfvpts",
+              "courseId": "BIOENGR 176",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-108-316gah",
+              "courseId": "C&EE M20",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-71-gxepfh",
+          "season": "Winter",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0vd-109-slyecb",
+              "courseId": "BIOENGR 175",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-110-oybizj",
+              "courseId": "BIOENGR 180",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-111-bxbqle",
+              "courseId": "BIOENGR 177A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-113-issdjt",
+              "courseId": null,
+              "placeholderLabel": "Ethics + Engineering Writing/Writing II (EW/W) course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "ethics-writing"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-72-o9l61b",
+          "season": "Spring",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0vd-112-j73ka8",
+              "courseId": "BIOENGR 177B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0vd-114-s6r18s",
+              "courseId": null,
+              "placeholderLabel": "Writing I course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "writing-i"
+            },
+            {
+              "uid": "my6iq0vd-115-q5udpo",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            },
+            {
+              "uid": "my6iq0vd-116-nc8l62",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-73-z7rodb",
+          "season": "Summer",
+          "year": 2029,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-74-xuwbfd",
+          "season": "Fall",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0vd-117-8s8rhk",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            },
+            {
+              "uid": "my6iq0vd-118-tt8afe",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0vd-119-6mkdo5",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0vd-120-kbne5o",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-75-i6wbzq",
+          "season": "Winter",
+          "year": 2030,
+          "entries": [
+            {
+              "uid": "my6iq0vd-121-m91vqw",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0vd-122-qhtsry",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0vb-76-2nwy2v",
+          "season": "Spring",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-77-x3hwxu",
+          "season": "Summer",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-78-h9mf59",
+          "season": "Fall",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-79-5xw6ln",
+          "season": "Winter",
+          "year": 2031,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-80-viu9rm",
+          "season": "Spring",
+          "year": 2031,
+          "entries": []
+        },
+        {
+          "id": "my6iq0vb-81-w5se0b",
+          "season": "Summer",
+          "year": 2031,
+          "entries": []
+        }
+      ]
+    }
+  ],
+  "activeScenarioId": "my6iq0vd-123-1i05kk",
+  "entryType": "freshman",
+  "catalogYear": "2025-2026"
+}

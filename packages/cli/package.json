@@ -1,0 +1,19 @@
+{
+  "name": "@ucla-course-planner/cli",
+  "version": "1.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "ucla-planner": "./src/index.ts"
+  },
+  "dependencies": {
+    "@ucla-course-planner/core": "*"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DuckyMaster546/ucla-course-planner.git"
+  }
+}

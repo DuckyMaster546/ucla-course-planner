@@ -1,0 +1,25 @@
+{
+  "name": "@ucla-course-planner/mcp-server",
+  "version": "1.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "ucla-planner-mcp": "./src/stdio.ts"
+  },
+  "scripts": {
+    "start:stdio": "tsx src/stdio.ts",
+    "start:http": "tsx src/http.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@ucla-course-planner/core": "*",
+    "zod": "^3.24.1"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DuckyMaster546/ucla-course-planner.git"
+  }
+}

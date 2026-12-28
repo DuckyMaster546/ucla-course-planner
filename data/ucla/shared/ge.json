@@ -1,0 +1,123 @@
+{
+  "catalogYear": "2026-2027",
+  "lastVerified": "2026-12-27",
+  "notes": [
+    "Samueli GE total: five courses, 24 units minimum, across three foundational areas \u2014 Foundations of the Arts and Humanities (2 courses / 10 units minimum), Foundations of Society and Culture (2 courses / 10 units minimum), and Foundations of Scientific Inquiry (1 Life Sciences course / 4 units minimum). Samueli students do NOT take the Letters and Science GE pattern (no Physical Sciences subgroup course, no third Society and Culture course, no laboratory/Writing II requirement inside Scientific Inquiry).",
+    "Writing I, Engineering Writing/Writing II, and Ethics are separate Samueli school requirements in addition to the five GE courses; they are included as requirement groups in this file because the planner needs them as shared slots. An Engineering Writing course that is also approved for GE credit may be applied toward the relevant GE foundational area, and an ethics course with a W or EW suffix may be applied toward Engineering Writing \u2014 so one course can sometimes satisfy two of these groups, but the planner must not assume it always does.",
+    "Courses listed in more than one GE category can fulfill GE requirements in only one of the categories.",
+    "Students may take one GE course per term on a Passed/Not Passed (P/NP) basis if they are in good academic standing. GE courses used to satisfy the engineering writing and/or ethics requirements must be taken for a letter grade.",
+    "GE Cluster courses: students must meet with a counselor in the Office of Academic and Student Affairs to determine applicability toward engineering writing or GE requirements; completion of a GE Cluster series may satisfy no more than four requirements, and the third term of a cluster may satisfy a GE requirement or an engineering writing requirement.",
+    "Transfer: IGETC (for students who began at a California community college prior to Fall 2025) or Cal-GETC (Fall 2025 or later), completed entirely before enrolling at UCLA, fulfills all UCLA GE requirements; the school does not accept partial IGETC. Transfer students who completed IGETC/Cal-GETC have also satisfied Writing I and Engineering Writing (2026-27 catalog Writing Requirement).",
+    "Approved GE course lists change frequently and are not enumerated here; groups are placeholder slots. The current approved list is linked from the OASA GE home page ('Current list of Approved GEs') and the Registrar GE Requirement page.",
+    "Catalog-year caveat: the 2026-27 General Catalog pages are JavaScript-rendered and returned no body text to the fetcher on 2026-12-27; 2026-27 wording was verified via the catalog's indexed text in search results and cross-checked against the fully readable 2024-2025 Samueli announcement and the current OASA GE home page, which agree on the five-course/24-unit structure. The ethics course list below is the OASA list explicitly marked 'Effective 2026-2027 (updated 11/09/2026)'.",
+    "Writing I course list discrepancy: the OASA GE home page lists English Composition 3, 3D, 3DS, 3E, or 3SL, while the 2026-27 catalog Writing Requirement (indexed text) and the 2024-2025 announcement list English Composition 3, 3D, 3DX, or 3E. Both lists are recorded in the Writing I group notes; see todos.",
+    "Spot-verified 2026-12-27 against 2025-2026 Samueli Announcement school requirements (pp.24-26): five GE courses / 24 units minimum, Arts and Humanities 2x5 units from two subgroups, Society and Culture 2x5 (one Historical, one Social), Scientific Inquiry one Life Sciences course (4 units min) or Bioengineering CM145/Chemical Engineering CM145, Chemistry and Biochemistry 153A, or Civil and Environmental Engineering M166/Environmental Health Sciences M166; Scientific Inquiry automatically satisfied for Bioengineering and Chemical Engineering majors and by the natural-science requirement for Civil. Ethics list (2025-2026): Engineering 182EW, 183EW, 184, 185EW, 186, 186W, 188EW; Civil alternative C&EE 109EW (civil page now says 109W \u2014 discrepancy flagged in civil data); Aerospace/Computer/Electrical/Mechanical alternative Engineering 2."
+  ],
+  "requirementGroups": [
+    {
+      "chooseCount": 2,
+      "chooseUnits": 10,
+      "courseIds": [],
+      "id": "ge-arts-and-humanities",
+      "kind": "choose",
+      "name": "GE: Foundations of the Arts and Humanities",
+      "notes": "Two 5-unit courses selected from two different subgroups: Literary and Cultural Analysis; Philosophical and Linguistic Analysis; Visual and Performance Arts Analysis and Practice. The two courses must come from different subgroups \u2014 the planner cannot enforce that from this single placeholder group alone.",
+      "placeholderLabel": "GE: Foundations of the Arts and Humanities",
+      "unverified": false
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": 5,
+      "courseIds": [],
+      "id": "ge-society-and-culture-historical-analysis",
+      "kind": "choose",
+      "name": "GE: Foundations of Society and Culture \u2014 Historical Analysis",
+      "notes": "One 5-unit course from the Historical Analysis subgroup of Foundations of Society and Culture.",
+      "placeholderLabel": "GE: Historical Analysis",
+      "unverified": false
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": 5,
+      "courseIds": [],
+      "id": "ge-society-and-culture-social-analysis",
+      "kind": "choose",
+      "name": "GE: Foundations of Society and Culture \u2014 Social Analysis",
+      "notes": "One 5-unit course from the Social Analysis subgroup of Foundations of Society and Culture.",
+      "placeholderLabel": "GE: Social Analysis",
+      "unverified": false
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": 4,
+      "courseIds": [],
+      "id": "ge-scientific-inquiry-life-sciences",
+      "kind": "choose",
+      "name": "GE: Foundations of Scientific Inquiry \u2014 Life Sciences",
+      "notes": "One course (4 units minimum) from the Life Sciences subgroup, or one course from Bioengineering CM145/Chemical Engineering CM145, Chemistry and Biochemistry 153A, or Civil and Environmental Engineering M166/Environmental Health Sciences M166. Automatically satisfied for Bioengineering and Chemical Engineering majors; satisfied for Civil Engineering majors by the major's natural science requirement. No Physical Sciences subgroup course is required for Samueli students.",
+      "placeholderLabel": "GE: Life Sciences",
+      "unverified": false
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "id": "writing-i",
+      "kind": "choose",
+      "name": "Writing I",
+      "notes": "School writing requirement (not one of the five GE courses). Satisfied by English Composition 3, 3D, 3DS, 3E, or 3SL or an equivalent with a minimum grade of C (OASA GE home page); the 2026-27 catalog lists English Composition 3, 3D, 3DX, or 3E \u2014 see todos for the discrepancy. C- or Passed is not acceptable; must be taken for a letter grade. Catalog: must be satisfied by the end of the second year of enrollment (OASA: recommended no later than the second year). Also satisfiable by AP English score of 4 or 5, an equivalent course at another institution with C or better, or IB Higher Level score of 5, 6, or 7. UC Entry-Level Writing/ESL must be completed before the school writing requirement.",
+      "placeholderLabel": "Writing I",
+      "unverified": true
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "id": "engineering-writing",
+      "kind": "choose",
+      "name": "Engineering Writing / Writing II",
+      "notes": "School writing requirement (not one of the five GE courses, unless the course is also GE-approved \u2014 see below). Satisfied by one approved Engineering Writing (EW) course from the school writing course list or one approved Writing II (W) course, completed with a C or better grade (C- or Passed is not acceptable; letter grade required). Writing courses are published in the Schedule of Classes. An applicable writing course also approved for GE credit may fulfill the relevant GE foundational area. An ethics course with a W or EW suffix may simultaneously satisfy this requirement and the ethics requirement.",
+      "placeholderLabel": "Engineering Writing (EW) / Writing II (W)",
+      "unverified": false
+    },
+    {
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "id": "engineering-ethics",
+      "kind": "choose",
+      "name": "Engineering Ethics",
+      "notes": "School ethics and professionalism requirement, effective 2026-2027 (OASA, updated 11/09/2026): one course from Bioengineering 109W, Civil Engineering 109W, Engineering 181W, 182EW, 183EW, 184, 185EW, 186, 186W, or 188EW. Aerospace Engineering, Computer Engineering, Electrical Engineering, and Mechanical Engineering majors can alternatively satisfy it with Engineering 2. Courses with a W or EW suffix may be applied toward Engineering Writing with a C or better grade (C- or Passed not acceptable). Course IDs are recorded here in prose rather than courseIds because shared placeholder groups must not reference courses that do not exist in a courses list; encode them once the planner has a shared course catalog. Note the 2024-2025 list differed (Engineering 182EW, 183EW, 184, 185EW, 186, 186W, 188EW; Civil alternate C&EE 109EW) \u2014 applicability depends on the student's catalog year.",
+      "placeholderLabel": "Engineering Ethics",
+      "unverified": false
+    }
+  ],
+  "sources": [
+    {
+      "label": "UCLA General Catalog 2026-27 \u2014 Samueli School Requirements: General Education Requirements",
+      "url": "https://catalog.registrar.ucla.edu/browse/College%20and%20Schools/HenrySamueliSchoolofEngineeringandAppliedScience/School-Requirements/General-Education-Requirements"
+    },
+    {
+      "label": "UCLA Samueli OASA \u2014 General Education and Writing Requirement Home Page (Writing I, Engineering Writing/Writing II, Ethics effective 2026-2027, updated 11/09/2026)",
+      "url": "https://www.seasoasa.ucla.edu/ge-home/"
+    },
+    {
+      "label": "UCLA Samueli OASA \u2014 2024-2025 Requirements for BS Degrees (full text cross-check of GE/writing/ethics structure)",
+      "url": "https://www.seasoasa.ucla.edu/curric-24-25/14-ugprg-degs-24.html"
+    },
+    {
+      "label": "UCLA Registrar \u2014 Campuswide GE Requirements Overview (Samueli column: 5 courses / 24 units minimum)",
+      "url": "https://registrar.ucla.edu/academics/ge-requirement/campuswide-ge-requirements-overview"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026, Requirements for BS Degrees (GE/ethics/writing)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    }
+  ],
+  "todos": [
+    "Resolve the Writing I course-list discrepancy (OASA GE home: ENG COMP 3, 3D, 3DS, 3E, 3SL vs 2026-27 catalog / 2024-2025 announcement: ENG COMP 3, 3D, 3DX, 3E) against the current Schedule of Classes / OASA before encoding Writing I courseIds.",
+    "Enumerate or link the current approved GE course list per subgroup (Literary and Cultural Analysis; Philosophical and Linguistic Analysis; Visual and Performance Arts Analysis and Practice; Historical Analysis; Social Analysis; Life Sciences) \u2014 intentionally left as placeholder slots in v1 because the list is large and changes frequently.",
+    "Verify whether any Samueli major has additional GE restrictions beyond the school pattern (e.g. major-field courses barred from a GE area) \u2014 none was found in the school-level sources checked; department pages were not exhaustively audited.",
+    "Verify the exact Cal-GETC wording for Samueli (the 2026-27 catalog GE page text was only partially visible via search index) before modeling transfer-student GE satisfaction."
+  ]
+}

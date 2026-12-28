@@ -1,0 +1,1753 @@
+{
+  "id": "bioengineering",
+  "name": "Bioengineering",
+  "degree": "B.S.",
+  "department": "Bioengineering",
+  "catalogYear": "2025-2026",
+  "totalUnits": 185,
+  "sources": [
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (PDF)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "SEAS OASA 2025-2026 Bioengineering Undergraduate Study",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/23-bioeng-ugstd-25.html"
+    },
+    {
+      "label": "SEAS OASA Bioengineering Worksheets (2024-27 worksheet covers 24-25, 25-26, 26-27 catalogs)",
+      "url": "https://www.seasoasa.ucla.edu/bioengineering-worksheets/"
+    },
+    {
+      "label": "SEAS OASA General Education and Writing Requirement",
+      "url": "https://www.seasoasa.ucla.edu/ge-home/"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (curriculum tables pp.176-191; school/minor requirements)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "UCLA General Catalog 2025-26 course pages",
+      "url": "https://catalog.registrar.ucla.edu/"
+    },
+    {
+      "label": "SEAS OASA Bioengineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/be-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Civil and Environmental Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/civil-term-offerings/"
+    },
+    {
+      "label": "UCLA Chemistry tentative course offerings 2026-2027",
+      "url": "https://www.chemistry.ucla.edu/undergraduate/student-resources/tentative-course-offerings/"
+    },
+    {
+      "label": "SEAS OASA Computer Science tentative course offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/cs-tentative-offerings/"
+    },
+    {
+      "label": "SEAS OASA Electrical and Computer Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/ee-course-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Materials Science and Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/materials-science-and-engineering-course-offerings/"
+    },
+    {
+      "label": "UCLA Mathematics undergraduate tentative schedule 2026-2027",
+      "url": "https://www.math.ucla.edu/ugrad/courses"
+    },
+    {
+      "label": "SEAS OASA Mechanical and Aerospace Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/mae-course-term-offerings/"
+    },
+    {
+      "label": "UCLA Schedule of Classes (public, recent terms; historical pattern only)",
+      "url": "https://sa.ucla.edu/ro/Public/SOC"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "notes": [
+    "Course IDs use UCLA General Catalog subject abbreviations as printed on the official requirement pages (e.g. COM SCI, C&EE, CH ENGR, MECH&AE, MAT SCI).",
+    "Placeholder groups (ethics/writing, Writing I, Technical Breadth, GE) reference shared school-wide data; see data/ucla/shared/.",
+    "unverified:true on a course means at least one of units/prerequisites/offered is a placeholder or unknown - see its notes. Prerequisites null means unknown, not none, except where verified.",
+    "Preparation for the major: 20 courses. The major: 8 required, 3 technical breadth (12 units), 2 capstone, 6 major field electives (24 units). LIFESCI 7A satisfies GE Life Sciences.",
+    "BIOENGR 122 appears in both required and major-field-elective lists in the official text; encoded in both groups as published - verify double-counting rule.",
+    "Track groups are ALTERNATIVE pathways (3 major field electives + 3 technical breadth from one track), not additional requirements; encoded with alternativeSet=bioengineering-track; only a selected track counts, and it replaces (not adds to) major-field-elective/technical-breadth selections.",
+    "Curriculum-table total (2025-2026 Samueli Announcement p.178): 185 units; totalUnits records the low end where the table gives a range (actual total depends on choices). School minimum is 180 units, maximum 213.",
+    "Offered seasons (checked 2026-12-27): 61/74 courses known \u2014 54 from 2026-2027 department tentative schedules, 7 historical-pattern (Schedule of Classes 25F-27W or a prior year; a pattern, not a guarantee), 13 unknown (offered=null, no seasonal warning). Tentative schedules change; verify in the department tentative schedule / Schedule of Classes. Refresh with scripts/refresh-seasons.py."
+  ],
+  "todos": [
+    "Encode suggestedPlan from the official curriculum table (2025-2026 Samueli Announcement pp.176-191, totals already extracted): tables contain or-choices and placeholder slots (GE/TBA/electives) that need mapping to courseIds/groups; engine-seeded demo plans are used until then.",
+    "Verify whether BIOENGR 122 can count as both required and elective, and BIOENGR 199 unit cap enforcement (max 8 units) in planner logic.",
+    "Offered seasons: 13 courses still unknown (offered=null) \u2014 verify from department tentative schedules; re-run scripts/refresh-seasons.py each academic year."
+  ],
+  "courses": [
+    {
+      "id": "BIOENGR 10",
+      "title": "Introduction to Bioengineering",
+      "units": 2,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): high school biology, chemistry, mathematics, physics. Catalog requisites: preparation: high school biology, chemistry, mathematics, physics. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20A",
+      "title": "Chemical Structure",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "MATH 31A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): high school chemistry or equivalent background and three and one half years of high school mathematics. Preparation (not enforced): high school physics. diagnostic test / placement requirement. Catalog requisites: preparation: high school chemistry or equivalent background and three and one half years of high school mathematics; preparation: high school physics; prereq: completion of Chemistry Diagnostic Test; coreq: Mathematics 31A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20B",
+      "title": "Chemical Energetics and Change",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CHEM 14A",
+              "CHEM 14AE",
+              "CHEM 20A",
+              "CHEM 20AH"
+            ]
+          },
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 14A or 14AE or 20A or 20AH, and Mathematics 31A, with grades of C\u2013 or better; coreq: Mathematics 31B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20L",
+      "title": "General Chemistry Laboratory",
+      "units": 3,
+      "prerequisites": {
+        "any": [
+          "CHEM 14A",
+          "CHEM 20A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Corequisite (one of): course 14B or 20B. Catalog requisites: prereq: course 14A or 20A with grade of C\u2013 or better; coreq: course 14B or 20B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30A",
+      "title": "Organic Chemistry I: Structure and Reactivity",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 20B with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30AL",
+      "title": "General Chemistry Laboratory II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CHEM 20B",
+              "CHEM 20BH"
+            ]
+          },
+          "CHEM 20L",
+          {
+            "any": [
+              "CHEM 30A",
+              "CHEM 30AH"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: courses 20B (or 20BH), 20L, and 30A (or 30AH), with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30B",
+      "title": "Organic Chemistry II: Reactivity, Synthesis, and Spectroscopy",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "CHEM 30A",
+          "CHEM 30AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 30A or 30AH, with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "LIFESCI 7A",
+      "title": "Cell and Molecular Biology",
+      "units": 5,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "LIFESCI 7C",
+      "title": "Physiology and Human Biology",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "LIFESCI 7B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 7B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31A",
+      "title": "Differential and Integral Calculus",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry). grade of C\u2013 or better required. diagnostic test / placement requirement. Catalog requisites: preparation: at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry); prereq: successful completion of Mathematics Diagnostic Test or course 1 with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31B",
+      "title": "Integration and Infinite Series",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32A",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32B",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: courses 31B and 32A, with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33A",
+      "title": "Linear Algebra and Applications",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "MATH 3B",
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 3B or 31B or 32A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33B",
+      "title": "Differential Equations",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Preparation (not enforced): course 33A. Catalog requisites: prereq: course 31B with grade of C\u2013 or better; preparation: course 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1A",
+      "title": "Physics for Scientists and Engineers: Mechanics",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1B",
+      "title": "Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [
+        "MATH 32A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1C",
+      "title": "Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [
+        "MATH 32B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 4AL",
+      "title": "Physics Laboratory for Scientists and Engineers: Mechanics",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "PHYSICS 1A",
+          "PHYSICS 1AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Corequisite (one of): course 1B or 1BH. Catalog requisites: prereq: course 1A or 1AH; coreq: course 1B or 1BH. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE M20",
+      "title": "Introduction to Computer Programming with MATLAB",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CS 31",
+      "title": "Introduction to Computer Science I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE M20",
+      "title": "Introduction to Computer Programming with MATLAB",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 100",
+      "title": "Bioengineering Fundamentals",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32A",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 32A, Physics 1A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 110",
+      "title": "Biotransport and Bioreaction Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 100",
+          "MATH 33B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 100, Mathematics 33B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 120",
+      "title": "Biomedical Transducers",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 32B, Physics 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 122",
+      "title": "Introduction to Medical Imaging",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "or consent of instructor. Catalog requisites: prereq: Mathematics 33A, Physics 1C, or consent of instructor. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 167L",
+      "title": "Bioengineering Laboratory",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20L. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 175",
+      "title": "Machine Learning and Data-Driven Modeling in Bioengineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "C&EE M20",
+              "MECH&AE M20",
+              "CS 31"
+            ]
+          },
+          "MATH 32B",
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Civil Engineering M20 or Mechanical and Aerospace Engineering M20 or Computer Science 31, Mathematics 32B, 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 176",
+      "title": "Principles of Biocompatibility",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 100",
+          "MATH 33B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 100, Mathematics 33B, Physics 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 180",
+      "title": "System Integration in Biology, Engineering, and Medicine I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 100",
+          "BIOENGR 110",
+          "LIFESCI 7A",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 100, 110, Life Sciences 7A, Physics 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 177A",
+      "title": "Bioengineering Capstone Design I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 167L",
+          "BIOENGR 176"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 167L, 176. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 177B",
+      "title": "Bioengineering Capstone Design II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 177A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 177A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C101",
+      "title": "Engineering Principles for Drug Delivery",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33B",
+          "PHYSICS 1B"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33B, Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C102",
+      "title": "Physiology for Engineers",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C104",
+      "title": "Physical Chemistry of Biomacromolecules",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 30A",
+          "LIFESCI 7A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 30A, Life Sciences 7A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C105",
+      "title": "Engineering of Bioconjugates",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): one organic chemistry course. Catalog requisites: prereq: Chemistry 20A, 20B, 20L; preparation: one organic chemistry course. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C106",
+      "title": "Topics in Bioelectricity for Bioengineers",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20B",
+          "LIFESCI 7A",
+          "MATH 33B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20B, Life Sciences 7A, Mathematics 33B, Physics 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C107",
+      "title": "Polymer Chemistry for Bioengineers",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "BIOENGR C104",
+          "BIOENGR C105"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course C104 or C105. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 121",
+      "title": "Introduction to Microcontrollers",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 120"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "or equivalent. Catalog requisites: prereq: course 120 or equivalent. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C131",
+      "title": "Nanopore Sensing",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 100",
+          "BIOENGR 120",
+          "LIFESCI 7A",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 100, 120, Life Sciences 7A, Physics 1A, 1B, 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "BIOENGR 132",
+      "title": "Nanogenerators for Bioengineering",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "BIOENGR C135",
+      "title": "Orthopaedic Biomechanical Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "PHYSICS 1A",
+          "PHYSICS 1B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Physics 1A, 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C139A",
+      "title": "Biomolecular Materials Science I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C139B",
+      "title": "Biomolecular Materials Science II",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR CM140",
+      "title": "Introduction to Biomechanics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MECH&AE 101",
+          "MECH&AE 102",
+          {
+            "any": [
+              "MECH&AE 156A",
+              "MECH&AE 166A"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mechanical and Aerospace Engineering 101, 102, and 156A or 166A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR CM145",
+      "title": "Molecular Biotechnology for Engineers",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "CH ENGR 45",
+          "LIFESCI 7C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemical Engineering 45 or Life Sciences 7C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C147",
+      "title": "Applied Tissue Engineering: Clinical and Industrial Perspective",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR CM102",
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L",
+          "LIFESCI 7A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course CM102, Chemistry 20A, 20B, 20L, Life Sciences 7A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR M153",
+      "title": "Introduction to Microscale and Nanoscale Manufacturing",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "PHYSICS 1C",
+          "PHYSICS 4AL"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, Physics 1A, 1B, 1C, 4AL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "BIOENGR C155",
+      "title": "Fluid-Particle and Fluid-Structure Interactions in Microflows",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR 110"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 110. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C166",
+      "title": "Wearable Bioelectronics",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 170",
+      "title": "Cell Engineering and Laboratory",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Preparation (not enforced): general background on cell biology, calculus, and differential equations. Catalog requisites: preparation: general background on cell biology, calculus, and differential equations. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR CM178",
+      "title": "Introduction to Biomaterials",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          {
+            "all": [
+              "CHEM 20A",
+              "CHEM 20B",
+              "CHEM 20L"
+            ]
+          },
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, and 20L, or Materials Science 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C179",
+      "title": "Biomaterials-Tissue Interactions",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "BIOENGR CM178"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course CM178. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 180L",
+      "title": "System Integration in Biology, Engineering, and Medicine I Laboratory",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "BIOENGR 180"
+      ],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: coreq: course 180. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "BIOENGR M182",
+      "title": "Dynamic Biosystem Modeling and Simulation Methodology",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          {
+            "all": [
+              "LIFESCI 30A",
+              "LIFESCI 30B"
+            ]
+          },
+          {
+            "all": [
+              "MATH 3A",
+              "MATH 3B"
+            ]
+          },
+          {
+            "all": [
+              "MATH 31A",
+              "MATH 31B"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Requisite or corequisite (one of): Mathematics 3C, 32A, or 32T. Catalog requisites: prereq: Life Sciences 30A and 30B, or Mathematics 3A and 3B, or 31A and 31B; either: Mathematics 3C, 32A, or 32T. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "BIOENGR C183",
+      "title": "Targeted Drug Delivery and Controlled Drug Release",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 20L. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C185",
+      "title": "Introduction to Tissue Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "BIOENGR CM102",
+              "BIOENGR CM202"
+            ]
+          },
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course CM102 or CM202, Chemistry 20A, 20B, 20L. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR CM186",
+      "title": "Computational Systems Biology: Modeling and Simulation of Biological Systems",
+      "units": 5,
+      "prerequisites": {
+        "any": [
+          {
+            "all": [
+              "LIFESCI 30A",
+              "LIFESCI 30B",
+              {
+                "any": [
+                  "MATH 32A",
+                  "MATH M32T"
+                ]
+              },
+              "MATH 33A",
+              "MATH 33B"
+            ]
+          },
+          {
+            "all": [
+              "MATH 31A",
+              "MATH 31B",
+              {
+                "any": [
+                  "MATH 32A",
+                  "MATH M32T"
+                ]
+              },
+              "MATH 33A",
+              "MATH 33B"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Life Sciences 30A, 30B, Mathematics 32A or M32T, 33A, and 33B; or Mathematics 31A, 31B, 32A or M32T, 33A, and 33B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR CM187",
+      "title": "Research Communication in Computational and Systems Biology",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "BIOENGR M182",
+          "BIOENGR CM186",
+          "CS BIO M150"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "or equivalent. Additional requirement: and research experience. Catalog requisites: prereq: course M182 or CM186 or Computational and Systems Biology M150; and research experience (course 199, Computational and Systems Biology 199, Computer Science 199, or equivalent). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR 199",
+      "title": "Directed Research in Bioengineering",
+      "units": 2,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Variable units: 2 to 8 units (units field = minimum). No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 104",
+      "title": "Science of Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [
+        "PHYSICS 1B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 20L, Physics 1A; coreq: Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 110",
+      "title": "Introduction to Materials Characterization A (Crystal Structure, Nanostructures, and X-Ray Scattering)",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI C111",
+      "title": "Introduction to Materials Characterization B (Electron Microscopy)",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 120",
+      "title": "Physics of Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104",
+          {
+            "any": [
+              "MAT SCI 110",
+              "CHEM 113A"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 104, 110 (or Chemistry 113A). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 130",
+      "title": "Phase Relations in Solids",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 132",
+      "title": "Structure and Properties of Metallic Alloys",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 131"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 131. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 143A",
+      "title": "Mechanical Behavior of Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104",
+          "MECH&AE 101"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 104, Mechanical and Aerospace Engineering 101. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 150",
+      "title": "Introduction to Polymers",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 151",
+      "title": "Structure and Properties of Composite Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): at least two courses from 132, 143A, 150, 160. Catalog requisites: preparation: at least two courses from 132, 143A, 150, 160; prereq: course 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 160",
+      "title": "Introduction to Ceramics and Glasses",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104",
+          "MAT SCI 130"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 104, 130. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 161",
+      "title": "Processing of Ceramics and Glasses",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 160"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 160. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "ECE 102",
+      "title": "Systems and Signals",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [
+        "MATH 33B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A; coreq: Mathematics 33B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE C187L",
+      "title": "Nanoscale Fabrication, Characterization, and Biodetection Laboratory",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "LIFESCI 7B",
+      "title": "Genetics, Evolution, and Ecology",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "LIFESCI 7A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Prerequisite of a required course; not itself a major requirement. Catalog requisites: prereq: course 7A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    }
+  ],
+  "requirementGroups": [
+    {
+      "id": "lower-division",
+      "name": "Lower-Division Preparation for the Major",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "BIOENGR 10",
+        "CHEM 20A",
+        "CHEM 20B",
+        "CHEM 20L",
+        "CHEM 30A",
+        "CHEM 30AL",
+        "CHEM 30B",
+        "LIFESCI 7A",
+        "LIFESCI 7C",
+        "MATH 31A",
+        "MATH 31B",
+        "MATH 32A",
+        "MATH 32B",
+        "MATH 33A",
+        "MATH 33B",
+        "PHYSICS 1A",
+        "PHYSICS 1B",
+        "PHYSICS 1C",
+        "PHYSICS 4AL"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "19 of the 20 preparation courses; programming choice is the 20th."
+    },
+    {
+      "id": "lower-division-programming",
+      "name": "Computer Programming or Computer Science (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE M20",
+        "CS 31",
+        "MECH&AE M20"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-required",
+      "name": "Upper-Division Required Courses",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "BIOENGR 100",
+        "BIOENGR 110",
+        "BIOENGR 120",
+        "BIOENGR 122",
+        "BIOENGR 167L",
+        "BIOENGR 175",
+        "BIOENGR 176",
+        "BIOENGR 180"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "capstone-design",
+      "name": "Capstone Design",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "BIOENGR 177A",
+        "BIOENGR 177B"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "major-field-electives",
+      "name": "Major Field Electives (choose 6, 24 units)",
+      "kind": "choose",
+      "chooseCount": 6,
+      "chooseUnits": 24,
+      "courseIds": [
+        "BIOENGR C101",
+        "BIOENGR C102",
+        "BIOENGR C104",
+        "BIOENGR C105",
+        "BIOENGR C106",
+        "BIOENGR C107",
+        "BIOENGR 121",
+        "BIOENGR 122",
+        "BIOENGR C131",
+        "BIOENGR 132",
+        "BIOENGR C135",
+        "BIOENGR C139A",
+        "BIOENGR C139B",
+        "BIOENGR CM140",
+        "BIOENGR CM145",
+        "BIOENGR C147",
+        "BIOENGR M153",
+        "BIOENGR C155",
+        "BIOENGR C166",
+        "BIOENGR 170",
+        "BIOENGR CM178",
+        "BIOENGR C179",
+        "BIOENGR 180L",
+        "BIOENGR M182",
+        "BIOENGR C183",
+        "BIOENGR C185",
+        "BIOENGR CM186",
+        "BIOENGR CM187",
+        "BIOENGR 199"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "Maximum 8 units of BIOENGR 199 may be applied."
+    },
+    {
+      "id": "track-biomaterials-regenerative-medicine",
+      "name": "Track (alternative): Biomaterials and Regenerative Medicine",
+      "kind": "choose",
+      "chooseCount": 6,
+      "chooseUnits": null,
+      "courseIds": [
+        "BIOENGR C104",
+        "BIOENGR C105",
+        "BIOENGR CM140",
+        "BIOENGR C147",
+        "BIOENGR C183",
+        "BIOENGR C185",
+        "BIOENGR 199",
+        "MAT SCI 104",
+        "MAT SCI 110",
+        "MAT SCI C111",
+        "MAT SCI 120",
+        "MAT SCI 130",
+        "MAT SCI 132",
+        "MAT SCI 143A",
+        "MAT SCI 150",
+        "MAT SCI 151",
+        "MAT SCI 160",
+        "MAT SCI 161"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE pathway only: 3 major field electives + 3 technical breadth selected from this track (MAT SCI courses may satisfy technical breadth). Bioengineering majors cannot use bioengineering technical breadth courses for technical breadth. BIOENGR 199 track use needs project fit + supervisor/vice-chair approval, max 8 units.",
+      "alternativeSet": "bioengineering-track",
+      "alternativeOption": "biomaterials-regenerative-medicine"
+    },
+    {
+      "id": "track-biomedical-devices",
+      "name": "Track (alternative): Biomedical Devices",
+      "kind": "choose",
+      "chooseCount": 6,
+      "chooseUnits": null,
+      "courseIds": [
+        "BIOENGR C131",
+        "BIOENGR M153",
+        "BIOENGR 199",
+        "ECE 102",
+        "MECH&AE C187L"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE pathway only: 3 major field electives + 3 technical breadth selected from this track (ECE / MECH&AE courses may satisfy technical breadth). Same BIOENGR 199 restrictions as other track.",
+      "alternativeSet": "bioengineering-track",
+      "alternativeOption": "biomedical-devices"
+    },
+    {
+      "id": "ethics-writing",
+      "name": "Ethics + Engineering Writing / Writing II",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Ethics + Engineering Writing/Writing II (EW/W) course",
+      "unverified": false,
+      "notes": "2025-2026 Samueli Announcement: ethics satisfied by one of Engineering 182EW, 183EW, 184, 185EW, 186, 186W, 188EW; W/EW-suffix courses may also satisfy Engineering Writing/Writing II (one approved EW or Writing II W course, C or better). Titles/units of these courses unverified here, hence placeholder."
+    },
+    {
+      "id": "writing-i",
+      "name": "Writing I",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Writing I course",
+      "unverified": false,
+      "notes": "English Composition 3, 3D, 3DX, or 3E (2025-2026 Samueli Announcement), C or better, by end of second year; AP/IB/equivalent alternatives exist."
+    },
+    {
+      "id": "technical-breadth",
+      "name": "Technical Breadth",
+      "kind": "choose",
+      "chooseCount": null,
+      "chooseUnits": 12,
+      "courseIds": [],
+      "placeholderLabel": "Technical Breadth (3 courses, one area)",
+      "unverified": false,
+      "notes": "Three courses (12 units) from approved list (shared data: data/ucla/shared/technical-breadth.json); may not double-count toward other major requirements."
+    },
+    {
+      "id": "general-education",
+      "name": "General Education",
+      "kind": "choose",
+      "chooseCount": 5,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "GE course",
+      "unverified": false,
+      "notes": "Five GE courses (24 units minimum): 2 Arts/Humanities, 2 Society/Culture, 1 Scientific Inquiry (Life Sciences). See shared GE data. Life Sciences GE auto-satisfied for Bioengineering/Chemical Engineering; satisfied for Civil by natural-science requirement (2025-2026 Announcement)."
+    }
+  ]
+}

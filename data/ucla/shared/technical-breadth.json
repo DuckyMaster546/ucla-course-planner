@@ -1,0 +1,313 @@
+{
+  "areas": [
+    {
+      "courseIds": [],
+      "id": "bioengineering",
+      "name": "Bioengineering",
+      "notes": "Required upper-division courses (12 units): select from BIOENGR 100 through 187 (range not enumerated in courseIds). One of the three courses can be substituted by CHEM 20B or LIFESCI 7A if not used to satisfy other degree requirements and the additional two Technical Breadth courses are upper division."
+    },
+    {
+      "courseIds": [],
+      "id": "chemical-and-biomolecular-engineering",
+      "name": "Chemical & Biomolecular Engineering",
+      "notes": "Required upper-division courses (12 units): select from CH ENGR 100 through 187 (range not enumerated in courseIds). One of the three courses can be substituted by CHEM 20B if not used to satisfy other degree requirements and the additional two Technical Breadth courses are upper division."
+    },
+    {
+      "courseIds": [],
+      "id": "civil-and-environmental-engineering",
+      "name": "Civil & Environmental Engineering",
+      "notes": "Required upper-division courses (12 units): select from C&EE 100 through 187 (range not enumerated in courseIds). One of the three courses can be substituted by CHEM 20B if not used to satisfy other degree requirements and the additional two Technical Breadth courses are upper division."
+    },
+    {
+      "courseIds": [
+        "COM SCI 31",
+        "COM SCI 32",
+        "COM SCI 33",
+        "COM SCI 35L",
+        "MATH 61"
+      ],
+      "id": "computer-science",
+      "name": "Computer Science",
+      "notes": "Required courses (12 units): select from COM SCI 31, COM SCI 32, COM SCI 33, COM SCI 35L, MATH 61, and COM SCI 102 through 187. courseIds lists only the individually named courses; the COM SCI 102-187 range is not enumerated (partial list)."
+    },
+    {
+      "courseIds": [
+        "EC ENGR 3",
+        "EC ENGR 10"
+      ],
+      "id": "electrical-and-computer-engineering",
+      "name": "Electrical & Computer Engineering",
+      "notes": "Required courses (12 units): select from EC ENGR 3, EC ENGR 10, and EC ENGR 100 through 187 except EC ENGR CM182. courseIds lists only the individually named courses; the EC ENGR 100-187 range (minus CM182) is not enumerated (partial list)."
+    },
+    {
+      "courseIds": [],
+      "id": "materials-science-and-engineering",
+      "name": "Materials Science & Engineering",
+      "notes": "Required upper-division courses (12 units): select from MAT SCI 100 through 187 (range not enumerated in courseIds). One of the three courses can be substituted by CHEM 20B if not used to satisfy other degree requirements and the additional two Technical Breadth courses are upper division."
+    },
+    {
+      "courseIds": [],
+      "id": "mechanical-and-aerospace-engineering",
+      "name": "Mechanical & Aerospace Engineering",
+      "notes": "Required upper-division courses (12 units): select from MECH&AE 100 through 187 (range not enumerated in courseIds). One of the three courses can be substituted by CHEM 20B if not used to satisfy other degree requirements and the additional two Technical Breadth courses are upper division."
+    },
+    {
+      "courseIds": [
+        "CHEM 20A",
+        "EE BIOL 135",
+        "HUM GEN C144",
+        "LIFESCI 7A",
+        "LIFESCI 7B",
+        "LIFESCI 7C",
+        "LIFESCI 107",
+        "MCD BIO 144",
+        "MCD BIO 172",
+        "MIMG CM156",
+        "MCD BIO CM156",
+        "PHYSCI 125"
+      ],
+      "id": "computational-genomics",
+      "name": "Computational Genomics",
+      "notes": "Required courses (12-unit minimum): select any three courses from the list (MIMG CM156/MCD BIO CM156 is one cross-listed course, split into two IDs here). Petition-only 200-level graduate options (engineering petition, requisites, minimum 3.000 GPA), not in courseIds: BIOMATH M203, BIOMATH M211, BIOSTAT M272, BIOSTAT M278, EE BIOL M231, HUM GEN 236A, HUM GEN 236B, STATS M254."
+    },
+    {
+      "courseIds": [
+        "DGT HUM 101",
+        "DGT HUM 110",
+        "DGT HUM 120",
+        "DGT HUM 125",
+        "DGT HUM 131",
+        "DGT HUM 140",
+        "DGT HUM M145",
+        "DGT HUM 150",
+        "DGT HUM 151"
+      ],
+      "id": "digital-humanities",
+      "name": "Digital Humanities",
+      "notes": "Required upper-division courses (12 units): DGT HUM 101 is required, plus an additional two courses (minimum 8 units) from the rest of the list. DGT HUM 150 and 151 require an engineering petition with syllabus (variable topics, must be vetted) and may be repeated for credit with different topics."
+    },
+    {
+      "courseIds": [
+        "A&O SCI 102",
+        "A&O SCI 103",
+        "A&O SCI 104",
+        "CH ENGR 102A",
+        "C&EE 150",
+        "C&EE 151",
+        "C&EE 153",
+        "C&EE 154",
+        "C&EE C159",
+        "C&EE M165",
+        "ENVIRON M111",
+        "ENVIRON M126",
+        "ENVIRON 140",
+        "ENVIRON M153",
+        "ENVIRON 157",
+        "ENVIRON C159",
+        "ENVIRON 163",
+        "ENVIRON 166",
+        "EPS SCI 101",
+        "MECH&AE 103",
+        "MECH&AE 105A",
+        "MECH&AE 133A",
+        "MECH&AE 135",
+        "MECH&AE 136",
+        "MECH&AE C137",
+        "MECH&AE 150C"
+      ],
+      "id": "energy-and-the-environment",
+      "name": "Energy and the Environment",
+      "notes": "Required upper-division courses (12 units): select from the list. Petition-only 200-level graduate options (engineering petition, requisites, minimum 3.000 GPA), not in courseIds: CH ENGR 223, MAT SCI 252, MAT SCI 298 (specifically the Materials Science for Alternative Energy Technologies topic)."
+    },
+    {
+      "courseIds": [
+        "C&EE 103",
+        "C&EE 110",
+        "COM SCI 112",
+        "COM SCI 170A",
+        "COM SCI 180",
+        "COM SCI 181",
+        "EC ENGR 102",
+        "EC ENGR 133A",
+        "EC ENGR 131A",
+        "MECH&AE 181A",
+        "MECH&AE 182B",
+        "MECH&AE 182C",
+        "MATH 61",
+        "MATH 110A",
+        "MATH 115A",
+        "MATH 131A",
+        "MATH 132",
+        "MATH 134",
+        "MATH 142",
+        "MATH 151A",
+        "MATH 164",
+        "MATH 167",
+        "MATH 171",
+        "MATH 180"
+      ],
+      "id": "engineering-mathematics",
+      "name": "Engineering Mathematics",
+      "notes": "Required upper-division courses (12 units): select from the list (MATH 61 is lower division but is explicitly listed). The source page lists MECH&AE 181A, 182B, and 182C twice; deduplicated here. Several listed courses fall in subset restrictions (e.g. C&EE 110 / EC ENGR 131A in Subset 1; C&EE 103 / EC ENGR 133A / MATH 151A in Subset 2)."
+    },
+    {
+      "courseIds": [
+        "BIOENGR 100",
+        "BIOENGR C101",
+        "CH ENGR 100",
+        "CH ENGR 102A",
+        "C&EE 91",
+        "C&EE 103",
+        "C&EE 108",
+        "C&EE 110",
+        "STATS 100A",
+        "EC ENGR 131A",
+        "MATH 170E",
+        "C&EE 153",
+        "COM SCI 31",
+        "MECH&AE M20",
+        "C&EE M20",
+        "COM SCI 32",
+        "EC ENGR 3",
+        "EC ENGR 10",
+        "EC ENGR 100",
+        "EC ENGR 101A",
+        "ENGR M101",
+        "MAT SCI M105",
+        "EC ENGR 102",
+        "EC ENGR 133A",
+        "MAT SCI 104",
+        "MECH&AE 101",
+        "MECH&AE 102",
+        "MECH&AE 103",
+        "MECH&AE 105A"
+      ],
+      "id": "engineering-science",
+      "name": "Engineering Science",
+      "notes": "Required courses (12 units): select from the list. Alternatives on the source page that the flat courseIds list cannot encode: 'C&EE 110 or STATS 100A or EC ENGR 131A or MATH 170E' counts as one slot; 'COM SCI 31 or MECH&AE M20/C&EE M20' counts as one slot; ENGR M101/MAT SCI M105 is one cross-listed course. C&EE 91 was formerly C&EE 101."
+    },
+    {
+      "courseIds": [
+        "MAT SCI 105",
+        "C&EE M165",
+        "ENGR M103",
+        "EC ENGR 128",
+        "MECH&AE M183B",
+        "MECH&AE C187L"
+      ],
+      "id": "nanotechnology",
+      "name": "Nanotechnology",
+      "notes": "Required upper-division courses (12 units): MAT SCI 105 is required, plus an additional two courses (8 units) from the rest of the list (C&EE M165/ENGR M103 is one cross-listed course, split into two IDs here)."
+    },
+    {
+      "courseIds": [
+        "CHEM 30BL",
+        "CHEM 30C",
+        "CHEM 153A",
+        "CHEM 153L",
+        "LIFESCI 7B",
+        "LIFESCI 7C",
+        "BIOSTATS 100A",
+        "STATS 100A"
+      ],
+      "id": "pre-med",
+      "name": "Pre-Med",
+      "notes": "Required courses (12 units): select from the list; 'BIOSTATS 100A or STATS 100A' is an either/or slot (spelling 'BIOSTATS' as printed on the source page; 'LIFE SCI 7B' normalized to LIFESCI 7B). Designed for engineering undergraduates who are pre-med/pre-health."
+    },
+    {
+      "courseIds": [
+        "C&EE 170",
+        "ECON 1",
+        "ECON 2",
+        "ENGR 110",
+        "ENGR 111",
+        "ENGR 112",
+        "ENGR 113",
+        "ENGR 160",
+        "ENGR 163",
+        "ENGR 180",
+        "MGMT 108",
+        "MGMT 160",
+        "MGMT 161",
+        "MGMT 162",
+        "MGMT 163",
+        "MGMT 170"
+      ],
+      "id": "technology-management",
+      "name": "Technology Management",
+      "notes": "Required upper-division courses (12 units): select from the list (ECON 1 and ECON 2 are lower division but explicitly listed). Students with credit for MGMT 180 (Real Estate Finance and Investment) may not take MGMT 170 for credit (same course); other MGMT 180 topics are considered by engineering petition only, with syllabus. ENGR 160/MGMT 160 and ENGR 163/MGMT 163 are subset-restricted pairs (Subsets 8 and 9)."
+    },
+    {
+      "courseIds": [
+        "C&EE 180",
+        "C&EE 181",
+        "C&EE C185",
+        "C&EE C186",
+        "PUB AFF 110",
+        "URBN PL M120",
+        "PUB AFF M109",
+        "URBN PL 121",
+        "URBN PL 130",
+        "URBN PL CM137",
+        "URBN PL 141",
+        "URBN PL M150",
+        "URBN PL CM151",
+        "PUB AFF M153",
+        "URBN PL M161",
+        "PUB AFF M160"
+      ],
+      "id": "urban-planning",
+      "name": "Urban Planning",
+      "notes": "Required upper-division courses (12 units): select from the list (URBN PL M120/PUB AFF M109, URBN PL CM151/PUB AFF M153, and URBN PL M161/PUB AFF M160 are cross-listed pairs, split into separate IDs here). Added to supplement C&EE majors, but enrollment in URBN PL/PUB AFF courses is not guaranteed \u2014 check department enrollment restrictions. Petition-only 200-level graduate options (engineering petition, requisites, minimum 3.000 GPA), not in courseIds: URBN PL M206A, URBN PL M250, URBN PL M253, URBN PL 254, URBN PL M255, URBN PL M256, URBN PL M258."
+    }
+  ],
+  "catalogYear": "2026-2027",
+  "coursesRequired": 3,
+  "lastVerified": "2026-12-27",
+  "notes": [
+    "The Technical Breadth requirement is a set of three courses (12 units) providing breadth outside the student's core program. To complete it with only three courses, those three must add up to at least 12 units. Deviations from the Faculty Executive Committee-approved list require approval of the associate dean for Academic and Student Affairs.",
+    "No double-counting: Technical Breadth courses cannot be used to satisfy other major/degree requirements (2026-27 catalog: 'Technical breadth requirement courses selected by students cannot be used to satisfy other major course requirements'; the 2018 regulations extend this to required courses, major field electives, science and technology electives, etc.).",
+    "Single area outside the major's department (2018 Faculty Executive Committee regulations; the current OASA area page does not restate this rule \u2014 see todos): students must satisfy a single Technical Breadth Area outside their major's department (e.g. Bioengineering majors cannot choose the Bioengineering area). Exceptions in the 2018 regulations: (1) Computer Engineering majors may choose either Electrical and Computer Engineering or Computer Science, since the major is jointly administered; (2) a course offered by the student's own department may count if it is part of a schoolwide area (e.g. Engineering Mathematics) and is not used for another degree requirement; (3) a student whose curriculum requires courses from another department may take three additional upper-division courses from that department as the area (e.g. Computer Science and Engineering majors taking three additional EC ENGR courses); (4) Aerospace and Mechanical Engineering majors should check the Samueli Announcement or a counselor for their options.",
+    "Subset restrictions (current OASA Major and Minor Requirements page): it is not permitted to use more than one course from the same subset in meeting degree requirements for any engineering major. Subsets: 1 Probability and Statistics (C&EE 110, EC ENGR 131A, ENGR 116, MATH 170A, MATH 170E, STATS 100A); 2 Numerical Computing (C&EE 103, CH ENGR 109, EC ENGR 133A, MATH 151A); 3a Structural Mechanics (C&EE 108, MECH&AE 156A, MECH&AE 166A); 3b Statics (C&EE 91, MECH&AE 101); 3c Dynamics (C&EE 102, MECH&AE 102); 4a Introductory Thermodynamics (CH ENGR 102A, MECH&AE 105A); 4b Transport Phenomena (CH ENGR 101B, MECH&AE 105D); 5a Systems (EC ENGR 102, MECH&AE 107); 5b Controls (CH ENGR 107, EC ENGR 141, MECH&AE 171A); 6 Circuits (EC ENGR 10, EC ENGR 100); 7 Differential Equations (MATH 33B, MECH&AE 82); 8 Entrepreneurship and Venture Initiation (ENGR 160, MGMT 160); 9 Entrepreneurship and New Product Development (ENGR 163, MGMT 163); 10 Machine Learning (COM SCI M146/EC ENGR M146, MATH 156). Every area on the OASA page warns: read the subset restrictions before selecting an area and enrolling.",
+    "Most areas are upper-division (100-187 range) with a specified one-course lower-division substitution (often CHEM 20B) allowed only if that course is not used for other degree requirements and the other two area courses are upper division; see per-area notes. The 2018 regulations also allow petitioning to use one lower-division course that is a requisite for at least one of the two upper-division area courses, if not applied toward another degree requirement.",
+    "Students are responsible for meeting the requisites of courses selected (2018 regulations). 200-level graduate courses listed for some areas require an engineering petition, meeting course requisites, and a minimum 3.000 GPA; those petition-only courses are recorded in per-area notes, not in courseIds.",
+    "Course IDs use the official UCLA subject-area abbreviations as printed on the OASA Technical Breadth page (e.g. COM SCI, EC ENGR, C&EE, MECH&AE). Areas defined by a course-number range (e.g. BIOENGR 100 through 187) have an empty or partial courseIds list because the range is not enumerated on the source page \u2014 see per-area notes; do not treat an empty list as 'no eligible courses'.",
+    "Grade requirement: no Technical-Breadth-specific minimum grade was found in the sources checked (unlike Writing/Ethics, which require C or better). See todos \u2014 do not assume P/NP is allowed; required courses and major electives for Samueli majors must generally be taken for a letter grade.",
+    "Spot-verified 2026-12-27 against 2025-2026 Samueli Announcement Technical Breadth Requirement: three courses providing breadth outside the core program, from the Faculty Executive Committee-approved list, deviations need associate dean approval, and none of the selected courses can satisfy other major course requirements. The announcement does not restate the single-area/outside-own-department rule or a grade rule (todos remain)."
+  ],
+  "sources": [
+    {
+      "label": "UCLA Samueli OASA \u2014 Undergraduate Technical Breadth Area (area list and eligible courses)",
+      "url": "https://www.seasoasa.ucla.edu/undergraduate-technical-breadth-area-tba"
+    },
+    {
+      "label": "UCLA General Catalog 2026-27 \u2014 Samueli School Requirements (Technical Breadth Requirement)",
+      "url": "https://catalog.registrar.ucla.edu/browse/College and Schools/HenrySamueliSchoolofEngineeringandAppliedScience/School-Requirements"
+    },
+    {
+      "label": "UCLA Samueli OASA \u2014 2024-2025 Requirements for BS Degrees (Technical Breadth Requirement, full text)",
+      "url": "https://www.seasoasa.ucla.edu/curric-24-25/14-ugprg-degs-24.html"
+    },
+    {
+      "label": "UCLA Samueli OASA \u2014 Major and Minor Requirements (current Subset Restrictions list)",
+      "url": "https://www.seasoasa.ucla.edu/major-and-minor-requirements"
+    },
+    {
+      "label": "UCLA Samueli OASA \u2014 Faculty Executive Committee Technical Breadth regulations PDF (effective Fall 2018, dated 9/20/2018; single-area rule and exceptions \u2014 see todos)",
+      "url": "http://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/TBA.pdf"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026, Technical Breadth Requirement",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    }
+  ],
+  "todos": [
+    "Confirm the single-area/outside-own-department rule and its exceptions (Computer Engineering, schoolwide areas, CSE taking EC ENGR, Aerospace/Mechanical options) against a current source: the only official statement found is the Faculty Executive Committee regulations PDF effective Fall 2018 (9/20/2018); the current OASA area page and 2026-27 catalog do not restate it. Also verify whether Computer Science and Engineering majors may choose any area, and which areas each major may/may not pick beyond the own-department rule.",
+    "Verify the grade/grading-basis rule for Technical Breadth courses (letter grade required? minimum grade?) \u2014 not stated on the OASA area page or in the catalog school-requirements text checked.",
+    "Enumerate the range-defined areas (BIOENGR/CH ENGR/C&EE/MAT SCI/MECH&AE 100-187, COM SCI 102-187, EC ENGR 100-187 except CM182) from the catalog/Schedule of Classes if the planner needs concrete courseIds; v1 records the range in notes only. Note cross-listed courses may appear under another department's number within a range.",
+    "The OASA Technical Breadth page is undated; confirm it reflects the 2026-2027 catalog year (area lists have changed over time \u2014 e.g. Digital Humanities and the expanded Energy/Urban Planning/Technology Management lists postdate the 2018 PDF, and Pre-Med no longer lists LIFESCI 3/4, LIFE SCI 107, or Physics 4BL).",
+    "Verify subject-area spellings normalized here: Pre-Med 'LIFE SCI 7B' and 'BIOSTATS 100A' are printed that way on the OASA page (elsewhere LIFESCI / BIOSTAT); Urban Planning cross-listings printed as 'URBN PL M120/PUBAFF M109', 'URBN PL CM151/PUBAFF M153', 'URBN PL M161/PUB AFF M160' are split into separate courseIds here.",
+    "Engineering Mathematics list on the OASA page repeats MECH&AE 181A, 182B, 182C twice; deduplicated here. Confirm MATH 61 (lower division) is intentionally eligible in Engineering Mathematics and Computer Science areas without a petition."
+  ],
+  "unitsRequired": 12
+}

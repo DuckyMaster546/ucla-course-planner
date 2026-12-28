@@ -1,0 +1,1341 @@
+{
+  "id": "computer-engineering",
+  "name": "Computer Engineering",
+  "degree": "B.S.",
+  "department": "Computer Science and Electrical and Computer Engineering (jointly administered)",
+  "catalogYear": "2025-2026",
+  "totalUnits": 180,
+  "sources": [
+    {
+      "label": "SEAS OASA 2025-2026 Computer Science Undergraduate Study (CE, CS, CSE requirements)",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/44-compsci-ugstd-25.html"
+    },
+    {
+      "label": "SEAS OASA 2025-2026 Requirements for BS Degrees (units, writing, ethics, GE, Technical Breadth)",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/14-ugprg-reqsbs-25.html"
+    },
+    {
+      "label": "SEAS OASA 2025-2026 Computer Science Courses",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/49-compsci-cours-25.html"
+    },
+    {
+      "label": "SEAS OASA 2025-2026 Electrical and Computer Engineering Courses",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/57-ece-cours-25.html"
+    },
+    {
+      "label": "SEAS OASA Computer Science Worksheets (catalog-change notes)",
+      "url": "https://www.seasoasa.ucla.edu/computer-science-worksheets"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (curriculum tables pp.176-191; school/minor requirements)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "UCLA General Catalog 2025-26 course pages",
+      "url": "https://catalog.registrar.ucla.edu/"
+    },
+    {
+      "label": "SEAS OASA Civil and Environmental Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/civil-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Computer Science tentative course offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/cs-tentative-offerings/"
+    },
+    {
+      "label": "SEAS OASA Electrical and Computer Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/ee-course-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Engineering school-wide course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/engr-courses/"
+    },
+    {
+      "label": "UCLA Mathematics undergraduate tentative schedule 2026-2027",
+      "url": "https://www.math.ucla.edu/ugrad/courses"
+    },
+    {
+      "label": "UCLA Schedule of Classes (public, recent terms; historical pattern only)",
+      "url": "https://sa.ucla.edu/ro/Public/SOC"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "notes": [
+    "Catalog year 2025-2026 (Fall 2025 CS catalog changes reflected: CS 118 and CS M152A no longer required for CS; 28 units of CS electives; CS/EC ENGR M148 not a CS elective).",
+    "totalUnits is the Samueli minimum of 180 units (maximum 213); a specific program plan may exceed 180.",
+    "Course id prefixes normalized: COM SCI -> CS, EC ENGR -> ECE.",
+    "Elective/GE/Technical Breadth slots are placeholders; approved course lists live in shared data / OASA lists and are not duplicated here.",
+    "Suggested (not required) tracks on the requirements page: Networked Embedded Systems and Data Science.",
+    "Curriculum-table total (2025-2026 Samueli Announcement p.185): 180 or 183 units; totalUnits records the low end where the table gives a range (actual total depends on choices). School minimum is 180 units, maximum 213.",
+    "Offered seasons (checked 2026-12-27): 46/51 courses known \u2014 40 from 2026-2027 department tentative schedules, 6 historical-pattern (Schedule of Classes 25F-27W or a prior year; a pattern, not a guarantee), 5 unknown (offered=null, no seasonal warning). Tentative schedules change; verify in the department tentative schedule / Schedule of Classes. Refresh with scripts/refresh-seasons.py."
+  ],
+  "todos": [
+    "Encode suggestedPlan from the official curriculum table (2025-2026 Samueli Announcement pp.176-191, totals already extracted): tables contain or-choices and placeholder slots (GE/TBA/electives) that need mapping to courseIds/groups; engine-seeded demo plans are used until then.",
+    "Verify elective eligibility details (exclusions, petition-only courses, double-counting rules) beyond the notes captured here.",
+    "Verify eligible ranges/exclusions for the 8-unit CS and 8-unit ECE upper-division electives, and capstone sequence prerequisites/units.",
+    "Offered seasons: 5 courses still unknown (offered=null) \u2014 verify from department tentative schedules; re-run scripts/refresh-seasons.py each academic year."
+  ],
+  "courses": [
+    {
+      "id": "CS 31",
+      "title": "Introduction to Computer Science I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisite listed in 2025-2026 course description."
+    },
+    {
+      "id": "CS 32",
+      "title": "Introduction to Computer Science II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 31"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "CS 33",
+      "title": "Introduction to Computer Organization",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "CS 32"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "CS 35L",
+      "title": "Software Construction",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 31"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "ECE 3",
+      "title": "Introduction to Electrical Engineering",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisite listed."
+    },
+    {
+      "id": "ENGR 1IT",
+      "title": "Introduction to Engineering Design: Internet of Things",
+      "units": 2,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31A",
+      "title": "Differential and Integral Calculus",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). Preparation (not enforced): at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry). grade of C\u2013 or better required. diagnostic test / placement requirement. Catalog requisites: preparation: at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry); prereq: successful completion of Mathematics Diagnostic Test or course 1 with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31B",
+      "title": "Integration and Infinite Series",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32A",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32B",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). grade of C\u2013 or better required. Catalog requisites: prereq: courses 31B and 32A, with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33A",
+      "title": "Linear Algebra and Applications",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "MATH 3B",
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). grade of C\u2013 or better required. Catalog requisites: prereq: course 3B or 31B or 32A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33B",
+      "title": "Differential Equations",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). grade of C\u2013 or better required. Preparation (not enforced): course 33A. Catalog requisites: prereq: course 31B with grade of C\u2013 or better; preparation: course 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 61",
+      "title": "Introduction to Discrete Structures",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A",
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade minima / diagnostic test for MATH 31A). Catalog requisites: prereq: courses 31A, 31B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1A",
+      "title": "Physics for Scientists and Engineers: Mechanics",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31A",
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [
+        "MATH 32A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 31A, 31B; coreq: Mathematics 32A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1B",
+      "title": "Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "PHYSICS 1A",
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [
+        "MATH 32B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 1A, Mathematics 31B, 32A; coreq: Mathematics 32B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1C",
+      "title": "Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "PHYSICS 1A",
+          "PHYSICS 1B",
+          "MATH 32A",
+          "MATH 32B"
+        ]
+      },
+      "corequisites": [
+        "MATH 33A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 1A, 1B, Mathematics 32A, 32B; coreq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CS 1",
+      "title": "Freshman Computer Science Seminar",
+      "units": 1,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisite listed in 2025-2026 course description."
+    },
+    {
+      "id": "ECE 1",
+      "title": "Undergraduate Seminar",
+      "units": 1,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisite listed."
+    },
+    {
+      "id": "CS M51A",
+      "title": "Logic Design of Digital Systems",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as ECE M16. No requisite listed."
+    },
+    {
+      "id": "ECE M16",
+      "title": "Logic Design of Digital Systems",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as CS M51A. No requisite listed."
+    },
+    {
+      "id": "PHYSICS 4AL",
+      "title": "Physics Laboratory for Scientists and Engineers: Mechanics",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "PHYSICS 1A",
+          "PHYSICS 1AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Corequisite (one of): course 1B or 1BH. Catalog requisites: prereq: course 1A or 1AH; coreq: course 1B or 1BH. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 4BL",
+      "title": "Physics Laboratory for Scientists and Engineers: Electricity and Magnetism",
+      "units": 2,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "PHYSICS 1A",
+              "PHYSICS 1AH"
+            ]
+          },
+          {
+            "any": [
+              "PHYSICS 1B",
+              "PHYSICS 1BH"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Corequisite (one of): course 1C or 1CH. Catalog requisites: prereq: courses 1A or 1AH, 1B or 1BH; coreq: course 1C or 1CH. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CS 111",
+      "title": "Operating Systems Principles",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "CS 32",
+          "CS 33",
+          "CS 35L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "CS 180",
+      "title": "Introduction to Algorithms and Complexity",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 32",
+          "MATH 61"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "CS 118",
+      "title": "Computer Network Fundamentals",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 111"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "ECE 132B",
+      "title": "Data Communications and Telecommunication Networks",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ECE 131A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "CS M151B",
+      "title": "Computer Systems Architecture",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 33",
+          {
+            "any": [
+              "CS M51A",
+              "ECE M16"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as ECE M116C."
+    },
+    {
+      "id": "ECE M116C",
+      "title": "Computer Systems Architecture",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CS 33",
+          {
+            "any": [
+              "CS M51A",
+              "ECE M16"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as CS M151B."
+    },
+    {
+      "id": "CS M152A",
+      "title": "Introductory Digital Design Laboratory",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "CS M51A",
+          "ECE M16"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as ECE M116L."
+    },
+    {
+      "id": "ECE M116L",
+      "title": "Introductory Digital Design Laboratory",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "CS M51A",
+          "ECE M16"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Same as CS M152A."
+    },
+    {
+      "id": "ECE 100",
+      "title": "Electrical and Electronic Circuits",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A",
+          {
+            "any": [
+              "MATH 33B",
+              "MECH&AE 82"
+            ]
+          },
+          "PHYSICS 1C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A, 33B or Mechanical and Aerospace Engineering 82, Physics 1C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ECE 102",
+      "title": "Systems and Signals",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [
+        "MATH 33B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "ECE 113",
+      "title": "Digital Signal Processing",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ECE 102"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "ECE 115C",
+      "title": "Digital Electronic Circuits",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "ECE 100",
+              "ECE 115A"
+            ]
+          },
+          "CS M51A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "ECE 115A is not otherwise in this major file."
+    },
+    {
+      "id": "C&EE 110",
+      "title": "Introduction to Probability and Statistics for Engineers",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32A",
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): course M20. Catalog requisites: prereq: Mathematics 32A, 33A; preparation: course M20. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ECE 131A",
+      "title": "Probability and Statistics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "MATH 33B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false
+    },
+    {
+      "id": "MATH 170A",
+      "title": "Probability Theory I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "MATH 33A",
+          "MATH 131A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 32B, 33A, 131A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 170E",
+      "title": "Introduction to Probability and Statistics 1: Probability",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): course 61 or 70. Catalog requisites: prereq: course 32B; preparation: course 61 or 70. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "STATS 100A",
+      "title": "Introduction to Probability",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 32B",
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 32B, 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ECE 180DA",
+      "title": "Systems Design",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ECE 180DW",
+      "title": "Systems Design",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ECE 180DA"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Formerly 180DB; satisfies Writing II per catalog snippet. Catalog requisites: prereq: course 180DA. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ECE 183DA",
+      "title": "Design of Robotic Systems I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ECE 102"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Preparation (not enforced): courses 141, 142. Catalog requisites: prereq: course 102; preparation: courses 141, 142. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "ECE 183DB",
+      "title": "Design of Robotic Systems II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "ECE 183DA"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Preparation (not enforced): courses 141, 142. Catalog requisites: prereq: course 183DA; preparation: courses 141, 142. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "ENGR 182EW",
+      "title": "Technology and Law",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "ENG COMP 3",
+          "ENG COMP 3D",
+          "ENG COMP 3DX",
+          "ENG COMP 3E",
+          "ENG COMP 3SL"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "EW course; may also satisfy Engineering Writing. Catalog requisites: prereq: English Composition 3, 3D, 3DX, 3E, or 3SL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENGR 183EW",
+      "title": "Engineering and Society",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "ENG COMP 3",
+          "ENG COMP 3D",
+          "ENG COMP 3DS",
+          "ENG COMP 3E",
+          "ENG COMP 3SL"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "EW course; may also satisfy Engineering Writing. Catalog requisites: prereq: English Composition 3, 3D, 3DS, 3E, or 3SL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "ENGR 184",
+      "title": "Humanities-Informed Science, Technology, Engineering, and Mathematics",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENGR 185EW",
+      "title": "Art of Engineering Endeavors",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "ENG COMP 3",
+          "ENG COMP 3D",
+          "ENG COMP 3DS",
+          "ENG COMP 3E",
+          "ENG COMP 3SL"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "EW course; may also satisfy Engineering Writing. Catalog requisites: prereq: English Composition 3, 3D, 3DS, 3E, or 3SL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENGR 186",
+      "title": "Ethics for Computer Scientists",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENGR 186W",
+      "title": "Ethics for Computer Scientists",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "ENG COMP 3"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "W course; may also satisfy Engineering Writing/Writing II. Catalog requisites: prereq: English Composition 3. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "ENGR 188EW",
+      "title": "Experimental Courses in Engineering Ethics",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "ENG COMP 3",
+          "ENG COMP 3D",
+          "ENG COMP 3DS",
+          "ENG COMP 3E",
+          "ENG COMP 3SL"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "EW course; may also satisfy Engineering Writing. Catalog requisites: prereq: English Composition 3, 3D, 3DS, 3E, or 3SL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "ENGR 2",
+      "title": "Technology and Society",
+      "units": 2,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    }
+  ],
+  "requirementGroups": [
+    {
+      "id": "lower-division",
+      "name": "Lower-Division Preparation",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS 31",
+        "CS 32",
+        "CS 33",
+        "CS 35L",
+        "ECE 3",
+        "ENGR 1IT",
+        "MATH 31A",
+        "MATH 31B",
+        "MATH 32A",
+        "MATH 32B",
+        "MATH 33A",
+        "MATH 33B",
+        "MATH 61",
+        "PHYSICS 1A",
+        "PHYSICS 1B",
+        "PHYSICS 1C"
+      ],
+      "placeholderLabel": null,
+      "notes": "19 preparation courses in total including the seminar, logic-design, and physics-lab choices below.",
+      "unverified": false
+    },
+    {
+      "id": "lower-division-seminar",
+      "name": "Lower-Division: Seminar (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS 1",
+        "ECE 1"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "lower-division-logic-design",
+      "name": "Lower-Division: Logic Design (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS M51A",
+        "ECE M16"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "lower-division-physics-lab",
+      "name": "Lower-Division: Physics Laboratory (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "PHYSICS 4AL",
+        "PHYSICS 4BL"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-cs-required",
+      "name": "Upper-Division Computer Science Required",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS 111",
+        "CS 180"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-networks",
+      "name": "Computer Networks (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS 118",
+        "ECE 132B"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-architecture",
+      "name": "Computer Systems Architecture (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS M151B",
+        "ECE M116C"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-digital-design-lab",
+      "name": "Introductory Digital Design Laboratory (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "CS M152A",
+        "ECE M116L"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "upper-division-ece-required",
+      "name": "Upper-Division Electrical and Computer Engineering Required",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "ECE 100",
+        "ECE 102",
+        "ECE 113",
+        "ECE 115C"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "probability",
+      "name": "Probability (choose one)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE 110",
+        "ECE 131A",
+        "MATH 170A",
+        "MATH 170E",
+        "STATS 100A"
+      ],
+      "placeholderLabel": null,
+      "notes": null,
+      "unverified": false
+    },
+    {
+      "id": "cs-electives",
+      "name": "Computer Science Upper-Division Electives",
+      "kind": "choose",
+      "chooseCount": null,
+      "chooseUnits": 8,
+      "courseIds": [],
+      "placeholderLabel": "CS elective",
+      "notes": "8 units of computer science upper-division electives. Eligible course range/exclusions not stated on the opened requirements page.",
+      "unverified": false
+    },
+    {
+      "id": "ece-electives",
+      "name": "Electrical and Computer Engineering Upper-Division Electives",
+      "kind": "choose",
+      "chooseCount": null,
+      "chooseUnits": 8,
+      "courseIds": [],
+      "placeholderLabel": "ECE elective",
+      "notes": "8 units of electrical and computer engineering upper-division electives. Eligible course range/exclusions not stated on the opened requirements page.",
+      "unverified": false
+    },
+    {
+      "id": "capstone",
+      "name": "Capstone Design (one two-quarter sequence, 8 units)",
+      "kind": "choose",
+      "chooseCount": 2,
+      "chooseUnits": 8,
+      "courseIds": [
+        "ECE 180DA",
+        "ECE 180DW",
+        "ECE 183DA",
+        "ECE 183DB"
+      ],
+      "placeholderLabel": null,
+      "notes": "Complete 8 units from ONE sequence: Systems Design (ECE 180DA + 180DW) or Design of Robotic Systems (ECE 183DA + 183DB) \u2014 not any two of the four. ECE 180DW satisfies Writing II.",
+      "unverified": false
+    },
+    {
+      "id": "ethics",
+      "name": "Ethics and Professionalism",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "ENGR 182EW",
+        "ENGR 183EW",
+        "ENGR 184",
+        "ENGR 185EW",
+        "ENGR 186",
+        "ENGR 186W",
+        "ENGR 188EW",
+        "ENGR 2"
+      ],
+      "placeholderLabel": null,
+      "notes": "One course from the Samueli ethics list. Courses with a W or EW suffix may also be applied toward Engineering Writing (C or better). Computer Engineering majors may alternatively satisfy ethics with ENGR 2.",
+      "unverified": false
+    },
+    {
+      "id": "writing-i",
+      "name": "Writing I",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Writing I course (English Composition 3, 3D, 3DX, or 3E, or approved equivalent)",
+      "notes": "Must be satisfied by end of second year; C or better. AP/IB/transfer equivalents exist.",
+      "unverified": false
+    },
+    {
+      "id": "engineering-writing",
+      "name": "Engineering Writing / Writing II",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Engineering Writing (EW) or Writing II (W) course",
+      "notes": "One approved EW or W course, C or better. An EW/W ethics course may satisfy both ethics and this requirement.",
+      "unverified": false
+    },
+    {
+      "id": "technical-breadth",
+      "name": "Technical Breadth",
+      "kind": "choose",
+      "chooseCount": 3,
+      "chooseUnits": 12,
+      "courseIds": [],
+      "placeholderLabel": "Technical Breadth (3 courses, one area)",
+      "notes": "Three approved courses (12 units) from one technical breadth area; may not be used to satisfy other major requirements. See shared technical-breadth data.",
+      "unverified": false
+    },
+    {
+      "id": "general-education",
+      "name": "General Education",
+      "kind": "choose",
+      "chooseCount": 5,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "GE course",
+      "notes": "Five courses, 24 units minimum: 2 Arts and Humanities (different subgroups), 2 Society and Culture (one Historical Analysis, one Social Analysis), 1 Scientific Inquiry (Life Sciences subgroup or specified alternatives). See shared GE data.",
+      "unverified": false
+    }
+  ]
+}

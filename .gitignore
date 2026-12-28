@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+*.log
+.env*
+.DS_Store
+coverage/
+*.tsbuildinfo
+
+# Catalog refresh cache (scripts/refresh-catalog-data.py)
+.catalog-cache/
+__pycache__/
+*.pyc

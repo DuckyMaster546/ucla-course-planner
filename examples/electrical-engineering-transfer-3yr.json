@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "majorId": "electrical-engineering",
+  "startFallYear": 2026,
+  "minorName": null,
+  "scenarios": [
+    {
+      "id": "my6iq0w9-911-2l9zid",
+      "name": "Transfer 3-year demo",
+      "terms": [
+        {
+          "id": "my6iq0w9-912-cmjd9h",
+          "season": "Summer",
+          "year": 2026,
+          "entries": [
+            {
+              "uid": "my6iq0w9-913-h8js42",
+              "courseId": "CHEM 20A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-914-fmak6g",
+              "courseId": "CS 31",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-915-at7pe7",
+              "courseId": "ECE 3",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-916-k30msg",
+              "courseId": "ECE 11L",
+              "placeholderLabel": null,
+              "units": 1,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-917-gogdn5",
+              "courseId": "MATH 31A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-918-webyvu",
+              "courseId": "ECE M16",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-919-4aied4",
+              "courseId": "CS 32",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-920-0fh7tl",
+              "courseId": "MATH 31B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-921-misppp",
+              "courseId": "MATH 32A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-922-fal8di",
+              "courseId": "MATH 32B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-923-lh38b9",
+              "courseId": "MATH 33A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-924-3h6jrl",
+              "courseId": "MATH 33B",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-925-p4edtq",
+              "courseId": "PHYSICS 1A",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-926-ie1zkr",
+              "courseId": "PHYSICS 1B",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-927-krhtrg",
+              "courseId": "PHYSICS 4AL",
+              "placeholderLabel": null,
+              "units": 2,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-928-gquyhw",
+              "courseId": "ECE 10",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-929-65azg6",
+              "courseId": "PHYSICS 1C",
+              "placeholderLabel": null,
+              "units": 5,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-930-l5bdsn",
+              "courseId": "PHYSICS 4BL",
+              "placeholderLabel": null,
+              "units": 2,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-931-o4tu7j",
+              "courseId": "ECE 2",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "completed",
+              "creditType": "transfer",
+              "groupId": null
+            }
+          ],
+          "note": "prior-credit"
+        },
+        {
+          "id": "my6iq0w8-851-54fvfj",
+          "season": "Fall",
+          "year": 2026,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-852-qs8vev",
+          "season": "Winter",
+          "year": 2027,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-853-31ub2k",
+          "season": "Spring",
+          "year": 2027,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-854-xknql3",
+          "season": "Summer",
+          "year": 2027,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-855-2hlnr8",
+          "season": "Fall",
+          "year": 2027,
+          "entries": [
+            {
+              "uid": "my6iq0w9-886-9uehbc",
+              "courseId": "ECE 102",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-887-r63jpl",
+              "courseId": "ECE 131A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-856-7p0pa9",
+          "season": "Winter",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0w9-891-bw5v5q",
+              "courseId": "ECE 113",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-857-zlj5tm",
+          "season": "Spring",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0w9-893-f6etsh",
+              "courseId": "ECE 101A",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-894-nprzwj",
+              "courseId": "ECE 110",
+              "placeholderLabel": null,
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-895-8bmx6j",
+              "courseId": "ECE 111L",
+              "placeholderLabel": null,
+              "units": 1,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": null
+            },
+            {
+              "uid": "my6iq0w9-896-lw4sn5",
+              "courseId": null,
+              "placeholderLabel": "Upper-division ECE elective",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "major-field-electives"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-858-60tpik",
+          "season": "Summer",
+          "year": 2028,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-859-yscjm9",
+          "season": "Fall",
+          "year": 2028,
+          "entries": [
+            {
+              "uid": "my6iq0w9-897-oym0vq",
+              "courseId": null,
+              "placeholderLabel": "Upper-division ECE elective",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "major-field-electives"
+            },
+            {
+              "uid": "my6iq0w9-898-slqgox",
+              "courseId": null,
+              "placeholderLabel": "Upper-division ECE elective",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "major-field-electives"
+            },
+            {
+              "uid": "my6iq0w9-899-s5olo3",
+              "courseId": null,
+              "placeholderLabel": "ECE two-term capstone design sequence",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "capstone-design"
+            },
+            {
+              "uid": "my6iq0w9-900-cpnlfr",
+              "courseId": null,
+              "placeholderLabel": "ECE two-term capstone design sequence",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "capstone-design"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-860-562xzu",
+          "season": "Winter",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0w9-901-5h8wv3",
+              "courseId": null,
+              "placeholderLabel": "Engineering ethics course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "ethics"
+            },
+            {
+              "uid": "my6iq0w9-902-4w9zjk",
+              "courseId": null,
+              "placeholderLabel": "Engineering Writing (EW) or Writing II (W) course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "engineering-writing"
+            },
+            {
+              "uid": "my6iq0w9-903-stvy9l",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            },
+            {
+              "uid": "my6iq0w9-904-0o5hvz",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-861-8xqovs",
+          "season": "Spring",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0w9-905-hl4zm8",
+              "courseId": null,
+              "placeholderLabel": "Technical Breadth (3 courses, one area)",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "technical-breadth"
+            },
+            {
+              "uid": "my6iq0w9-906-pj2fl4",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0w9-907-of1azo",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0w9-908-ld4ek6",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-862-qwx9mr",
+          "season": "Summer",
+          "year": 2029,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-863-epvpbm",
+          "season": "Fall",
+          "year": 2029,
+          "entries": [
+            {
+              "uid": "my6iq0w9-909-skk6gq",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            },
+            {
+              "uid": "my6iq0w9-910-19g9i5",
+              "courseId": null,
+              "placeholderLabel": "GE course",
+              "units": 4,
+              "status": "planned",
+              "creditType": "ucla",
+              "groupId": "general-education"
+            }
+          ]
+        },
+        {
+          "id": "my6iq0w8-864-058jmf",
+          "season": "Winter",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-865-5512x9",
+          "season": "Spring",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-866-glszoz",
+          "season": "Summer",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-867-xuadxm",
+          "season": "Fall",
+          "year": 2030,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-868-3pt6im",
+          "season": "Winter",
+          "year": 2031,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-869-42udu8",
+          "season": "Spring",
+          "year": 2031,
+          "entries": []
+        },
+        {
+          "id": "my6iq0w8-870-ox7fm4",
+          "season": "Summer",
+          "year": 2031,
+          "entries": []
+        }
+      ]
+    }
+  ],
+  "activeScenarioId": "my6iq0w9-911-2l9zid",
+  "entryType": "transfer",
+  "catalogYear": "2025-2026",
+  "unitsEarnedBefore": 72
+}

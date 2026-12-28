@@ -1,0 +1,30 @@
+{
+  "background_color": "#f4f6f9",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "description": "Free, open-source, interactive degree planner for UCLA Samueli School of Engineering students. Unofficial \u2014 always verify with DARS and your adviser.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "/icons/icon-maskable.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": "/",
+  "name": "UCLA Course Planner \u2014 Samueli Engineering",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "UCLA Planner",
+  "start_url": "/",
+  "theme_color": "#003b5c"
+}

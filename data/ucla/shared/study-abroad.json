@@ -1,0 +1,524 @@
+{
+  "catalogYear": "2026-2027",
+  "checklist": [
+    {
+      "detail": "UCEAP Academics pages + Course Catalog (last 5 years, not guarantee) + host catalogs. Remember 5-course major cap and letter grades.",
+      "id": "research-programs-courses",
+      "label": "Research programs/host courses; map to remaining requirements",
+      "leadTime": "9-12 months before departure"
+    },
+    {
+      "detail": "Degree progress, residency, unit ceilings, realistic requirements abroad.",
+      "id": "meet-advisors",
+      "label": "Meet Samueli counselor and IEO/UCEAP advisor",
+      "leadTime": "Before applying"
+    },
+    {
+      "detail": "First-come first-served; Fall/Year open mid-Nov, Summer late Oct, Winter/Spring mid-Apr. Free.",
+      "id": "uceap-application",
+      "label": "Submit UCEAP application (one per term)",
+      "leadTime": "As soon as applications open (~9-11 months before Fall/Summer)"
+    },
+    {
+      "detail": "One per department, attach syllabi. Planning step, not final approval.",
+      "id": "academic-planning-form",
+      "label": "Complete Academic Planning Form(s)",
+      "leadTime": "With/before application; allow weeks"
+    },
+    {
+      "detail": "GE ~1wk, engineering >=4wk, other ~3wk. Pre-approval before departure; keep materials.",
+      "id": "course-evaluations",
+      "label": "Submit Samueli course evaluations",
+      "leadTime": ">=4 weeks per batch of <=4 engineering courses; start 2-3 months before departure"
+    },
+    {
+      "detail": "Generic guidance; verify per program/citizenship. Some visas need in-person consulate visits.",
+      "id": "passport-visa",
+      "label": "Passport validity and host-country visa",
+      "leadTime": "6+ months for passport; visa per Program Guide after nomination"
+    },
+    {
+      "detail": "F-1: travel signature on I-20 for US re-entry (valid 1yr enrolled), request via MyBruin International >=10 business days ahead, processing 10 business days, passport 6+ months, Canadians exempt visa stamp but need I-20. Non-enrollment terms: meet F-1 counselor. General info only.",
+      "id": "international-student-dashew",
+      "label": "International students: Dashew Center check",
+      "leadTime": "Before committing; travel signature >=10 business days before travel"
+    },
+    {
+      "detail": "Program Cost tab, withdrawal deadlines, UCLA housing/lease, January-return risk for fall semesters.",
+      "id": "finances-housing",
+      "label": "Budget, aid, housing, return-quarter logistics",
+      "leadTime": "At application; before withdrawal deadlines"
+    },
+    {
+      "detail": "Add/drop must mirror Study List; never stop attending before approval (F risk). Keep syllabi/exams.",
+      "id": "while-abroad-study-list",
+      "label": "While abroad: host registration + UCEAP Study List; petition changes",
+      "leadTime": "On-site deadlines"
+    },
+    {
+      "detail": "Check record for errors (12-month review window); contact Samueli evaluators via Message Center once posted.",
+      "id": "transcript-follow-up",
+      "label": "After return: verify grades, apply evaluations in DARS",
+      "leadTime": "Grades ~90 days; DARS up to ~2 months"
+    }
+  ],
+  "costEstimates": {
+    "notes": "ESTIMATES ONLY; use program Cost tab. UCEAP range rounded band sampled from official Fall estimated totals found 2026-12-27: UBC $15,349, Utrecht $15,652, St Andrews $17,588, Auckland $19,149.25 (incl. out-of-pocket; fees to UCEAP lower; some programs outside band; nonresident tuition treatment to confirm). UCLA quarter = 2026-27 on-campus COA $45,500 resident / $84,770 nonresident per year divided by 3. Fees alone $16,430/yr resident, $55,700 incl $39,270 NRST nonresident; continuing cohorts lower locked rates.",
+    "sourceDate": "2026-12-27 (UCLA 2026-27 COA; UCEAP Fall package estimates)",
+    "uceapSemesterRange": [
+      15000,
+      20000
+    ],
+    "uclaQuarterNonresident": 28257,
+    "uclaQuarterResident": 15167
+  },
+  "lastVerified": "2026-12-27",
+  "programs": [
+    {
+      "country": "Sweden",
+      "fields": [
+        "Engineering (bio/civil/electrical/materials/mechanical/environmental)",
+        "Computer Science",
+        "Math",
+        "Physics",
+        "Chemistry"
+      ],
+      "hostInstitution": "Lund University",
+      "id": "lund-university",
+      "language": "English (Swedish optional)",
+      "name": "Lund University",
+      "notes": "Starting shortlist. Ideal for engineering major courses in English per UCEAP; GPA 2.75 Jr/Sr/Grad; 3-4 courses=24q units; masters-level allowed as upper-division. Fall runs into January - exam arrangement warning. No add/drop.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1133"
+    },
+    {
+      "country": "United Kingdom - Scotland",
+      "fields": [
+        "Civil/Electrical/Mechanical Engineering",
+        "Computer Science",
+        "Math",
+        "Statistics",
+        "Physics"
+      ],
+      "hostInstitution": "University of Edinburgh",
+      "id": "university-of-edinburgh",
+      "language": "English",
+      "name": "University of Edinburgh",
+      "notes": "Starting shortlist. GPA 3.0 So/Jr/Sr. URL is Year package page found; verify fall/spring packages and Informatics access limits.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/25776"
+    },
+    {
+      "country": "Korea, South",
+      "fields": [
+        "Computing",
+        "Electrical/Mechanical/Civil/Chemical Engineering",
+        "Materials",
+        "Aerospace",
+        "Industrial/Systems"
+      ],
+      "hostInstitution": "KAIST, Daejeon",
+      "id": "kaist",
+      "language": "English (~85% courses; Korean optional)",
+      "name": "Korea Advanced Institute of Science and Technology, KAIST",
+      "notes": "Starting shortlist. GPA 2.85 So/Jr/Sr/Grad; min 18q units/4 courses, max 8; faculty research possible.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/42806"
+    },
+    {
+      "country": "Singapore",
+      "fields": [
+        "Engineering",
+        "Computer Science",
+        "Science",
+        "Design and Environment"
+      ],
+      "hostInstitution": "National University of Singapore",
+      "id": "national-university-of-singapore",
+      "language": "English (all coursework)",
+      "name": "National University of Singapore",
+      "notes": "Starting shortlist. 4 courses=24q, max 30q. CS/civil/architecture impacted, CS effectively CS majors only; Business/Law closed; no internships/clinical research (visa).",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1141"
+    },
+    {
+      "country": "Spain",
+      "fields": [
+        "Engineering",
+        "Computer Science",
+        "Business",
+        "Economics"
+      ],
+      "hostInstitution": "Carlos III University of Madrid (UC3M)",
+      "id": "carlos-iii-madrid",
+      "language": "English and Spanish (rich English engineering; no prereq)",
+      "name": "Carlos III University of Madrid",
+      "notes": "Starting shortlist. GPA 2.75 So/Jr/Sr; min 20q units, courses mostly 5q. Next-year offerings posted Jun/Jul, complicating early evaluation.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1100"
+    },
+    {
+      "country": "Hong Kong",
+      "fields": [
+        "Engineering",
+        "Science",
+        "Business"
+      ],
+      "hostInstitution": "HKUST",
+      "id": "hkust",
+      "language": "English",
+      "name": "Hong Kong University of Science and Technology",
+      "notes": "Starting shortlist. GPA 3.0 Jr/Sr; listing Year/Fall only. 21-27q units, majority in admitting faculty. Rigorous grading.",
+      "termTypes": [
+        "fall-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1120"
+    },
+    {
+      "country": "Canada",
+      "fields": [
+        "Computer Science",
+        "Electrical Engineering",
+        "Math",
+        "Physics",
+        "Statistics"
+      ],
+      "hostInstitution": "University of British Columbia (Vancouver)",
+      "id": "ubc",
+      "language": "English",
+      "name": "University of British Columbia",
+      "notes": "Starting shortlist. GPA 3.0 Jr/Sr/Grad; 4 courses min 24q. Department availability varies. Fall est. total $15,349 found.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1165"
+    },
+    {
+      "country": "Taiwan",
+      "fields": [
+        "Engineering",
+        "Computer Science",
+        "Electrical Engineering",
+        "Science"
+      ],
+      "hostInstitution": "National Taiwan University (NTU)",
+      "id": "national-taiwan-university",
+      "language": "English and Chinese (strong English engineering)",
+      "name": "National Taiwan University",
+      "notes": "Starting shortlist. GPA 3.0; 21-30q units; NTU credits=semester units x1.5. Catalog updates ~1 month before term.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/1140"
+    },
+    {
+      "country": "New Zealand",
+      "fields": [
+        "Civil/Computer/Electrical/Mechanical/Chemical/Bioengineering",
+        "Materials"
+      ],
+      "hostInstitution": "University of Auckland",
+      "id": "university-of-auckland",
+      "language": "English",
+      "name": "University of Auckland",
+      "notes": "Starting shortlist. GPA 2.85 Jr/Sr/Grad; 24q units/4 courses. Southern hemisphere: semester1=spring, semester2=fall. Fall est. $19,149.25.",
+      "termTypes": [
+        "fall-semester",
+        "spring-semester"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/programs/university-auckland/academics"
+    },
+    {
+      "country": "Japan",
+      "fields": [
+        "Computer Science",
+        "Electrical/Mechanical/Civil Engineering",
+        "Materials",
+        "Physics",
+        "Math"
+      ],
+      "hostInstitution": "Tohoku University (Sendai)",
+      "id": "tohoku-engineering-and-science",
+      "language": "English and Japanese (JYPE in English)",
+      "name": "Engineering and Science (Tohoku University)",
+      "notes": "Starting shortlist. GPA 2.85 Jr/Sr/Grad; spring/year only (costs Winter+Spring). Required lab research 8 or 15q units; min 21q total.",
+      "termTypes": [
+        "spring-semester",
+        "year"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/programs/engineering-and-science/academics"
+    },
+    {
+      "country": "Spain",
+      "fields": [
+        "Computer Science",
+        "Electrical/Mechanical/Bioengineering",
+        "Materials",
+        "Telematics",
+        "Aerospace"
+      ],
+      "hostInstitution": "Carlos III University School of Engineering (Leganes)",
+      "id": "engineering-research-madrid",
+      "language": "English",
+      "name": "Engineering Research in Madrid",
+      "notes": "Starting shortlist (summer). GPA 2.75 Jr/Sr; 6 weeks, 9q units Research Lab + Ethics for Engineers, letter-graded. Verify ethics requirement applicability, do not assume.",
+      "termTypes": [
+        "summer"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/node/41452"
+    },
+    {
+      "country": "Spain",
+      "fields": [
+        "Bioengineering",
+        "Computer Science",
+        "Electrical/Mechanical Engineering",
+        "Data Science/AI",
+        "Energy"
+      ],
+      "hostInstitution": "University of Navarra (Tecnun)",
+      "id": "engineering-research-san-sebastian",
+      "language": "English",
+      "name": "Engineering Research in San Sebastian",
+      "notes": "Starting shortlist (summer). GPA 3.0; 7 weeks, 10q units. Grades typically October.",
+      "termTypes": [
+        "summer"
+      ],
+      "url": "https://uceap.universityofcalifornia.edu/programs/engineering-research-in-san-sebastian/academics"
+    }
+  ],
+  "rules": [
+    {
+      "detail": "Direct (not transfer) UC credit and grades; reported to UCLA Registrar, posted to UC record, final grades in cumulative GPA. OASA: only other-UC or EAP courses count toward UCLA GPA. Students cannot choose which UCEAP coursework is reported.",
+      "id": "uceap-direct-uc-credit-gpa",
+      "title": "UCEAP = direct UC credit; grades post to UCLA transcript and count in GPA"
+    },
+    {
+      "detail": "UCEAP converts host units regardless of term length. Minimums: quarter programs 12q/8s; semester programs 18q/12s. Common full-time semester 24q/16s (Lund 3-4 courses=24; NUS 4=24 max 30; UBC 4 min 24; Auckland 4=24). Courses vary (Carlos III 5q/3.3s; NTU 3 credits=4.5q). Use per-program Academics page.",
+      "id": "unit-conversion",
+      "title": "Unit conversion: 1 semester unit = 1.5 quarter units; full-time semester \u2248 24 quarter units"
+    },
+    {
+      "detail": "Degree-seeking UC student (or filing-fee/approved leave), good standing, maintain minimum GPA through program end. Examples: 2.75 Lund/Carlos III, 2.85 KAIST/Auckland/Tohoku, 3.0 Edinburgh/HKUST/UBC/NTU. Some require 1+ year UC coursework and Jr/Sr standing. Transfer GPAs not accepted where UC GPA required.",
+      "id": "eligibility-gpa",
+      "title": "Eligibility: enrolled, good standing; program GPA minimums commonly 2.5-3.0+"
+    },
+    {
+      "detail": "UCLA IEO: Summer 2027 opened Oct 29 2026; Fall/Year 2027-28 opened Nov 17 2026; Winter/Spring 2028 open Apr 15 2027. Deadlines vary (many Fall Nov-Feb; Spring roughly Jun-Aug prior year). Programs can fill before deadline. One application per term, multiple terms allowed, applying free.",
+      "id": "application-timing",
+      "title": "Application timing: ~9-12 months ahead; first-come, first-served"
+    },
+    {
+      "detail": "OASA: required courses/major electives expected letter-graded. UCEAP P/NP limits vary (commonly 1 course/semester at 4-course load, up to ~33% some programs); exceeding limit reverts all to letter grade. Take requirement-intended courses for a letter grade.",
+      "id": "letter-grade-requirement",
+      "title": "Letter grades required for major/minor credit; P/NP limited"
+    },
+    {
+      "detail": "UCEAP grades generally reported within 90 days of program end, only once whole cohort arrives; no early grades. OASA: auto-posted to DPR/DARS may take up to two months, then contact engineering evaluators via Message Center. Do not assume grades visible for graduation/prerequisite deadlines.",
+      "id": "late-grade-posting",
+      "title": "Grades post late: generally within 90 days; DARS up to ~2 months"
+    },
+    {
+      "detail": "Course not officially dropped by General Petition = F/NP/U. F also for host drop without UCEAP approval, missed exam, not-completed notations. W requires approved petition/withdrawal. Incomplete needs contract, converts to F if late. NR converts to F after 6 months. Retroactive petitions extenuating only, campus approval, 12-month limit.",
+      "id": "drop-withdrawal-f",
+      "title": "Unofficial drop/no-show = F; withdrawal requires petition"
+    },
+    {
+      "detail": "OASA cautions non-UC EAP coursework may not be transferable/applied to requirements; evaluate before taking, confirm units with Admissions/Registrar. Non-UC grades do not count in UCLA GPA. After 105 lower-division units, no unit credit for lower-division non-UC courses. Concurrent enrollment Fall/Winter/Spring prohibited. 5-course major cap applies to UC-EAP and non-UC EAP.",
+      "id": "non-uceap-transfer-credit",
+      "title": "Non-UCEAP abroad = transfer credit; may not transfer; no GPA impact"
+    },
+    {
+      "detail": "OASA (2005-06 and later): No more than 5 courses completed while on UC-EAP or non-UC EAP may be applied to major requirements (engineering, CS, technical electives from other departments). Course-count cap, not units; extra courses may count as GE/minor/elective units. Planner: enforce <=5 cumulative (verify no per-term reset).",
+      "id": "samueli-five-course-major-cap",
+      "title": "Samueli: max 5 abroad courses applied to major requirements"
+    },
+    {
+      "detail": "36 of last 48 BS units in residence at Samueli on campus; max 16 of the 36 from UCLA summer. Final-year semester abroad (~24 units) inside last 48 can break residency. Safest: go before final 48 begin or keep last ~3 quarters at UCLA. Seniors consult campus on exceptions.",
+      "id": "samueli-residency-36-of-48",
+      "title": "Samueli residency: 36 of last 48 units in residence at UCLA Samueli"
+    },
+    {
+      "detail": "UCLA Catalog 2026-27 Samueli Policies (search-indexed text; page body did not render on fetch): maximum 56 units of EAP credit toward degree including Intensive Language Program. Re-verify live catalog before hard-coding.",
+      "id": "eap-56-unit-max",
+      "title": "Catalog: max 56 EAP units toward Samueli degree",
+      "unverified": true
+    },
+    {
+      "detail": "16-unit UCLA-residence requirement appears in individual minors (e.g. Asian Languages). No campus-wide general rule verified in this pass; minors differ on unique/overlap rules. Treat as per-minor Catalog check, not universal constant.",
+      "id": "minor-residence-16",
+      "title": "Minor residence: 16 units at UCLA in some minors; verify per minor",
+      "unverified": true
+    },
+    {
+      "detail": "Get APF from EAP/IEO, research host courses with descriptions, review equivalents with Samueli counselor, submit evaluations and paperwork. One APF per department (major, minor, GE); attach syllabi; ask about unit caps. Departments have final authority; credit applied after grades transfer.",
+      "id": "academic-planning-form",
+      "title": "Academic Planning Form: one per department; planning step, not guarantee"
+    },
+    {
+      "detail": "Submit Course Evaluation Request with syllabus/outline before taking course. GE ~1 week, engineering at least 4 weeks, other departments ~3 weeks; max 4 courses at a time. Some tentative, final on post-course materials. No public prior-evaluation list. After return and DARS posting, contact evaluators via Message Center; submit materials before end of first UCLA term back.",
+      "id": "course-evaluation-process",
+      "title": "Samueli course evaluation: pre-approval before departure; >=4 weeks engineering"
+    },
+    {
+      "detail": "Samueli Major Academic Plan guidance (CSE, updated Aug 2019): major requirements/electives abroad yes, capstone/labs no; GE/Tech Breadth/Ethics more likely if category matches; abroad possible summer after first year through fall after senior year. Re-verify currency.",
+      "id": "capstone-labs-abroad",
+      "title": "Capstone and labs generally cannot be taken abroad",
+      "unverified": true
+    },
+    {
+      "detail": "Remain UC students, full-time, good standing (min 2.0 or host requirement). Failing unit requirements risks visa/status lapse, discipline, aid loss, P/NP loss. Duplicate coursework may be removed by Registrar.",
+      "id": "full-time-and-standing-abroad",
+      "title": "Full-time load and good standing required abroad"
+    }
+  ],
+  "sources": [
+    {
+      "label": "UCEAP Study Guide: Academic Information (2026-2027)",
+      "url": "https://uceap.universityofcalifornia.edu/uceap-study-guide/academic-information-0"
+    },
+    {
+      "label": "UCLA Samueli OASA: Summer Session and Transfer Course Equivalence (incl. Taking Courses Abroad, course evaluation, 5-course cap)",
+      "url": "https://www.seasoasa.ucla.edu/summer-session-and-transfer-course-equivalence/"
+    },
+    {
+      "label": "UCLA International Education Office: UCEAP Deadlines",
+      "url": "https://ieo.ucla.edu/uceap/deadlines/"
+    },
+    {
+      "label": "UCLA Catalog 2026-27: Samueli Policies and Regulations (search-indexed; page body did not render on fetch)",
+      "url": "https://catalog.registrar.ucla.edu/browse/College and Schools/HenrySamueliSchoolofEngineeringandAppliedScience/Policies-and-Regulations"
+    },
+    {
+      "label": "UCLA Financial Aid: Cost of Attendance 2026-27",
+      "url": "https://financialaid.ucla.edu/go/coa"
+    },
+    {
+      "label": "UCLA Dashew Center: Currently Enrolled F-1 Students",
+      "url": "https://internationalcenter.ucla.edu/f-1-students/currently-enrolled"
+    },
+    {
+      "label": "UCEAP: Lund University Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1133"
+    },
+    {
+      "label": "UCEAP: KAIST Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/42806"
+    },
+    {
+      "label": "UCEAP: National University of Singapore Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1141"
+    },
+    {
+      "label": "UCEAP: Carlos III University of Madrid Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1100"
+    },
+    {
+      "label": "UCEAP: Hong Kong University of Science and Technology Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1120"
+    },
+    {
+      "label": "UCEAP: University of British Columbia Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1165"
+    },
+    {
+      "label": "UCEAP: National Taiwan University Academics",
+      "url": "https://uceap.universityofcalifornia.edu/node/1140"
+    },
+    {
+      "label": "UCEAP: University of Auckland Academics",
+      "url": "https://uceap.universityofcalifornia.edu/programs/university-auckland/academics"
+    },
+    {
+      "label": "UCEAP: Engineering and Science (Tohoku) Academics",
+      "url": "https://uceap.universityofcalifornia.edu/programs/engineering-and-science/academics"
+    },
+    {
+      "label": "UCEAP: Engineering Research in San Sebastian Academics",
+      "url": "https://uceap.universityofcalifornia.edu/programs/engineering-research-in-san-sebastian/academics"
+    }
+  ],
+  "termTypes": [
+    {
+      "id": "fall-semester",
+      "name": "Fall Semester",
+      "notes": "Most common Samueli window (OASA: engineering students commonly go Fall or Summer). Full-time semester load is commonly 24 quarter / 16 semester UC units (e.g. Lund, NUS, UBC, Auckland); UCEAP minimum for semester-length programs is 18 quarter / 12 semester units. Unit conversion: 1 semester unit = 1.5 quarter units (3 semester = 4.5 quarter; 16 semester = 24 quarter). Caution: some fall semesters run into January (Lund warns fall-only students may need special arrangements to finish exams by late December), colliding with UCLA Winter start. Check exact program dates.",
+      "overlapsQuarters": [
+        "Fall"
+      ],
+      "typicalQuarterUnits": 24
+    },
+    {
+      "id": "spring-semester",
+      "name": "Spring Semester",
+      "notes": "A spring semester abroad (roughly Jan-May/Jun, varies; Southern-Hemisphere calendars differ) generally costs BOTH Winter and Spring quarters at UCLA while earning ~24 quarter units full-time (18 minimum). Key asymmetry vs fall: similar units, two UCLA quarters missed. Verify host dates per program.",
+      "overlapsQuarters": [
+        "Winter",
+        "Spring"
+      ],
+      "typicalQuarterUnits": 24
+    },
+    {
+      "id": "quarter",
+      "name": "Quarter (Fall / Winter / Spring Quarter programs)",
+      "notes": "Quarter-length programs align to a single UCLA quarter. UCEAP minimum 12 quarter / 8 semester units; typical loads at/above minimum vary by program. overlapsQuarters lists possible quarters; a given program occupies one.",
+      "overlapsQuarters": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "typicalQuarterUnits": 12
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "notes": "Summer programs (often 6-8 weeks, incl. engineering research) normally miss no regular quarter. Examples: Engineering Research in Madrid 9 quarter units; San Sebastian 10. With Fall, the window OASA says Samueli students commonly use.",
+      "overlapsQuarters": [],
+      "typicalQuarterUnits": 9
+    },
+    {
+      "id": "year",
+      "name": "Academic Year",
+      "notes": "Two semesters, ~2x24 quarter units full-time. Interacts strongly with 36-of-last-48 residency and the 56-unit EAP maximum. Rarely best for a tight Samueli plan.",
+      "overlapsQuarters": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "typicalQuarterUnits": 48
+    }
+  ],
+  "todos": [
+    "Verify 56-unit EAP max against current UCLA Catalog/UCEAP source.",
+    "Confirm 5-course abroad major cap is cumulative across terms and its exclusions (GE/TBA/ethics) with OASA; minor residence is per-minor (see minors.json rules), not campus-wide.",
+    "Refresh Major Academic Plan details (source Aug 2019).",
+    "Link out for per-program dates/deadlines/GPA/cost; re-check shortlist terms each cycle; do not scrape UCEAP.",
+    "Verify quarter/summer typical loads across more programs.",
+    "Confirm UCEAP nonresident tuition treatment on Cost tabs."
+  ]
+}

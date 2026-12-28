@@ -1,0 +1,2163 @@
+{
+  "catalogYear": "2026-2027",
+  "lastVerified": "2026-12-27",
+  "sources": [
+    {
+      "label": "Samueli OASA Petition Process (Double Major or Add a Minor)",
+      "url": "https://www.seasoasa.ucla.edu/petition-process/"
+    },
+    {
+      "label": "UCLA Registrar Notation of Minor on Diploma",
+      "url": "https://registrar.ucla.edu/registration-classes/graduation/final-degree-audit/notation-of-minor-on-diploma"
+    },
+    {
+      "label": "UCLA General Catalog 2026-27 Samueli Department Requirements (indexed text; JS page)",
+      "url": "https://catalog.registrar.ucla.edu/browse/College%20and%20Schools/HenrySamueliSchoolofEngineeringandAppliedScience/Department-Requirements"
+    },
+    {
+      "label": "Samueli OASA Bioinformatics Minor",
+      "url": "https://www.seasoasa.ucla.edu/bioinf/"
+    },
+    {
+      "label": "Samueli OASA Data Science Engineering Minor",
+      "url": "https://www.seasoasa.ucla.edu/datasci"
+    },
+    {
+      "label": "Samueli OASA Data Science Engineering worksheet (revised 01/26/2026)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/Data-Science-Engineering-worksheet.pdf"
+    },
+    {
+      "label": "Samueli OASA Environmental Engineering Minor",
+      "url": "https://www.seasoasa.ucla.edu/environmental-engineering/"
+    },
+    {
+      "label": "UCLA Statistics and Data Science Minor Contract v.2023002",
+      "url": "https://statistics.ucla.edu/wp-content/uploads/2023/05/Minor-Contract-v.2023002.pdf"
+    },
+    {
+      "label": "UCLA Anderson Entrepreneurship Minor Requirements",
+      "url": "https://www.anderson.ucla.edu/undergraduate-education/undergraduate-minor-in-entrepreneurship/requirements"
+    },
+    {
+      "label": "UCLA Anderson Apply to the Entrepreneurship Minor",
+      "url": "https://www.anderson.ucla.edu/undergraduate-education/undergraduate-minor-in-entrepreneurship/apply"
+    },
+    {
+      "label": "UCLA Anderson Accounting Minor Program Information and Requirements (Apr 11, 2025)",
+      "url": "https://anderson.ucla.edu/sites/default/files/document/2025-04/accounting_minor_info_sheet_apr_11_2025.pdf"
+    },
+    {
+      "label": "UCLA Anderson Accounting Minor Admission Requirements for UCLA Students",
+      "url": "https://www.anderson.ucla.edu/document/90750"
+    },
+    {
+      "label": "UCLA Luskin Minors (Public Affairs and Urban and Regional Studies)",
+      "url": "https://luskin.ucla.edu/undergraduate-program/academic-programs/minors"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (minor policies: Bioinformatics, Data Science Engineering, Environmental Engineering)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    }
+  ],
+  "generalRules": [
+    {
+      "id": "unique-units",
+      "title": "20 units unique to the minor",
+      "detail": "For minors, 20 units must be unique to the minor and may not apply toward any other major or minor (2025-2026 Samueli Announcement, Minors and Double Majors; repeated in Bioinformatics and Data Science Engineering minor policies). Wording varies by minor: Environmental Engineering specifies 20 upper-division units in addition to major/minor units, while the others state 20 units without the upper-division qualifier \u2014 so \"20 unique upper-division units\" is not a universal formulation. Per-minor rules are encoded in each minor's `rules` field."
+    },
+    {
+      "id": "residence-units",
+      "title": "Residence units vary by minor (16 units is not universal)",
+      "detail": "Environmental Engineering requires at least 16 units applied toward the minor taken in residence at UCLA (2025-2026 Samueli Announcement, Environmental Engineering Minor Policies). Accounting is stricter: all upper-division minor courses must be completed at UCLA. The Bioinformatics, Data Science Engineering, Statistics and Data Science, Entrepreneurship, Public Affairs, and Urban and Regional Studies pages checked state no separate 16-unit residence rule (transfer credit is generally subject to departmental approval). Do not apply a blanket 16-unit rule to every minor; see each minor's `rules.residenceUnits` (null = no unit-count residence rule stated)."
+    },
+    {
+      "id": "gpa-and-grading",
+      "title": "GPA minimum and letter grading",
+      "detail": "Typical floor is good academic standing / 2.0 overall GPA to enter and a 2.0 GPA in minor coursework, with all minor courses letter-graded and a minimum grade of C (C- for Bioinformatics) in each. Exceptions: Entrepreneurship requires 3.0 overall to apply and a 3.0 minor GPA; Data Science Engineering and Accounting require 3.0 cumulative GPA to apply; Statistics and Data Science requires a 2.5 prep-course GPA to declare."
+    },
+    {
+      "id": "samueli-add-minor-gate",
+      "title": "Samueli students adding any minor: 3.0 GPA and two-quarter deadline",
+      "detail": "Engineering students must have at least a 3.000 GPA, be in good academic standing with C or better in their most recent completed regular term, and submit the request to add a minor or double major no later than two quarters before their degree expected term (e.g. Spring 2027 candidates by Fall 2026). Approval is case-by-case and not guaranteed; a multiyear course plan is required."
+    },
+    {
+      "id": "samueli-minor-application",
+      "title": "Samueli minors application once per quarter",
+      "detail": "Requests to add Bioinformatics, Data Science Engineering, or Environmental Engineering are accepted once per quarter (effective Fall 2024) via the OASA minor application; incomplete applications are automatically denied. Engineering students adding a non-engineering minor use the OASA petition submission portal instead."
+    },
+    {
+      "id": "university-deadline",
+      "title": "University backstop deadline",
+      "detail": "A student must petition the department/office administering the minor; Engineering (and Arts and Architecture, Music, Nursing, TFT) students also need school approval. The last day to obtain required approval(s) is Friday of the second week of the degree-expected term; late entry may push the degree award to the following term. This is later than the Samueli two-quarter rule, which governs Samueli students in practice."
+    },
+    {
+      "id": "letters-science-150",
+      "title": "Letters and Science 150+ unit approval",
+      "detail": "Letters and Science students with 150 or more total units need College Academic Counseling approval before adding a minor (stated on the Bioinformatics worksheet; Luskin minors additionally require finishing within time-to-degree and the 216-unit maximum).",
+      "unverified": true
+    }
+  ],
+  "minors": [
+    {
+      "id": "bioinformatics",
+      "name": "Bioinformatics",
+      "department": "Computer Science, Henry Samueli School of Engineering and Applied Science",
+      "totalUnits": 35,
+      "gates": [
+        "Open to any UCLA undergraduate major; good academic standing (2.0 GPA or better).",
+        "Apply after completing at least 2 of the 4 lower-division requirement options with a grade of C or better (CS 32 or PIC 10C; LS 3 or 7A per OASA eligibility list; MATH 33A; MATH 61).",
+        "Complete at least one regular academic quarter (Fall/Winter/Spring, not Summer) at UCLA before applying.",
+        "Samueli minor application offered once per quarter (effective Fall 2024); incomplete applications are automatically denied.",
+        "Letters and Science students with 150+ total units need College Academic Counseling approval before applying.",
+        "All minor courses letter-graded (unless not offered on that basis); minimum C- in each and 2.0 overall minor GPA."
+      ],
+      "courses": [
+        {
+          "id": "CS 32",
+          "title": "Introduction to Computer Science II",
+          "units": 4
+        },
+        {
+          "id": "COMPTNG 10C",
+          "title": "Advanced Programming",
+          "units": 5
+        },
+        {
+          "id": "LIFESCI 7A",
+          "title": "Cell and Molecular Biology",
+          "units": 5
+        },
+        {
+          "id": "MATH 33A",
+          "title": "Linear Algebra and Applications",
+          "units": 4
+        },
+        {
+          "id": "MATH 61",
+          "title": "Introduction to Discrete Structures",
+          "units": 4
+        },
+        {
+          "id": "CS M184",
+          "title": "Introduction to Computational and Systems Biology",
+          "units": 2
+        },
+        {
+          "id": "CS 180",
+          "title": "Introduction to Algorithms and Complexity",
+          "units": 4
+        },
+        {
+          "id": "MATH 182",
+          "title": "Algorithms",
+          "units": 4
+        },
+        {
+          "id": "CS C121",
+          "title": "Probabilistic Models in Computational Genomics",
+          "units": 4
+        },
+        {
+          "id": "CS C122",
+          "title": "Algorithms in Computational Genomics",
+          "units": 4
+        },
+        {
+          "id": "CS C124",
+          "title": "Machine Learning Applications in Genetics",
+          "units": 4
+        },
+        {
+          "id": "CHEM C100",
+          "title": "Genomics and Computational Biology",
+          "units": 5
+        },
+        {
+          "id": "CHEM 153B",
+          "title": "Biochemistry: DNA, RNA, and Protein Synthesis",
+          "units": 4
+        },
+        {
+          "id": "C&EE 110",
+          "title": "Introduction to Probability and Statistics for Engineers",
+          "units": 4
+        },
+        {
+          "id": "CS 170A",
+          "title": "Mathematical Modeling and Methods for Computer Science",
+          "units": 4
+        },
+        {
+          "id": "CS CM186",
+          "title": "Computational Systems Biology: Modeling and Simulation of Biological Systems",
+          "units": 5
+        },
+        {
+          "id": "CS CM187",
+          "title": "Research Communication in Computational and Systems Biology",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "EE BIOL C135",
+          "title": "Population Genetics",
+          "units": 4
+        },
+        {
+          "id": "ECE 102",
+          "title": "Systems and Signals",
+          "units": 4
+        },
+        {
+          "id": "ECE 131A",
+          "title": "Probability and Statistics",
+          "units": 4
+        },
+        {
+          "id": "ECE 141",
+          "title": "Principles of Feedback Control",
+          "units": 4
+        },
+        {
+          "id": "HUM GEN C144",
+          "title": "Genomic Technology",
+          "units": 4
+        },
+        {
+          "id": "MATH 170A",
+          "title": "Probability Theory I",
+          "units": 4
+        },
+        {
+          "id": "MATH 170E",
+          "title": "Introduction to Probability and Statistics 1: Probability",
+          "units": 4
+        },
+        {
+          "id": "MIMG 132",
+          "title": "Cell Biology of Nucleus",
+          "units": 4
+        },
+        {
+          "id": "MCD BIO 144",
+          "title": "Molecular Biology of Cellular Processes",
+          "units": 5
+        },
+        {
+          "id": "MCD BIO 187AL",
+          "title": "Research Immersion Laboratory in Genomic Biology",
+          "units": 5
+        },
+        {
+          "id": "PHYSCI 125",
+          "title": "Molecular Systems Biology",
+          "units": 4
+        },
+        {
+          "id": "STATS 100A",
+          "title": "Introduction to Probability",
+          "units": 4
+        },
+        {
+          "id": "STATS 100B",
+          "title": "Introduction to Mathematical Statistics",
+          "units": 4
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-programming",
+          "name": "Lower Division: Programming (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "CS 32",
+            "COMPTNG 10C"
+          ],
+          "placeholderLabel": null,
+          "notes": "Lower division totals 17 units minimum (17-18 depending on CS 32 vs PIC 10C)."
+        },
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Required",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "LIFESCI 7A",
+            "MATH 33A",
+            "MATH 61"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-gateway",
+          "name": "Upper Division: Gateway Seminar",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": 2,
+          "courseIds": [
+            "CS M184"
+          ],
+          "placeholderLabel": null,
+          "notes": "Strongly encouraged as early as possible; worksheet notes it is offered once a year."
+        },
+        {
+          "id": "upper-algorithms",
+          "name": "Upper Division: Algorithms (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "CS 180",
+            "MATH 182"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-core",
+          "name": "Upper Division: Bioinformatics Core (choose two)",
+          "kind": "choose",
+          "chooseCount": 2,
+          "chooseUnits": 8,
+          "courseIds": [
+            "CS C121",
+            "CS C122",
+            "CS C124"
+          ],
+          "placeholderLabel": null,
+          "notes": "Taking all three is strongly recommended; the third may count as the elective."
+        },
+        {
+          "id": "upper-elective",
+          "name": "Upper Division: Elective (choose at least one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "CHEM C100",
+            "CHEM 153B",
+            "C&EE 110",
+            "CS 170A",
+            "CS CM186",
+            "CS CM187",
+            "EE BIOL C135",
+            "ECE 102",
+            "ECE 131A",
+            "ECE 141",
+            "HUM GEN C144",
+            "MATH 170A",
+            "MATH 170E",
+            "MIMG 132",
+            "MCD BIO 144",
+            "MCD BIO 187AL",
+            "PHYSCI 125",
+            "STATS 100A",
+            "STATS 100B",
+            "CS C121",
+            "CS C122",
+            "CS C124"
+          ],
+          "placeholderLabel": null,
+          "notes": "Upper division totals 18 units minimum. Elective may not also fulfill another requirement above. By petition, up to 8 units of CS 194/199 or BIOINF 194/199 may apply as elective credit (up to 4 units from the home department per OASA). If C&EE 110, ECE 131A, MATH 170A, MATH 170E, or STATS 100A is applied toward a major or another minor, no other course from that set may be applied toward this minor."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Samueli OASA Bioinformatics Minor",
+          "url": "https://www.seasoasa.ucla.edu/bioinf/"
+        },
+        {
+          "label": "Samueli OASA Bioinformatics worksheet (updated 11/06/24)",
+          "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/Bioinformatics-worksheet.pdf"
+        },
+        {
+          "label": "2024-2025 Computer Science Undergraduate Study (Bioinformatics and Data Science Engineering minors)",
+          "url": "https://www.seasoasa.ucla.edu/curric-24-25/44-compsci-ugstd-24.html"
+        }
+      ],
+      "notes": [
+        "totalUnits 35 is the sum of the stated minima (17 lower + 18 upper); actual total is 35-36+ depending on PIC 10C (5 units) and elective units.",
+        "20 units must be unique to the minor and not count toward any other major or minor. No separate 16-unit residence rule was stated on the OASA Bioinformatics page or worksheet.",
+        "OASA eligibility lists LS 3 or 7A, while the required lower-division list specifies LIFESCI 7A; LS 3 is not modeled as satisfying the required course."
+      ],
+      "todos": [
+        "Verify CS CM187 units (worksheet shows 2-4 units).",
+        "Verify whether MCD BIO 172 (on the 11/06/24 worksheet elective list, 5 units, seldom offered) remains an approved elective; it is absent from the 2024-2025 catalog elective list and is not modeled.",
+        "Confirm current course titles for CS C121/C122 (OASA page uses older titles: Introduction to Bioinformatics / Algorithms in Bioinformatics / Computational Genetics)."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "data-science-engineering",
+      "name": "Data Science Engineering",
+      "department": "Computer Science, Henry Samueli School of Engineering and Applied Science",
+      "totalUnits": 28,
+      "gates": [
+        "Open to any UCLA undergraduate major; minimum 3.000 cumulative UCLA GPA to apply.",
+        "Complete both lower-division requirements (CS 32 and MATH 33A) with B- or better; effective Winter 2024 the minimum grade must be earned on the first attempt (repeat grades not considered).",
+        "Complete at least one regular academic quarter (Fall/Winter/Spring, not Summer) at UCLA before applying.",
+        "Samueli minor application offered once per quarter (effective Fall 2024); incomplete applications are automatically denied. Last-year applicants may be denied if 4+ courses remain in their last two quarters.",
+        "Each minor course letter-graded, minimum C in each, 2.0 or better overall minor GPA."
+      ],
+      "courses": [
+        {
+          "id": "CS 32",
+          "title": "Introduction to Computer Science II",
+          "units": 4
+        },
+        {
+          "id": "MATH 33A",
+          "title": "Linear Algebra and Applications",
+          "units": 4
+        },
+        {
+          "id": "C&EE 110",
+          "title": "Introduction to Probability and Statistics for Engineers",
+          "units": 4
+        },
+        {
+          "id": "ECE 131A",
+          "title": "Probability and Statistics",
+          "units": 4
+        },
+        {
+          "id": "MATH 170A",
+          "title": "Probability Theory I",
+          "units": 4
+        },
+        {
+          "id": "MATH 170E",
+          "title": "Introduction to Probability and Statistics 1: Probability",
+          "units": 4
+        },
+        {
+          "id": "STATS 100A",
+          "title": "Introduction to Probability",
+          "units": 4
+        },
+        {
+          "id": "CS M148",
+          "title": "Introduction to Data Science",
+          "units": 4
+        },
+        {
+          "id": "CS 145",
+          "title": "Introduction to Data Mining",
+          "units": 4
+        },
+        {
+          "id": "CS M146",
+          "title": "Introduction to Machine Learning",
+          "units": 4
+        },
+        {
+          "id": "CS C121",
+          "title": "Probabilistic Models in Computational Genomics",
+          "units": 4
+        },
+        {
+          "id": "CS C122",
+          "title": "Algorithms in Computational Genomics",
+          "units": 4
+        },
+        {
+          "id": "CS C124",
+          "title": "Machine Learning Applications in Genetics",
+          "units": 4
+        },
+        {
+          "id": "CS 143",
+          "title": "Data Management Systems",
+          "units": 4
+        },
+        {
+          "id": "CS 161",
+          "title": "Fundamentals of Artificial Intelligence",
+          "units": 4
+        },
+        {
+          "id": "CS 162",
+          "title": "CS 162",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "CS 163",
+          "title": "CS 163",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "CS 180",
+          "title": "Introduction to Algorithms and Complexity",
+          "units": 4
+        },
+        {
+          "id": "CS M182",
+          "title": "Dynamic Biosystem Modeling and Simulation Methodology",
+          "units": 4
+        },
+        {
+          "id": "ECE 102",
+          "title": "Systems and Signals",
+          "units": 4
+        },
+        {
+          "id": "ECE 113",
+          "title": "Digital Signal Processing",
+          "units": 4
+        },
+        {
+          "id": "ECE 114",
+          "title": "Speech and Image Processing Systems Design",
+          "units": 4
+        },
+        {
+          "id": "ECE M119",
+          "title": "Fundamentals of Embedded Networked Systems",
+          "units": 4
+        },
+        {
+          "id": "ECE 133A",
+          "title": "Applied Numerical Computing",
+          "units": 4
+        },
+        {
+          "id": "ECE C143A",
+          "title": "ECE C143A",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECE C147A",
+          "title": "ECE C147A",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECE C147B",
+          "title": "ECE C147B",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECE 149",
+          "title": "ECE 149",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECE 183DA",
+          "title": "Design of Robotic Systems I",
+          "units": 4
+        },
+        {
+          "id": "ECE 183DB",
+          "title": "Design of Robotic Systems II",
+          "units": 4
+        },
+        {
+          "id": "MECH&AE C137",
+          "title": "Design and Analysis of Smart Grids",
+          "units": 4
+        },
+        {
+          "id": "MECH&AE 185",
+          "title": "Introduction to Radio Frequency Identification and Its Application in Manufacturing and Supply Chain",
+          "units": 4
+        },
+        {
+          "id": "STATS 100B",
+          "title": "Introduction to Mathematical Statistics",
+          "units": 4
+        },
+        {
+          "id": "MATH 170S",
+          "title": "MATH 170S",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 115",
+          "title": "Probabilistic Decision Making",
+          "units": 4
+        },
+        {
+          "id": "STATS 170",
+          "title": "Introduction to Time-Series Analysis",
+          "units": 4
+        },
+        {
+          "id": "STATS C180",
+          "title": "Introduction to Bayesian Statistics",
+          "units": 4
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Required (8 units)",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": 8,
+          "courseIds": [
+            "CS 32",
+            "MATH 33A"
+          ],
+          "placeholderLabel": null,
+          "notes": "CS 31 or equivalent is additionally needed as a requisite for CS 32 but is not a minor requirement."
+        },
+        {
+          "id": "upper-probability",
+          "name": "Upper Division: Probability (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "C&EE 110",
+            "ECE 131A",
+            "MATH 170A",
+            "MATH 170E",
+            "STATS 100A"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-data-science",
+          "name": "Upper Division: Data Science",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": 4,
+          "courseIds": [
+            "CS M148"
+          ],
+          "placeholderLabel": null,
+          "notes": "Cross-listed as EC ENGR M148; strongly recommended before CS M146/ECE M146."
+        },
+        {
+          "id": "upper-ml",
+          "name": "Upper Division: Data Mining or Machine Learning (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "CS 145",
+            "CS M146"
+          ],
+          "placeholderLabel": null,
+          "notes": "CS M146 is cross-listed as EC ENGR M146."
+        },
+        {
+          "id": "upper-electives",
+          "name": "Upper Division: Electives (choose two, 8 units)",
+          "kind": "choose",
+          "chooseCount": 2,
+          "chooseUnits": 8,
+          "courseIds": [
+            "CS C121",
+            "CS C122",
+            "CS C124",
+            "CS 143",
+            "CS 145",
+            "CS M146",
+            "CS 161",
+            "CS 162",
+            "CS 163",
+            "CS 180",
+            "CS M182",
+            "ECE 102",
+            "ECE 113",
+            "ECE 114",
+            "ECE M119",
+            "ECE 133A",
+            "ECE C143A",
+            "ECE C147A",
+            "ECE C147B",
+            "ECE 149",
+            "ECE 183DA",
+            "ECE 183DB",
+            "MECH&AE C137",
+            "MECH&AE 185",
+            "STATS 100B",
+            "MATH 170S",
+            "STATS 115",
+            "STATS 170",
+            "STATS C180"
+          ],
+          "placeholderLabel": null,
+          "notes": "Per 01/26/2026 worksheet. The CS 145 / CS M146 course not taken for the requirement above may count here; a course used for a required group may not also count as an elective. ECE 183DA and 183DB must both be taken together to satisfy all 8 elective units. Only one of STATS 100B / MATH 170S may satisfy an elective. CS 162, CS 163, ECE C143A, ECE C147B, ECE 149, and MATH 170S require a petition for approval. Variable-topics courses (e.g. 188) must be petitioned."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Samueli OASA Data Science Engineering Minor",
+          "url": "https://www.seasoasa.ucla.edu/datasci"
+        },
+        {
+          "label": "Samueli OASA Data Science Engineering worksheet (revised 01/26/2026)",
+          "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/Data-Science-Engineering-worksheet.pdf"
+        },
+        {
+          "label": "2024-2025 Computer Science Undergraduate Study (Bioinformatics and Data Science Engineering minors)",
+          "url": "https://www.seasoasa.ucla.edu/curric-24-25/44-compsci-ugstd-24.html"
+        },
+        {
+          "label": "UCLA General Catalog 2026 Data Science Engineering Minor (page returned no body text to fetcher 2026-12-27)",
+          "url": "https://catalog.registrar.ucla.edu/minor/2026/DATASCIENCEENGINEERINGMINOR"
+        }
+      ],
+      "notes": [
+        "totalUnits 28 = 8 lower + 12 upper-division required + 8 elective units.",
+        "At least 20 units must be unique to the minor and not apply toward any other major, minor, or specialization. No separate 16-unit residence rule was stated on the OASA page or worksheet; 2024-2025 catalog says transfer credit is subject to approval.",
+        "Elective list follows the 01/26/2026 worksheet, which adds CS 162, CS 163, ECE C143A, ECE C147A (formerly C147), ECE C147B, ECE 149, and MATH 170S relative to the 2024-2025 catalog list, and no longer lists CS M119 as a separate elective (ECE M119 remains)."
+      ],
+      "todos": [
+        "Verify titles and units for CS 162, CS 163, ECE C143A, ECE C147A, ECE C147B, ECE 149, and MATH 170S (flagged unverified).",
+        "Confirm whether CS M119 (in the 2024-2025 catalog elective list, absent from the 2026 worksheet) is still an approved elective via ECE M119 cross-listing."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "environmental-engineering",
+      "name": "Environmental Engineering",
+      "department": "Civil and Environmental Engineering, Henry Samueli School of Engineering and Applied Science",
+      "totalUnits": 28,
+      "gates": [
+        "Good academic standing (2.0 GPA or higher) to enter.",
+        "Samueli minor application offered once per quarter (effective Fall 2024); incomplete applications are automatically denied.",
+        "Each minor course letter-graded, minimum C (2.0) in each, 2.0 or better overall minor GPA."
+      ],
+      "courses": [
+        {
+          "id": "MATH 3C",
+          "title": "Ordinary Differential Equations with Linear Algebra for Life Sciences Students",
+          "units": 4
+        },
+        {
+          "id": "MATH 32A",
+          "title": "Calculus of Several Variables",
+          "units": 4
+        },
+        {
+          "id": "C&EE 153",
+          "title": "Introduction to Environmental Engineering Science",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 110",
+          "title": "Introduction to Probability and Statistics for Engineers",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 150",
+          "title": "Introduction to Hydrology",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 151",
+          "title": "Introduction to Water Resources Engineering",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 152",
+          "title": "Hydraulic and Hydrologic Design",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 154",
+          "title": "Chemical Fate and Transport in Aquatic Environments",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 155",
+          "title": "Unit Operations and Processes for Water and Wastewater Treatment",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 156A",
+          "title": "Environmental Chemistry Laboratory",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 156B",
+          "title": "Environmental Engineering Unit Operations and Processes Laboratory",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 157A",
+          "title": "Hydrologic Modeling",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 157B",
+          "title": "Design of Water Treatment Plants",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 157C",
+          "title": "Design of Wastewater Treatment Plants",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 157L",
+          "title": "Hydrologic Analysis",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE C159",
+          "title": "Green Infrastructure",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 163",
+          "title": "C&EE 163",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 164",
+          "title": "Sustainable Waste Management",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE M165",
+          "title": "Environmental Nanotechnology: Implications and Applications",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE M166",
+          "title": "Environmental Microbiology",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "CH ENGR 102A",
+          "title": "Thermodynamics I",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MECH&AE 103",
+          "title": "Elementary Fluid Mechanics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "C&EE 107",
+          "title": "Environmental Fluid Mechanics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MECH&AE 105A",
+          "title": "Introduction to Engineering Thermodynamics",
+          "units": null,
+          "unverified": true
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Required (choose one, 4 units)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "MATH 3C",
+            "MATH 32A"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-required",
+          "name": "Upper Division: Required",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "C&EE 153"
+          ],
+          "placeholderLabel": null,
+          "notes": "Part of the 24-unit-minimum upper-division requirement (six upper-division courses total)."
+        },
+        {
+          "id": "upper-electives",
+          "name": "Upper Division: Electives (choose five)",
+          "kind": "choose",
+          "chooseCount": 5,
+          "chooseUnits": null,
+          "courseIds": [
+            "C&EE 110",
+            "C&EE 150",
+            "C&EE 151",
+            "C&EE 152",
+            "C&EE 154",
+            "C&EE 155",
+            "C&EE 156A",
+            "C&EE 156B",
+            "C&EE 157A",
+            "C&EE 157B",
+            "C&EE 157C",
+            "C&EE 157L",
+            "C&EE C159",
+            "C&EE 163",
+            "C&EE 164",
+            "C&EE M165",
+            "C&EE M166",
+            "CH ENGR 102A",
+            "MECH&AE 103",
+            "C&EE 107",
+            "MECH&AE 105A"
+          ],
+          "placeholderLabel": null,
+          "notes": "Per current OASA page. Credit for both MECH&AE 103 and C&EE 107 will not be granted (C&EE 107 by petition only); credit for both MECH&AE 105A and CH ENGR 102A will not be granted. Petitions to use courses not on the approved list are rarely approved."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Samueli OASA Environmental Engineering Minor",
+          "url": "https://www.seasoasa.ucla.edu/environmental-engineering/"
+        },
+        {
+          "label": "2024-2025 Civil and Environmental Engineering Undergraduate Study",
+          "url": "https://www.seasoasa.ucla.edu/curric-24-25/37-civenvi-ugstd-24.html"
+        }
+      ],
+      "notes": [
+        "totalUnits 28 = 4 lower + 24 upper-division minimum.",
+        "A minimum of 20 upper-division units applied toward the minor must be in addition to units applied toward a major or another minor, and at least 16 units applied toward the minor must be taken in residence at UCLA. Transfer credit is subject to departmental approval.",
+        "Individual upper-division course units are not stated on the OASA page and are left null/unverified rather than assumed to be 4 each (laboratory courses may differ)."
+      ],
+      "todos": [
+        "Verify individual units for C&EE 153 and each elective, especially laboratory courses C&EE 156A, 156B, and 157L.",
+        "Verify title/units for C&EE 163 and whether C&EE 164 is the same course listed as C&EE C164 (Sustainable Waste Management) in the 2024-2025 catalog; the current OASA list includes 163 and 164, the 2024-2025 list includes C164 and not 163."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": true,
+        "residenceUnits": 16
+      }
+    },
+    {
+      "id": "statistics-and-data-science",
+      "name": "Statistics and Data Science",
+      "department": "Statistics and Data Science, UCLA College of Letters and Science",
+      "totalUnits": null,
+      "gates": [
+        "Declare after completing the 3 preparatory courses with C or better in each and a 2.5 GPA or above across prep courses.",
+        "All courses (including prerequisites/prep) letter-graded; upper-division courses taken for 4 units or more; maintain 2.0 GPA or higher in upper-division minor courses.",
+        "Repetition of more than two prep courses, or any course more than once, results in automatic dismissal from the minor (per minor contract)."
+      ],
+      "courses": [
+        {
+          "id": "STATS 10",
+          "title": "Introduction to Statistical Reasoning",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 12",
+          "title": "Introduction to Statistical Methods for Geography or Environmental Sciences",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 13",
+          "title": "Introduction to Statistical Methods for Life or Health Sciences",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECON 41",
+          "title": "Probability and Statistics for Economists",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PSYCH 100A",
+          "title": "Psychological Statistics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 20",
+          "title": "Introduction to Statistical Programming with R",
+          "units": 4
+        },
+        {
+          "id": "MATH 33A",
+          "title": "Linear Algebra and Applications",
+          "units": 4
+        },
+        {
+          "id": "STATS 100A",
+          "title": "Introduction to Probability",
+          "units": 4
+        },
+        {
+          "id": "STATS 100B",
+          "title": "Introduction to Mathematical Statistics",
+          "units": 4
+        },
+        {
+          "id": "STATS 100C",
+          "title": "Linear Models",
+          "units": 4
+        },
+        {
+          "id": "STATS 101A",
+          "title": "Introduction to Data Analysis and Regression",
+          "units": 4
+        },
+        {
+          "id": "STATS 101B",
+          "title": "Introduction to Design and Analysis of Experiment",
+          "units": 4
+        },
+        {
+          "id": "STATS 101C",
+          "title": "Introduction to Statistical Models and Data Mining",
+          "units": 4
+        },
+        {
+          "id": "STATS 102A",
+          "title": "Introduction to Computational Statistics",
+          "units": 4
+        },
+        {
+          "id": "STATS 102B",
+          "title": "Introduction to Computation and Optimization for Statistics",
+          "units": 4
+        },
+        {
+          "id": "STATS 102C",
+          "title": "Introduction to Monte Carlo Methods",
+          "units": 4
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "prep-intro",
+          "name": "Preparatory: Introductory Statistics (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "STATS 10",
+            "STATS 12",
+            "STATS 13",
+            "ECON 41",
+            "PSYCH 100A"
+          ],
+          "placeholderLabel": null,
+          "notes": "An AP Statistics exam score of 4+ is also accepted per the minor contract."
+        },
+        {
+          "id": "prep-required",
+          "name": "Preparatory: Required",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "STATS 20",
+            "MATH 33A"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-option-1",
+          "name": "Upper Division Option 1: 100 series plus 101 or 102 series (choose six)",
+          "kind": "choose",
+          "chooseCount": 6,
+          "chooseUnits": 24,
+          "courseIds": [
+            "STATS 100A",
+            "STATS 100B",
+            "STATS 100C",
+            "STATS 101A",
+            "STATS 101B",
+            "STATS 101C",
+            "STATS 102A",
+            "STATS 102B",
+            "STATS 102C"
+          ],
+          "placeholderLabel": null,
+          "notes": "Choose ONE of Option 1 or Option 2. Option 1 is exactly STATS 100A+100B+100C plus either 101A+101B+101C or 102A+102B+102C; this single choose group cannot enforce the series structure. MATH 170A, MATH 170E, ECE 131A, or C&EE 110 may substitute for STATS 100A; MATH 170S may substitute for STATS 100B."
+        },
+        {
+          "id": "upper-option-2",
+          "name": "Upper Division Option 2: 100AB + 101AB + 102A + 102B/C (choose six)",
+          "kind": "choose",
+          "chooseCount": 6,
+          "chooseUnits": 24,
+          "courseIds": [
+            "STATS 100A",
+            "STATS 100B",
+            "STATS 101A",
+            "STATS 101B",
+            "STATS 102A",
+            "STATS 102B",
+            "STATS 102C"
+          ],
+          "placeholderLabel": null,
+          "notes": "Alternative to Option 1: exactly STATS 100A, 100B, 101A, 101B, 102A, and one of 102B/102C. Do not complete both option groups."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UCLA Statistics and Data Science Minor Contract v.2023002",
+          "url": "https://statistics.ucla.edu/wp-content/uploads/2023/05/Minor-Contract-v.2023002.pdf"
+        },
+        {
+          "label": "UCLA General Catalog 2026 Statistics and Data Science Minor (page returned no body text to fetcher 2026-12-27)",
+          "url": "https://catalog.registrar.ucla.edu/minor/2026/STATISTICSANDDATASCIENCEMINOR"
+        }
+      ],
+      "notes": [
+        "A minimum of 20 units must be kept within the minor and cannot overlap with other major or minor programs. No separate residence-unit rule was stated on the minor contract.",
+        "totalUnits is null: the minor contract states 3 prep courses plus 6 upper-division courses (4+ units each) but no total; prep-course units were not all verified from an official source."
+      ],
+      "todos": [
+        "Verify total units and prep-course units (STATS 10/12/13, ECON 41, PSYCH 100A) from the current catalog; the 2026 catalog minor page returned no body text to the fetcher.",
+        "Verify whether STATS 15 is now an accepted introductory course (it appears on the Social Data Science minor contract, not on this minor's 2023 contract).",
+        "Planner limitation: Option 1/Option 2 series structure needs custom validation beyond choose-N groups."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "entrepreneurship",
+      "name": "Entrepreneurship",
+      "department": "Entrepreneurship, UCLA Anderson School of Management",
+      "totalUnits": null,
+      "gates": [
+        "Competitive application: minimum overall UCLA GPA of 3.0 or better.",
+        "At least 3 upper-division UCLA courses completed or currently enrolled, in any discipline, taken for a letter grade (this is also the transfer-student eligibility rule).",
+        "Application requires a one-page resume, LinkedIn profile PDF, and a tentative course plan to graduate; quarterly deadlines fall in Week 7, decisions by end of Week 5 of the following quarter. A second application is permitted in the quarter after a denial if time remains to finish.",
+        "All minor courses letter-graded with an overall minor GPA of 3.0 or better (higher than the usual 2.0)."
+      ],
+      "courses": [
+        {
+          "id": "COMM 1",
+          "title": "Principles of Oral Communication",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 159",
+          "title": "Foundations of Business and Entrepreneurship",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 160",
+          "title": "Entrepreneurship and Venture Initiation",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 161",
+          "title": "Business Plan Development",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 169",
+          "title": "Entrepreneurial Leadership and Practical Experience",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 162",
+          "title": "Entrepreneurship and Technology Commercialization",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 163",
+          "title": "Entrepreneurship and New Product Development",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 164",
+          "title": "Entrepreneurial Finance and Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 165",
+          "title": "Marketing Principles for Entrepreneurs",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 167",
+          "title": "Social Entrepreneurship",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 168",
+          "title": "Personal Financial Health: Theory and Practice",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "COMM 109",
+          "title": "Entrepreneurial Communication",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "COMM M117",
+          "title": "Negotiation",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "COMM 148",
+          "title": "Marketing Communications",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "COMM 156",
+          "title": "Social Networking",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "DANCE C184",
+          "title": "Production Arts Seminar",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "DGT HUM 101",
+          "title": "Introduction to Digital Humanities",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "DGT HUM 150",
+          "title": "Advanced Topics in Digital Humanities",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECON 106E",
+          "title": "Economics of Entrepreneurship",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECON 173AX",
+          "title": "ECON 173AX",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECON 173BX",
+          "title": "ECON 173BX",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ENVIRON 163",
+          "title": "Business and Natural Environment",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "SOCIOL 172",
+          "title": "Entrepreneurship",
+          "units": null,
+          "unverified": true
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Required (COMM 1 or any Writing II course)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "COMM 1"
+          ],
+          "placeholderLabel": "COMM 1 or any Writing II course",
+          "notes": "Lower-division requirement confirmed on the Anderson MGMT 169 capstone application form; unit value (4 or 5) not verified from an opened official page."
+        },
+        {
+          "id": "upper-required",
+          "name": "Upper Division: Required Management Courses",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "MGMT 159",
+            "MGMT 160",
+            "MGMT 161",
+            "MGMT 169"
+          ],
+          "placeholderLabel": null,
+          "notes": "MGMT 169 is the capstone (internship/startup experience) and is offered Winter and Spring only."
+        },
+        {
+          "id": "upper-mgmt-electives",
+          "name": "Upper Division: Management Electives (choose at least two)",
+          "kind": "choose",
+          "chooseCount": 2,
+          "chooseUnits": null,
+          "courseIds": [
+            "MGMT 162",
+            "MGMT 163",
+            "MGMT 164",
+            "MGMT 165",
+            "MGMT 167",
+            "MGMT 168"
+          ],
+          "placeholderLabel": null,
+          "notes": "MGMT 163 was listed as not currently offered on the Anderson apply page."
+        },
+        {
+          "id": "upper-free-elective",
+          "name": "Upper Division: Free Elective (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "COMM 109",
+            "COMM M117",
+            "COMM 148",
+            "COMM 156",
+            "DANCE C184",
+            "DGT HUM 101",
+            "DGT HUM 150",
+            "ECON 106E",
+            "ECON 173AX",
+            "ECON 173BX",
+            "ENVIRON 163",
+            "SOCIOL 172",
+            "MGMT 162",
+            "MGMT 163",
+            "MGMT 164",
+            "MGMT 165",
+            "MGMT 167",
+            "MGMT 168"
+          ],
+          "placeholderLabel": null,
+          "notes": "A Management elective beyond the two required may also serve as the free elective. Other courses require approval; study-abroad courses may satisfy the free elective with prior approval. ECON 173AX and 173BX are listed together on the Anderson page and may need to be taken as a pair."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UCLA Anderson Entrepreneurship Minor Requirements",
+          "url": "https://www.anderson.ucla.edu/undergraduate-education/undergraduate-minor-in-entrepreneurship/requirements"
+        },
+        {
+          "label": "UCLA Anderson Apply to the Entrepreneurship Minor",
+          "url": "https://www.anderson.ucla.edu/undergraduate-education/undergraduate-minor-in-entrepreneurship/apply"
+        }
+      ],
+      "notes": [
+        "A minimum of 20 units applied toward the minor must be in addition to units applied toward a major or another minor. No separate residence-unit rule was stated on the Anderson requirements page.",
+        "totalUnits is null: Anderson pages opened state the course structure (1 lower-division + 4 required + 2 Management electives + 1 free elective) but not a unit total or per-course units."
+      ],
+      "todos": [
+        "Verify total units and per-course units (including MGMT 169 capstone units and COMM 1 vs Writing II units) from the current catalog.",
+        "Verify title/units for ECON 173AX/173BX and whether both must be taken for one free-elective slot."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "accounting",
+      "name": "Accounting",
+      "department": "Accounting, UCLA Anderson School of Management",
+      "totalUnits": 34,
+      "gates": [
+        "Competitive admission decided by the Anderson Accounting Area; applications in Fall, Winter, and Spring with strict deadlines.",
+        "Complete 90 units of study prior to entry (nontransfer) or be an accepted UCLA transfer student; minimum cumulative UCLA GPA of 3.0 or better.",
+        "Grades of B or better in MGMT 1A and 1B (or equivalents); students who did not achieve this must take MGMT 120A and MGMT 122 and earn B or better in each before admission.",
+        "Each minor course letter-graded with C or better; the required lower-division course and MGMT 1A/1B must be completed with B or better. Only one lower-division (or MGMT 1A/1B) repeat and one upper-division repeat allowed."
+      ],
+      "courses": [
+        {
+          "id": "MATH 3B",
+          "title": "Calculus for Life Sciences Students",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MATH 31B",
+          "title": "Integration and Infinite Series",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ECON 41",
+          "title": "Probability and Statistics for Economists",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "ENGR 116",
+          "title": "Statistics for Management Decisions",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "LIFESCI 30A",
+          "title": "Mathematics for Life Scientists",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "LIFESCI 30B",
+          "title": "Mathematics for Life Scientists",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "POL SCI 6",
+          "title": "Introduction to Data Analysis",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PSYCH 100A",
+          "title": "Psychological Statistics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 40",
+          "title": "Microeconomics for Public Affairs",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 60",
+          "title": "Using Data to Learn About Society: Introduction to Empirical Research and Statistics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 10",
+          "title": "Introduction to Statistical Reasoning",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 12",
+          "title": "Introduction to Statistical Methods for Geography or Environmental Sciences",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 13",
+          "title": "Introduction to Statistical Methods for Life or Health Sciences",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "STATS 15",
+          "title": "Introduction to Data Science",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 1A",
+          "title": "Principles of Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 1B",
+          "title": "Principles of Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 120A",
+          "title": "Intermediate Financial Accounting I",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 120B",
+          "title": "Intermediate Financial Accounting II",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 195",
+          "title": "Community or Corporate Internships in Management",
+          "units": 2
+        },
+        {
+          "id": "MGMT 105",
+          "title": "International Business",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 108",
+          "title": "Business Law",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 109",
+          "title": "International Business Law",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 121",
+          "title": "Ethical Leadership in Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 122",
+          "title": "Management Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 123",
+          "title": "Auditing",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 124",
+          "title": "Advanced Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 125",
+          "title": "Audit and Fraud Examination",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 126",
+          "title": "Financial Statement Analysis",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 127A",
+          "title": "Tax Principles and Policy",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 127B",
+          "title": "Corporate and Partnership Taxation",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 128",
+          "title": "Special Topics in Accounting",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 130A",
+          "title": "Basic Managerial Finance",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 142A",
+          "title": "Analytics in Accounting I",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 142B",
+          "title": "Analytics in Accounting II",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "MGMT 142C",
+          "title": "Analytics in Accounting III",
+          "units": null,
+          "unverified": true
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Mathematics or Statistics (choose one, 4 units)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "MATH 3B",
+            "MATH 31B",
+            "ECON 41",
+            "ENGR 116",
+            "LIFESCI 30A",
+            "LIFESCI 30B",
+            "POL SCI 6",
+            "PSYCH 100A",
+            "PUB AFF 40",
+            "PUB AFF 60",
+            "STATS 10",
+            "STATS 12",
+            "STATS 13",
+            "STATS 15"
+          ],
+          "placeholderLabel": null,
+          "notes": "Or an equivalent transferable course, or AP Statistics score of 4 or 5. MGMT 1A/1B are admission gates (see gates), not counted in the 34 units on the 2025 info sheet."
+        },
+        {
+          "id": "upper-core-required",
+          "name": "Upper Division: Core Required",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "MGMT 120A",
+            "MGMT 120B"
+          ],
+          "placeholderLabel": null,
+          "notes": "Part of the 18-unit upper-division core (four courses)."
+        },
+        {
+          "id": "upper-core-mgmt-audit",
+          "name": "Upper Division: Core (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "MGMT 122",
+            "MGMT 123"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-core-tax",
+          "name": "Upper Division: Core Tax (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "MGMT 127A",
+            "MGMT 127B"
+          ],
+          "placeholderLabel": null
+        },
+        {
+          "id": "upper-electives",
+          "name": "Upper Division: Electives (choose three, 12 units minimum)",
+          "kind": "choose",
+          "chooseCount": 3,
+          "chooseUnits": 12,
+          "courseIds": [
+            "MGMT 105",
+            "MGMT 108",
+            "MGMT 109",
+            "MGMT 121",
+            "MGMT 122",
+            "MGMT 123",
+            "MGMT 124",
+            "MGMT 125",
+            "MGMT 126",
+            "MGMT 127A",
+            "MGMT 127B",
+            "MGMT 128",
+            "MGMT 130A",
+            "MGMT 142A",
+            "MGMT 142B",
+            "MGMT 142C"
+          ],
+          "placeholderLabel": null,
+          "notes": "A core course not used above (e.g. MGMT 122/123, 127A/127B) may count as an elective."
+        },
+        {
+          "id": "optional-capstone",
+          "name": "Optional Capstone (2 units)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 2,
+          "courseIds": [
+            "MGMT 195"
+          ],
+          "placeholderLabel": null,
+          "notes": "Optional accounting-related internship credit; not included in the 34-unit total. Planner must treat this group as optional."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UCLA Anderson Accounting Minor Program Information and Requirements (Apr 11, 2025)",
+          "url": "https://anderson.ucla.edu/sites/default/files/document/2025-04/accounting_minor_info_sheet_apr_11_2025.pdf"
+        },
+        {
+          "label": "UCLA Anderson Accounting Minor Admission Requirements for UCLA Students",
+          "url": "https://www.anderson.ucla.edu/document/90750"
+        }
+      ],
+      "notes": [
+        "totalUnits 34 per the Apr 2025 Anderson info sheet (4 lower + 18 core + 12 electives), plus an optional 2-unit capstone.",
+        "All upper-division courses for the minor must be completed at UCLA (no transferable credit, no substitutions) \u2014 stricter than a 16-unit residence rule. A minimum of 20 units must be in addition to units applied toward a major or another minor.",
+        "Per-course units are left null/unverified: the info sheet states group totals (18 core / 12 elective) but not individual units, and some electives (e.g. MGMT 142A-C) may not be 4 units.",
+        "Residence: Accounting requires all upper-division minor courses at UCLA (stricter than a 16-unit rule); rules.residenceUnits is null because the rule is not a unit count \u2014 planner must not apply a blanket 16-unit residence check to this minor."
+      ],
+      "todos": [
+        "Reconcile with the General Catalog: older catalog text lists 31 units of required pre-admission courses (ECON 1, ECON 2, statistics, MGMT 1A/1B, MATH 3A/31A and 3B/31B/31E, Writing II, Interviewing Workshop) and a 3.0 pre-admission course GPA, while the 2025 info sheet counts only one 4-unit lower-division course in the 34 units and the current admission page mentions Writing II only as strongly recommended. Verify which pre-admission courses are still required vs merely requisites.",
+        "Verify per-course units for MGMT 120A/120B and electives from the current catalog."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "public-affairs",
+      "name": "Public Affairs",
+      "department": "Meyer and Renee Luskin School of Public Affairs",
+      "totalUnits": null,
+      "gates": [
+        "Good academic standing with overall GPA of 2.0 or better, and PUB AFF 10 completed with B or better, to declare.",
+        "Must be able to complete all degree requirements including the minor within time-to-degree and the 216-unit maximum.",
+        "Public Affairs majors cannot pursue the Public Affairs or Urban and Regional Studies minor (effective Fall 2020). Professional-school (e.g. Samueli) students must consult their school counselor about eligibility/petition process.",
+        "Each minor course letter-graded; overall minor GPA of 2.0 or better."
+      ],
+      "courses": [
+        {
+          "id": "PUB AFF 10",
+          "title": "Social Problems and Social Change",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 40",
+          "title": "Microeconomics for Public Affairs",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 60",
+          "title": "Using Data to Learn About Society: Introduction to Empirical Research and Statistics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M109",
+          "title": "Introduction to Cities and Planning",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 110",
+          "title": "The Urban Revolution: Space and Society in a Global Context",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 111",
+          "title": "Microeconomics: Addressing Market Failures and Inequality",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 112",
+          "title": "Social Movements",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 113",
+          "title": "Policy Analysis: Approaches to Addressing Social Problems",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 114",
+          "title": "People, Organizations, and Systems",
+          "units": 4
+        },
+        {
+          "id": "PUB AFF 115",
+          "title": "Using Quantitative Methods to Understand Social Problems and their Potential Solutions",
+          "units": 5
+        },
+        {
+          "id": "PUB AFF 116",
+          "title": "Using Qualitative Methods to Understand Social Problems and their Potential Solutions",
+          "units": 5
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "lower-required",
+          "name": "Lower Division: Required Core",
+          "kind": "required",
+          "chooseCount": null,
+          "chooseUnits": null,
+          "courseIds": [
+            "PUB AFF 10"
+          ],
+          "placeholderLabel": null,
+          "notes": "Complete with B or better."
+        },
+        {
+          "id": "lower-choose",
+          "name": "Lower Division: Microeconomics or Statistics (choose one)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": null,
+          "courseIds": [
+            "PUB AFF 40",
+            "PUB AFF 60"
+          ],
+          "placeholderLabel": null,
+          "notes": "Substitutions not approved. PUB AFF 60 is not open for credit to students with ECON 41, POL SCI 6, or STATS 10/12/13/15 credit; students with both economics and statistics equivalents may petition to use an additional upper-division elective instead."
+        },
+        {
+          "id": "upper-theory-methods",
+          "name": "Upper Division: Theory/Methods (Plan I: choose two; Plan II: choose three)",
+          "kind": "choose",
+          "chooseCount": 2,
+          "chooseUnits": null,
+          "courseIds": [
+            "PUB AFF M109",
+            "PUB AFF 110",
+            "PUB AFF 111",
+            "PUB AFF 112",
+            "PUB AFF 113",
+            "PUB AFF 114",
+            "PUB AFF 115",
+            "PUB AFF 116"
+          ],
+          "placeholderLabel": null,
+          "notes": "Five upper-division courses total: Plan I = 2 theory/methods + 3 electives; Plan II = 3 theory/methods + 2 electives. This group models Plan I; adjust counts for Plan II. First six are theory courses (4 units), PUB AFF 115/116 are methods courses (5 units)."
+        },
+        {
+          "id": "upper-electives",
+          "name": "Upper Division: Luskin Electives (Plan I: choose three; Plan II: choose two)",
+          "kind": "choose",
+          "chooseCount": 3,
+          "chooseUnits": null,
+          "courseIds": [],
+          "placeholderLabel": "Upper-division Luskin course (PUB AFF / PUB PLC / SOC WLF / URBN PL 100-199)",
+          "notes": "Electives vary year to year. By petition only, one outside (non-Luskin) course may be used. Fieldwork/internship courses such as SOC WLF 130A/130B may not be applied."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UCLA Luskin Minors (Public Affairs and Urban and Regional Studies)",
+          "url": "https://luskin.ucla.edu/undergraduate-program/academic-programs/minors"
+        }
+      ],
+      "notes": [
+        "7 courses total (2 lower + 5 upper) per Luskin requirements effective Winter 2019. totalUnits is null because lower-division and elective unit values were not stated on the Luskin page.",
+        "A minimum of 20 units applied toward the minor must be in addition to units applied toward a major or another minor. No separate residence-unit rule was stated on the Luskin page."
+      ],
+      "todos": [
+        "Verify units for PUB AFF 10, 40, and 60 and the resulting total units from the current catalog.",
+        "Planner limitation: Plan I vs Plan II counts need a plan toggle."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    },
+    {
+      "id": "urban-and-regional-studies",
+      "name": "Urban and Regional Studies",
+      "department": "Meyer and Renee Luskin School of Public Affairs (Urban Planning / Public Affairs)",
+      "totalUnits": 28,
+      "gates": [
+        "Good academic standing with overall GPA of 2.0 or better; completed 90 or more units; and URBN PL M120/PUB AFF M109 or URBN PL M121/PUB AFF M150 completed with C or better, to declare.",
+        "Must be able to complete all degree requirements including the minor within time-to-degree and the 216-unit maximum.",
+        "Public Affairs majors cannot pursue this minor (effective Fall 2020). Professional-school (e.g. Samueli) students must consult their school counselor about eligibility/petition process.",
+        "Each minor course letter-graded; overall minor GPA of 2.0 or better."
+      ],
+      "courses": [
+        {
+          "id": "URBN PL M120",
+          "title": "Introduction to Cities and Planning",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL 121",
+          "title": "Urban Policy and Planning",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL 141",
+          "title": "Planning with Minority Communities",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL M150",
+          "title": "Transportation Geography",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL M165",
+          "title": "Environmentalism: Past, Present, and Future",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 110",
+          "title": "Urban Revolution: Space and Society in a Global Context",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 120",
+          "title": "Urban Poverty and Policy",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 121",
+          "title": "Race, Class, Gender, and Spatial Inequality",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 140",
+          "title": "Race, Rights, and Citizenship",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M142",
+          "title": "Latino Social Policy",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 148",
+          "title": "US Housing Policy",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 149",
+          "title": "International Housing Policy",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M153",
+          "title": "Parking",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 154",
+          "title": "Green Transportation",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M157",
+          "title": "Built Environment and Health",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 158XP",
+          "title": "Trees in City",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M159",
+          "title": "Politics of Water in Global Cities",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M160",
+          "title": "Urban Sustainability",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF M161",
+          "title": "Environmental Justice",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 162",
+          "title": "U.S. Environmental Politics",
+          "units": null,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL 185SL",
+          "title": "URBN PL 185SL",
+          "units": 4,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL 195",
+          "title": "URBN PL 195",
+          "units": 4,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 195",
+          "title": "PUB AFF 195",
+          "units": 4,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 195CE",
+          "title": "PUB AFF 195CE",
+          "units": 4,
+          "unverified": true
+        },
+        {
+          "id": "URBN PL 199",
+          "title": "URBN PL 199",
+          "units": 4,
+          "unverified": true
+        },
+        {
+          "id": "PUB AFF 199",
+          "title": "PUB AFF 199",
+          "units": 4,
+          "unverified": true
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "core-required",
+          "name": "Required Core (choose one, 4 units)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "URBN PL M120",
+            "URBN PL 121"
+          ],
+          "placeholderLabel": null,
+          "notes": "URBN PL M120 is cross-listed as PUB AFF M109. Eligibility text still references URBN PL M121/PUB AFF M150 as the alternative; the requirements list gives URBN PL 121 (formerly M121/M150). Complete with C or better."
+        },
+        {
+          "id": "upper-required",
+          "name": "Upper Division: Urban Planning/Public Affairs (choose five, 20 units)",
+          "kind": "choose",
+          "chooseCount": 5,
+          "chooseUnits": 20,
+          "courseIds": [
+            "URBN PL M120",
+            "URBN PL 121",
+            "URBN PL 141",
+            "URBN PL M150",
+            "URBN PL M165",
+            "PUB AFF 110",
+            "PUB AFF 120",
+            "PUB AFF 121",
+            "PUB AFF 140",
+            "PUB AFF M142",
+            "PUB AFF 148",
+            "PUB AFF 149",
+            "PUB AFF M153",
+            "PUB AFF 154",
+            "PUB AFF M157",
+            "PUB AFF 158XP",
+            "PUB AFF M159",
+            "PUB AFF M160",
+            "PUB AFF M161",
+            "PUB AFF 162"
+          ],
+          "placeholderLabel": null,
+          "notes": "Any URBN PL 100-199 course is permitted, and electives may be added as new courses are offered. Cross-listings include PUB AFF M153/URBN PL CM151, PUB AFF M157/URBN PL CM157, PUB AFF M159/URBN PL M168, PUB AFF M160/URBN PL M161, PUB AFF M161/URBN PL M167. Up to two courses may be satisfied by petition with approved outside (non-Luskin) courses."
+        },
+        {
+          "id": "additional-elective",
+          "name": "Additional Upper Division Elective / Capstone (choose one, 4 units)",
+          "kind": "choose",
+          "chooseCount": 1,
+          "chooseUnits": 4,
+          "courseIds": [
+            "URBN PL 185SL",
+            "URBN PL 195",
+            "PUB AFF 195",
+            "PUB AFF 195CE",
+            "URBN PL 199",
+            "PUB AFF 199"
+          ],
+          "placeholderLabel": null,
+          "notes": "Option 1: a capstone course from this list. Option 2: instead, one additional Urban Planning/Public Affairs upper-division elective from the list above."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UCLA Luskin Minors (Public Affairs and Urban and Regional Studies)",
+          "url": "https://luskin.ucla.edu/undergraduate-program/academic-programs/minors"
+        }
+      ],
+      "notes": [
+        "7 courses / 28 units total (4 core + 20 upper + 4 additional) per Luskin requirements effective Winter 2022.",
+        "A minimum of 20 units applied toward the minor must be in addition to units applied toward a major or another minor. No more than two courses from outside the Luskin School may be applied (including study abroad). No separate residence-unit rule was stated on the Luskin page.",
+        "Individual upper-division course units are left null/unverified; the page states group totals (20 units for five courses) only."
+      ],
+      "todos": [
+        "Verify per-course units and capstone course titles (URBN PL 185SL, 195, 199; PUB AFF 195, 195CE, 199).",
+        "Confirm the core-course alternative numbering (URBN PL 121 vs M121/PUB AFF M150) in the current catalog."
+      ],
+      "rules": {
+        "uniqueUnits": 20,
+        "uniqueUpperDivision": false,
+        "residenceUnits": null
+      }
+    }
+  ],
+  "todos": [
+    "Catalog caveat: catalog.registrar.ucla.edu minor pages are JavaScript-rendered and returned no body text to the fetcher on 2026-12-27; requirements were verified from official OASA/department pages and worksheets, cross-checked against catalog indexed text in search results where available. Re-verify against the rendered 2026-2027 catalog before relying on totals marked null/unverified.",
+    "Add remaining UCLA minors beyond the 3 Samueli minors and 5 starter campus minors in this file."
+  ]
+}

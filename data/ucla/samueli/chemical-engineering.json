@@ -1,0 +1,1638 @@
+{
+  "id": "chemical-engineering",
+  "name": "Chemical Engineering",
+  "degree": "B.S.",
+  "department": "Chemical and Biomolecular Engineering",
+  "catalogYear": "2025-2026",
+  "totalUnits": 180,
+  "sources": [
+    {
+      "label": "SEAS OASA 2025-2026 Chemical and Biomolecular Engineering Undergraduate Study",
+      "url": "https://www.seasoasa.ucla.edu/curric-25-26/30-chembio-ugstd-25.html"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (PDF)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "SEAS OASA General Education and Writing Requirement",
+      "url": "https://www.seasoasa.ucla.edu/ge-home/"
+    },
+    {
+      "label": "UCLA Samueli Announcement 2025-2026 (curriculum tables pp.176-191; school/minor requirements)",
+      "url": "https://www.seasoasa.ucla.edu/wp-content/uploads/seasoasa/UCLASamueli-Anncmt-25-26.pdf"
+    },
+    {
+      "label": "UCLA General Catalog 2025-26 course pages",
+      "url": "https://catalog.registrar.ucla.edu/"
+    },
+    {
+      "label": "SEAS OASA Bioengineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/be-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Civil and Environmental Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/civil-term-offerings/"
+    },
+    {
+      "label": "SEAS OASA Chemical Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/course-term-offerings/"
+    },
+    {
+      "label": "UCLA Chemistry tentative course offerings 2026-2027",
+      "url": "https://www.chemistry.ucla.edu/undergraduate/student-resources/tentative-course-offerings/"
+    },
+    {
+      "label": "SEAS OASA Materials Science and Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/materials-science-and-engineering-course-offerings/"
+    },
+    {
+      "label": "UCLA Mathematics undergraduate tentative schedule 2026-2027",
+      "url": "https://www.math.ucla.edu/ugrad/courses"
+    },
+    {
+      "label": "UCLA Schedule of Classes (public, recent terms; historical pattern only)",
+      "url": "https://sa.ucla.edu/ro/Public/SOC"
+    },
+    {
+      "label": "SEAS OASA Mechanical and Aerospace Engineering course term offerings 2026-2027",
+      "url": "https://www.seasoasa.ucla.edu/mae-course-term-offerings/"
+    }
+  ],
+  "lastVerified": "2026-12-28",
+  "notes": [
+    "Course IDs use UCLA General Catalog subject abbreviations as printed on the official requirement pages (e.g. COM SCI, C&EE, CH ENGR, MECH&AE, MAT SCI).",
+    "Placeholder groups (ethics/writing, Writing I, Technical Breadth, GE) reference shared school-wide data; see data/ucla/shared/.",
+    "unverified:true on a course means at least one of units/prerequisites/offered is a placeholder or unknown - see its notes. Prerequisites null means unknown, not none, except where verified.",
+    "Core option is the default encoding: 18 preparation courses (incl. programming choice), 13 required, 3 technical breadth (12 units), 2 capstone, 2 electives (8 units).",
+    "Biomedical / Biomolecular / Environmental / Semiconductor Manufacturing option groups are ALTERNATIVES to parts of the core, not additional requirements; schema v1 has no alternative-group semantics, so planners must not sum them with core groups. Preparation is identical for all options.",
+    "totalUnits 180 is from the official core sample curriculum page (year unstated); verify against the catalog-year curriculum table. Ethics/GE/Writing notes are from the 2025-2026 Announcement school requirements.",
+    "Curriculum-table total (2025-2026 Samueli Announcement p.179-183): 180 (all options) units; totalUnits records the low end where the table gives a range (actual total depends on choices). School minimum is 180 units, maximum 213.",
+    "Requirements verified against the 2025-2026 OASA undergraduate-study page on 2026-12-27: requirement text is unchanged from 2024-2025 (diff checked; only page references changed). Options (core / biomedical / biomolecular / environmental / semiconductor) are mutually exclusive alternatives \u2014 see alternativeSet on option-* groups; core is the default pathway.",
+    "Offered seasons (checked 2026-12-27): 52/63 courses known \u2014 48 from 2026-2027 department tentative schedules, 4 historical-pattern (Schedule of Classes 25F-27W or a prior year; a pattern, not a guarantee), 11 unknown (offered=null, no seasonal warning). Tentative schedules change; verify in the department tentative schedule / Schedule of Classes. Refresh with scripts/refresh-seasons.py."
+  ],
+  "todos": [
+    "Encode suggestedPlan from the official curriculum table (2025-2026 Samueli Announcement pp.176-191, totals already extracted): tables contain or-choices and placeholder slots (GE/TBA/electives) that need mapping to courseIds/groups; engine-seeded demo plans are used until then.",
+    "Semiconductor option elective may also be any chemical engineering elective (open choice) - planner needs open-elective handling beyond the MAT SCI list encoded.",
+    "Offered seasons: 11 courses still unknown (offered=null) \u2014 verify from department tentative schedules; re-run scripts/refresh-seasons.py each academic year."
+  ],
+  "courses": [
+    {
+      "id": "CH ENGR 10",
+      "title": "Introduction to Chemical and Biomolecular Engineering",
+      "units": 1,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20A",
+      "title": "Chemical Structure",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "MATH 31A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): high school chemistry or equivalent background and three and one half years of high school mathematics. Preparation (not enforced): high school physics. diagnostic test / placement requirement. Catalog requisites: preparation: high school chemistry or equivalent background and three and one half years of high school mathematics; preparation: high school physics; prereq: completion of Chemistry Diagnostic Test; coreq: Mathematics 31A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20B",
+      "title": "Chemical Energetics and Change",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CHEM 14A",
+              "CHEM 14AE",
+              "CHEM 20A",
+              "CHEM 20AH"
+            ]
+          },
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 14A or 14AE or 20A or 20AH, and Mathematics 31A, with grades of C\u2013 or better; coreq: Mathematics 31B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 20L",
+      "title": "General Chemistry Laboratory",
+      "units": 3,
+      "prerequisites": {
+        "any": [
+          "CHEM 14A",
+          "CHEM 20A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Corequisite (one of): course 14B or 20B. Catalog requisites: prereq: course 14A or 20A with grade of C\u2013 or better; coreq: course 14B or 20B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30A",
+      "title": "Organic Chemistry I: Structure and Reactivity",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 20B with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30AL",
+      "title": "General Chemistry Laboratory II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CHEM 20B",
+              "CHEM 20BH"
+            ]
+          },
+          "CHEM 20L",
+          {
+            "any": [
+              "CHEM 30A",
+              "CHEM 30AH"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: courses 20B (or 20BH), 20L, and 30A (or 30AH), with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30B",
+      "title": "Organic Chemistry II: Reactivity, Synthesis, and Spectroscopy",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "CHEM 30A",
+          "CHEM 30AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 30A or 30AH, with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31A",
+      "title": "Differential and Integral Calculus",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry). grade of C\u2013 or better required. diagnostic test / placement requirement. Catalog requisites: preparation: at least three and one half years of high school mathematics (including some coordinate geometry and trigonometry); prereq: successful completion of Mathematics Diagnostic Test or course 1 with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 31B",
+      "title": "Integration and Infinite Series",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32A",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 31A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 32B",
+      "title": "Calculus of Several Variables",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: courses 31B and 32A, with grades of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33A",
+      "title": "Linear Algebra and Applications",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "MATH 3B",
+          "MATH 31B",
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 3B or 31B or 32A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MATH 33B",
+      "title": "Differential Equations",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Preparation (not enforced): course 33A. Catalog requisites: prereq: course 31B with grade of C\u2013 or better; preparation: course 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "PHYSICS 1A",
+      "title": "Physics for Scientists and Engineers: Mechanics",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31A"
+        ]
+      },
+      "corequisites": [
+        "MATH 31B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1B",
+      "title": "Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 31B"
+        ]
+      },
+      "corequisites": [
+        "MATH 32A"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 1C",
+      "title": "Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",
+      "units": 5,
+      "prerequisites": {
+        "all": [
+          "MATH 32A"
+        ]
+      },
+      "corequisites": [
+        "MATH 32B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "PHYSICS 4AL",
+      "title": "Physics Laboratory for Scientists and Engineers: Mechanics",
+      "units": 2,
+      "prerequisites": {
+        "any": [
+          "PHYSICS 1A",
+          "PHYSICS 1AH"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "historical-pattern",
+      "offeredYear": "25F-27W",
+      "unverified": false,
+      "notes": "Corequisite (one of): course 1B or 1BH. Catalog requisites: prereq: course 1A or 1AH; coreq: course 1B or 1BH. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "C&EE M20",
+      "title": "Introduction to Computer Programming with MATLAB",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MECH&AE M20",
+      "title": "Introduction to Computer Programming with MATLAB",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 45",
+      "title": "Biomolecular Engineering Fundamentals",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20L",
+          "CHEM 30A",
+          "CHEM 30L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20L, 30A, 30L. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Note: catalog prerequisite CHEM 30L has no current catalog page (see CHEM 30L entry)."
+    },
+    {
+      "id": "CH ENGR 100",
+      "title": "Fundamentals of Chemical and Biomolecular Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20B",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [
+        "MATH 32B"
+      ],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Offered seasons unverified."
+    },
+    {
+      "id": "CH ENGR 101A",
+      "title": "Transport Phenomena I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MATH 33A",
+          "MATH 33B"
+        ]
+      },
+      "corequisites": [
+        "CH ENGR 109"
+      ],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Mathematics 33A, 33B; coreq: course 109. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 101B",
+      "title": "Transport Phenomena II: Heat Transfer",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 101C",
+      "title": "Mass Transfer",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 102A",
+      "title": "Thermodynamics I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 102B",
+      "title": "Thermodynamics II",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 102A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 102A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 103",
+      "title": "Separation Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 100",
+          "CH ENGR 101B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 100, 101B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 104A",
+      "title": "Chemical and Biomolecular Engineering Laboratory I",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 100"
+        ]
+      },
+      "corequisites": [
+        "CH ENGR 101B"
+      ],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): course 102B. Catalog requisites: prereq: course 100; coreq: course 101B; preparation: course 102B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 104B",
+      "title": "Chemical and Biomolecular Engineering Laboratory II",
+      "units": 6,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C",
+          "CH ENGR 103",
+          "CH ENGR 104A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101C, 103, 104A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 106",
+      "title": "Chemical Reaction Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 100",
+          "CH ENGR 101C",
+          "CH ENGR 102B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 100, 101C, 102B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 107",
+      "title": "Process Dynamics and Control",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C",
+          {
+            "any": [
+              "CH ENGR 103",
+              "CH ENGR C125"
+            ]
+          },
+          {
+            "any": [
+              "CH ENGR 106",
+              "CH ENGR C115"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101C, 103 (or C125), 106 (or C115). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 109",
+      "title": "Numerical and Mathematical Methods in Chemical and Biological Engineering",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "C&EE M20",
+          "MECH&AE M20"
+        ]
+      },
+      "corequisites": [
+        "CH ENGR 101A"
+      ],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Civil and Environmental Engineering M20 or Mechanical and Aerospace Engineering M20; coreq: course 101A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 108A",
+      "title": "Process Economics and Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CH ENGR 103",
+              "CH ENGR C125"
+            ]
+          },
+          "CH ENGR 104A",
+          {
+            "any": [
+              "CH ENGR 106",
+              "CH ENGR C115"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 103 (or C125), 104A, 106 (or C115). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 108B",
+      "title": "Chemical Process Computer-Aided Design and Analysis",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          {
+            "any": [
+              "CH ENGR 103",
+              "CH ENGR C125"
+            ]
+          },
+          {
+            "any": [
+              "CH ENGR 106",
+              "CH ENGR C115"
+            ]
+          },
+          "CH ENGR 108A",
+          {
+            "any": [
+              "C&EE M20",
+              "MECH&AE M20"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 103 (or C125), 106 (or C115), 108A, Civil and Environmental Engineering M20 (or Mechanical and Aerospace Engineering M20). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 110",
+      "title": "Intermediate Engineering Thermodynamics",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 102B"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 102B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C111",
+      "title": "Cryogenics and Low-Temperature Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 102A",
+          {
+            "any": [
+              "CH ENGR 102B",
+              "MAT SCI 130"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 102A, 102B (or Materials Science 130). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C112",
+      "title": "Polymer Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101A",
+          "CHEM 30A"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101A, Chemistry 30A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "CH ENGR 113",
+      "title": "Air Pollution Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C",
+          "CH ENGR 102B"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101C, 102B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR CM114",
+      "title": "Electrochemical Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 102B",
+          {
+            "any": [
+              "MECH&AE 105A",
+              "MAT SCI 130"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 102B, Mechanical and Aerospace Engineering 105A (or Materials Science 130). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C115",
+      "title": "Biochemical Reaction Engineering",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C116",
+      "title": "Surface and Interface Engineering",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C118",
+      "title": "Multimedia Environmental Assessment",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C",
+          "CH ENGR 102B"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101C, 102B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown. Not offered 2026-2027 per tentative schedule (checked 2026-12-27); offered seasons in other years are unknown."
+    },
+    {
+      "id": "CH ENGR C119",
+      "title": "Pollution Prevention for Chemical Processes",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 108A"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 108A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C121",
+      "title": "Membrane Science and Technology",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101A",
+          "CH ENGR 101C",
+          "CH ENGR 103"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101A, 101C, 103. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C125",
+      "title": "Bioseparations and Bioprocess Engineering",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [
+        "CH ENGR 101C"
+      ],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: coreq: course 101C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C128",
+      "title": "Hydrogen",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C135",
+      "title": "Advanced Process Control",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 107"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 107. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR C140",
+      "title": "Fundamentals of Aerosol Technology",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR CM145",
+      "title": "Molecular Biotechnology for Engineers",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "CH ENGR 45",
+          "LIFESCI 7C"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 45 or Life Sciences 7C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C105",
+      "title": "Engineering of Bioconjugates",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Preparation (not enforced): one organic chemistry course. Catalog requisites: prereq: Chemistry 20A, 20B, 20L; preparation: one organic chemistry course. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "BIOENGR C183",
+      "title": "Targeted Drug Delivery and Controlled Drug Release",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L"
+        ]
+      },
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 20L. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM C105",
+      "title": "Introduction to Chemistry of Biology",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 153A"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Catalog requisites: prereq: course 153A with grade of C\u2013 or better. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 153A",
+      "title": "Biochemistry: Introduction to Structure, Enzymes, and Metabolism",
+      "units": 4,
+      "prerequisites": {
+        "any": [
+          "CHEM 14D",
+          "CHEM 30B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "grade of C\u2013 or better required. Preparation (not enforced): Life Sciences 2, 3, and 23L, or 7A. Catalog requisites: prereq: course 14D or 30B, with grade of C\u2013 or better; preparation: Life Sciences 2, 3, and 23L, or 7A. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM C159",
+      "title": "Mechanisms of Gene Regulation",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 153B"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 153B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 104D",
+      "title": "Molecular Biotechnology Laboratory: From Gene to Product",
+      "units": 6,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C",
+          "CH ENGR C125"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 101C, C125. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 104C",
+      "title": "Semiconductor Processing",
+      "units": 3,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C"
+        ]
+      },
+      "corequisites": [
+        "CH ENGR 104CL"
+      ],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101C; coreq: course 104CL. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CH ENGR 104CL",
+      "title": "Semiconductor Processing Laboratory",
+      "units": 3,
+      "prerequisites": {
+        "all": [
+          "CH ENGR 101C"
+        ]
+      },
+      "corequisites": [
+        "CH ENGR 104C"
+      ],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 101C; coreq: course 104C. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 104",
+      "title": "Science of Engineering Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "CHEM 20A",
+          "CHEM 20B",
+          "CHEM 20L",
+          "PHYSICS 1A"
+        ]
+      },
+      "corequisites": [
+        "PHYSICS 1B"
+      ],
+      "offered": [
+        "Fall",
+        "Winter",
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: Chemistry 20A, 20B, 20L, Physics 1A; coreq: Physics 1B. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 120",
+      "title": "Physics of Materials",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104",
+          {
+            "any": [
+              "MAT SCI 110",
+              "CHEM 113A"
+            ]
+          }
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: courses 104, 110 (or Chemistry 113A). Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 121",
+      "title": "Materials Science of Semiconductors",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 120"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 120. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 122",
+      "title": "Principles of Electronic Materials Processing",
+      "units": 4,
+      "prerequisites": {
+        "all": [
+          "MAT SCI 104"
+        ]
+      },
+      "corequisites": [],
+      "offered": [
+        "Winter"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "Catalog requisites: prereq: course 104. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "MAT SCI 150",
+      "title": "Introduction to Polymers",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": [
+        "Spring"
+      ],
+      "offeredSource": "tentative-schedule",
+      "offeredYear": "2026-2027",
+      "unverified": false,
+      "notes": "No requisites listed in catalog description. Title/units/requisites verified against UCLA General Catalog 2025-26 course page 2026-12-28; offered seasons are not in the catalog and remain unknown."
+    },
+    {
+      "id": "CHEM 30L",
+      "title": "Organic Chemistry Laboratory I",
+      "units": 4,
+      "prerequisites": null,
+      "corequisites": [],
+      "offered": null,
+      "offeredSource": null,
+      "offeredYear": null,
+      "unverified": true,
+      "notes": "Listed as a CH ENGR 45 prerequisite in the 2025-26 catalog description, but no CHEM 30L course page exists in the 2025-26 or 2026-27 General Catalog (404 on 2026-12-27) \u2014 likely discontinued/renumbered (cf. CHEM 30AL). Verify current equivalent with OASA; units are a placeholder."
+    }
+  ],
+  "requirementGroups": [
+    {
+      "id": "lower-division",
+      "name": "Lower-Division Preparation for the Major",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 10",
+        "CHEM 20A",
+        "CHEM 20B",
+        "CHEM 20L",
+        "CHEM 30A",
+        "CHEM 30AL",
+        "CHEM 30B",
+        "MATH 31A",
+        "MATH 31B",
+        "MATH 32A",
+        "MATH 32B",
+        "MATH 33A",
+        "MATH 33B",
+        "PHYSICS 1A",
+        "PHYSICS 1B",
+        "PHYSICS 1C",
+        "PHYSICS 4AL"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "17 of the 18 preparation courses; programming choice is the 18th. Same preparation for all options."
+    },
+    {
+      "id": "lower-division-programming",
+      "name": "Computer Programming (choose 1)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [
+        "C&EE M20",
+        "MECH&AE M20"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "C&EE M20 or MECH&AE M20."
+    },
+    {
+      "id": "upper-division-required",
+      "name": "Upper-Division Required Courses (Core Option)",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 45",
+        "CH ENGR 100",
+        "CH ENGR 101A",
+        "CH ENGR 101B",
+        "CH ENGR 101C",
+        "CH ENGR 102A",
+        "CH ENGR 102B",
+        "CH ENGR 103",
+        "CH ENGR 104A",
+        "CH ENGR 104B",
+        "CH ENGR 106",
+        "CH ENGR 107",
+        "CH ENGR 109"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "capstone-design",
+      "name": "Capstone Analysis and Design",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 108A",
+        "CH ENGR 108B"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "Required in all options."
+    },
+    {
+      "id": "chemical-engineering-electives",
+      "name": "Chemical Engineering Electives, Core Option (choose 2, 8 units)",
+      "kind": "choose",
+      "chooseCount": 2,
+      "chooseUnits": 8,
+      "courseIds": [
+        "CH ENGR 110",
+        "CH ENGR C111",
+        "CH ENGR C112",
+        "CH ENGR 113",
+        "CH ENGR CM114",
+        "CH ENGR C115",
+        "CH ENGR C116",
+        "CH ENGR C118",
+        "CH ENGR C119",
+        "CH ENGR C121",
+        "CH ENGR C125",
+        "CH ENGR C128",
+        "CH ENGR C135",
+        "CH ENGR C140"
+      ],
+      "placeholderLabel": null,
+      "unverified": false
+    },
+    {
+      "id": "option-biomedical-required",
+      "name": "Option (alternative): Biomedical Engineering - additional required",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR CM145"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE option: core 13 required plus CH ENGR CM145 (14 required total), then 1 biomedical elective instead of 2 core electives.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "biomedical"
+    },
+    {
+      "id": "option-biomedical-elective",
+      "name": "Option (alternative): Biomedical Elective (choose 1, 4 units)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": 4,
+      "courseIds": [
+        "BIOENGR C105",
+        "BIOENGR C183",
+        "CH ENGR C112",
+        "CHEM C105",
+        "CHEM 153A",
+        "CHEM C159"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "Another chemical engineering elective may be substituted with faculty adviser approval.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "biomedical"
+    },
+    {
+      "id": "option-biomolecular-required",
+      "name": "Option (alternative): Biomolecular Engineering - required courses",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 45",
+        "CH ENGR 100",
+        "CH ENGR 101A",
+        "CH ENGR 101B",
+        "CH ENGR 101C",
+        "CH ENGR 102A",
+        "CH ENGR 102B",
+        "CH ENGR 104A",
+        "CH ENGR 107",
+        "CH ENGR 109",
+        "CH ENGR 104D",
+        "CH ENGR C115",
+        "CH ENGR C125",
+        "CH ENGR CM145"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE option: these 14 replace the core 13 (no CH ENGR 103/104B/106; adds 104D, C115, C125, CM145), then 1 biomolecular elective.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "biomolecular"
+    },
+    {
+      "id": "option-biomolecular-elective",
+      "name": "Option (alternative): Biomolecular Elective (choose 1, 4 units)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": 4,
+      "courseIds": [
+        "BIOENGR C105",
+        "BIOENGR C183",
+        "CH ENGR C112",
+        "CHEM C105",
+        "CHEM 153A",
+        "CHEM C159"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "Same list as biomedical elective. Another chemical engineering elective may be substituted with faculty adviser approval.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "biomolecular"
+    },
+    {
+      "id": "option-environmental-electives",
+      "name": "Option (alternative): Environmental Engineering Electives (choose 2, 8 units)",
+      "kind": "choose",
+      "chooseCount": 2,
+      "chooseUnits": 8,
+      "courseIds": [
+        "CH ENGR 113",
+        "CH ENGR C118",
+        "CH ENGR C119",
+        "CH ENGR C121",
+        "CH ENGR C128",
+        "CH ENGR C135",
+        "CH ENGR C140"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE option: core 13 required unchanged; electives restricted to this list. Another chemical engineering elective may be substituted with faculty adviser approval.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "environmental"
+    },
+    {
+      "id": "option-semiconductor-required",
+      "name": "Option (alternative): Semiconductor Manufacturing - required courses",
+      "kind": "required",
+      "chooseCount": null,
+      "chooseUnits": null,
+      "courseIds": [
+        "CH ENGR 45",
+        "CH ENGR 100",
+        "CH ENGR 101A",
+        "CH ENGR 101B",
+        "CH ENGR 101C",
+        "CH ENGR 102A",
+        "CH ENGR 102B",
+        "CH ENGR 103",
+        "CH ENGR 104A",
+        "CH ENGR 106",
+        "CH ENGR 107",
+        "CH ENGR 109",
+        "CH ENGR 104C",
+        "CH ENGR 104CL",
+        "CH ENGR C116"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "ALTERNATIVE option: these 15 replace the core 13 (no CH ENGR 104B; adds 104C, 104CL, C116), then 1 elective.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "semiconductor"
+    },
+    {
+      "id": "option-semiconductor-elective",
+      "name": "Option (alternative): Semiconductor Elective (choose 1, 4 units)",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": 4,
+      "courseIds": [
+        "MAT SCI 104",
+        "MAT SCI 120",
+        "MAT SCI 121",
+        "MAT SCI 122",
+        "MAT SCI 150"
+      ],
+      "placeholderLabel": null,
+      "unverified": false,
+      "notes": "One elective from chemical engineering (open) or this MAT SCI list.",
+      "alternativeSet": "chemical-engineering-option",
+      "alternativeOption": "semiconductor"
+    },
+    {
+      "id": "ethics-writing",
+      "name": "Ethics + Engineering Writing / Writing II",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Ethics + Engineering Writing/Writing II (EW/W) course",
+      "unverified": false,
+      "notes": "2025-2026 Samueli Announcement: ethics satisfied by one of Engineering 182EW, 183EW, 184, 185EW, 186, 186W, 188EW; W/EW-suffix courses may also satisfy Engineering Writing/Writing II (one approved EW or Writing II W course, C or better). Titles/units of these courses unverified here, hence placeholder."
+    },
+    {
+      "id": "writing-i",
+      "name": "Writing I",
+      "kind": "choose",
+      "chooseCount": 1,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "Writing I course",
+      "unverified": false,
+      "notes": "English Composition 3, 3D, 3DX, or 3E (2025-2026 Samueli Announcement), C or better, by end of second year; AP/IB/equivalent alternatives exist."
+    },
+    {
+      "id": "technical-breadth",
+      "name": "Technical Breadth",
+      "kind": "choose",
+      "chooseCount": null,
+      "chooseUnits": 12,
+      "courseIds": [],
+      "placeholderLabel": "Technical Breadth (3 courses, one area)",
+      "unverified": false,
+      "notes": "Three courses (12 units) from approved list (shared data: data/ucla/shared/technical-breadth.json); may not double-count toward other major requirements."
+    },
+    {
+      "id": "general-education",
+      "name": "General Education",
+      "kind": "choose",
+      "chooseCount": 5,
+      "chooseUnits": null,
+      "courseIds": [],
+      "placeholderLabel": "GE course",
+      "unverified": false,
+      "notes": "Five GE courses (24 units minimum): 2 Arts/Humanities, 2 Society/Culture, 1 Scientific Inquiry (Life Sciences). See shared GE data. Life Sciences GE auto-satisfied for Bioengineering/Chemical Engineering; satisfied for Civil by natural-science requirement (2025-2026 Announcement)."
+    }
+  ]
+}
